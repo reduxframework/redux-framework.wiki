@@ -65,20 +65,27 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 | disabled | array |         | key =&gt; value pairs |
 
 ###Example Declaration
-    $my_sortable_elements = array( 
-    	"disabled" => array (
-    		"placebo" 	=> "placebo", //REQUIRED!
-    		"block_one"	=> "Block One",
-    		"block_two"	=> "Block Two",
-    		"block_three"	=> "Block Three",
-    	), 
-    	"enabled" => array (
-    		"placebo"	=> "placebo", //REQUIRED!
-    		"block_four"	=> "Block Four",
-    	),
-    );   
+    $fields[] = array( 
+    
+    'id'          => 'shoestrap_entry_meta_config',
+    
+    'title'       => __( 'Activate and order elements', 'shoestrap' ),
+     
+    'options'     => array(    
+      "disabled"  => array (
+        "element-one"    => "Element One",
+        "element-two"  => "Element Two"
+      ), 
+    
+      "enabled" => array (
+        "element-three"  => "Element Three",
+        "element-four"  => "Element Four"
+      )
+    ),
+  
+    'type'        => 'sorter'
+    );
 
-Notice: the “placebo” array is required. It will not be shown on the option panel, but will be saved to database. You need to filter it our when looping over the output. (http://aquagraphite.com/2011/11/smof-documentation/)
 
 ##Spacing
 
