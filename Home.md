@@ -7,5 +7,5 @@ Don't want to run Redux as a plugin, but rather embed? Read our [embed guide](wi
 Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Your-Own-Compiler).
 
 ##TOC
-* [Getting Started](getting-started)
-* [Fields]
+* [Getting Started](Getting%20Started)
+* [Fields](Fields)
