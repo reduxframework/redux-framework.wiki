@@ -38,7 +38,15 @@
 | compiler    | bool   | false    | Flag to run the compiler hook.              |
 | default     | array  |          | Array of default values. See options below. |
 
-
+###Example Declaration
+    $fields[] = array(
+    	'id'=>'header-border',
+    	'type' => 'border',
+    	'title' => __('Header Border Option', 'redux-framework'),
+    	'subtitle' => __('Only color validation can be done on this field type', 'redux-framework'),
+    	'desc' => __('This is the description field, again good for additional info.', 'redux-framework'),
+    	'default' => array('color' => '#1e73be', 'style' => 'solid', 'width'=>'3')
+    )
 ***
 ##Button Set
 
