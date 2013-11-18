@@ -94,7 +94,7 @@ Control for setting button set properties.
 
 ###Example Declaration
     $field = array(
-        'id'       =>'18',
+        'id'       =>'opt_button_set',
         'type'     => 'button_set',
         'title'    => __('Button Set Option', 'redux-framework'),
         'subtitle' => __('No validation can be done on this field type', 'redux-framework'),
@@ -110,7 +110,61 @@ Control for setting button set properties.
     );
 ***
 ##Checkbox
+Control for setting checkbox properties.
 
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| id          | string |          | Must be unique to all other options.        |
+| type        | string | 'checkbox' | Controls the field type.                |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| fold        | string/array |          | Provide the parent and value which affects this field's visibility. |
+| default     | array  |          | Array of default values. |
+| options     | array  |          | Array of optional values. |
+| data        | string |          | Populates the options value with Wordpress values. Possible options include: category/categories, menu/menus, menu_location/menu_locations, page/pages, post/posts, post_type/post_types, tag/tags. |
+| args        | string/array  |          | WordPress arguments for the specific data being retrieved. |
+
+###Example Declaration
+Single Checkbox
+![Checkbox](https://f.cloud.github.com/assets/3412363/1565303/f02092aa-507c-11e3-8fb0-ac4b3877005d.png)
+
+    $field = array(
+        'id'=>'opt_checkbox',
+        'type' => 'checkbox',
+        'title' => __('Checkbox Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => '1'// 1 = on | 0 = off
+    ),
+
+Multi Checkbox
+![Multi Checkbox](https://f.cloud.github.com/assets/3412363/1565388/9519a958-507e-11e3-8681-7660a8b1e165.png)
+
+    $field = array(
+        'id'=>'opt_multi_checkbox',
+        'type' => 'checkbox',
+        'title' => __('Multi Checkbox Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+
+        //Must provide key => value pairs for multi checkbox options
+        'options' => array(
+            '1' => 'Opt 1',
+            '2' => 'Opt 2',
+            '3' => 'Opt 3'
+        ),
+
+        //See how std has changed? you also don't need to specify opts that are 0.
+        'default' => array(
+            '1' => '1', 
+            '2' => '0', 
+            '3' => '0'
+        )
+    ),
 ***
 ##Color
 
