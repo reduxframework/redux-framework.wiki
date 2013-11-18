@@ -76,6 +76,8 @@ Control for setting border properties.
 ##Button Set
 Control for setting button set properties.
 
+![Button Set](https://f.cloud.github.com/assets/3412363/1565237/80f83802-507b-11e3-84c6-5b382ea6c9bf.png)
+
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
