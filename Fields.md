@@ -238,7 +238,7 @@ Control for setting color gradient properties.
 
 ***
 ##Date
-Control for setting color gradient properties.
+Control for setting date field properties.
 
 ![Date](https://f.cloud.github.com/assets/3412363/1567930/b57bac6a-50a5-11e3-8178-7528307141be.png)
 
@@ -268,6 +268,24 @@ Control for setting color gradient properties.
 
 ***
 ##Divide
+Control for setting content divider properties.
+
+![Divide](https://f.cloud.github.com/assets/3412363/1568018/c18bbb38-50a7-11e3-8ea2-82de146fcc90.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'divide' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+
+###Example Declaration
+    $fields = array(
+        'id'=>'divider_1',
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'type' => 'divide'
+    ),
 
 ***
 ##Editor
