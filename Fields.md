@@ -59,10 +59,13 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 ![Sorter Field](https://f.cloud.github.com/assets/1557390/1563394/6c3fb49c-505f-11e3-83a4-3b6446d8edec.png)
 
 ###Arguments
-| Name     | Type  | Default | Description           |
-|----------|-------|---------|-----------------------|
-| enabled  | array |         | key =&gt; value pairs |
-| disabled | array |         | key =&gt; value pairs |
+| Name     | Type   | Value      | Description           |
+|----------|--------|------------|-----------------------|
+| id       | string |            | unique string         |
+| title    | string |            | Display label         |
+| type     | string | 'sortable' | Specify type          |
+| enabled  | array  |            | key =&gt; value pairs |
+| disabled | array  |            | key =&gt; value pairs |
 
 ###Example Declaration
     $fields[] = array( 
