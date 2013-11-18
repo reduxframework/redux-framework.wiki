@@ -1,4 +1,4 @@
-* Border
+* [Border](#border)
 * Button Set
 * Checkbox
 * Color
