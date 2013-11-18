@@ -56,12 +56,12 @@ Control for setting border properties.
         'left'        => false,
         'right'       => false,
         'top'         => true,
-        'bottom'      => false, 
+        'bottom'      => true, 
 
         'default'     => array( 
           'border-width'     => '2',
           'border-style'     => 'solid',
-          'border-color'     => '#4B4C4D',
+          'border-color'     => '#444444',
         ),
     );
 ***
