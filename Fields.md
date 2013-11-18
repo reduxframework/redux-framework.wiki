@@ -24,6 +24,9 @@
 
 ***
 ##Border
+Control for setting border properties.
+
+![Border Field](https://f.cloud.github.com/assets/1557390/1563931/a79da478-5068-11e3-9431-2fbb4571edc5.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
@@ -33,8 +36,6 @@
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
-| min         | int    |          | Minimum border thickness.                   |
-| max         | int    |          | Maximum border thickness.                   |
 | compiler    | bool   | false    | Flag to run the compiler hook.              |
 | default     | array  |          | Array of default values. See options below. |
 
@@ -46,14 +47,23 @@
 | width       | option select |         | Select the width of the border.                                  |      
 
 ###Example Declaration
-    $fields[] = array(
-    	'id'=>'header-border',
-    	'type' => 'border',
-    	'title' => __('Header Border Option', 'redux-framework'),
-    	'subtitle' => __('Only color validation can be done on this field type', 'redux-framework'),
-    	'desc' => __('This is the description field, again good for additional info.', 'redux-framework'),
-    	'default' => array('color' => '#1e73be', 'style' => 'solid', 'width'=>'3')
-    )
+    $fields[] = array( 
+        'title'       => 'Footer Top Border',
+        'desc'        => 'Select the border options for your Footer',
+        'id'          => 'footer_border_top',
+        'type'        => 'border',
+        'all'         => false, 
+        'left'        => false,
+        'right'       => false,
+        'top'         => true,
+        'bottom'      => false, 
+
+        'default'     => array( 
+          'border-width'     => '2',
+          'border-style'     => 'solid',
+          'border-color'     => '#4B4C4D',
+        ),
+    );
 ***
 ##Button Set
 
