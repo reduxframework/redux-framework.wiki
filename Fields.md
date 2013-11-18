@@ -265,3 +265,8 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|X|X|X|X|X|X|X|X|X|| |||||||||||||||||||||||||||||||
 [checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
 [color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)|X|X|X|X|X|X|X||X||X|||||||||||||||||||||||||||||||
+[color_gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color-gradient)|X|X|X|X|X|X|X||X||X|||||||||||||||||||||||||||||||
+[date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
+[divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|X|||X||X||||||||||||||||||||||||||||||||||||
+[editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|X|X|X|X|X|X|X||X|||||||||||||||||||||||||||||||||
+
