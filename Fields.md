@@ -185,6 +185,15 @@ Control for setting color properties.
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
 
+###Example Declaration
+    $field = array(
+        'id'=>'color-background',
+        'type' => 'color',
+        'title' => __('Body Background Color', 'redux-framework-demo'), 
+        'subtitle' => __('Pick a background color for the theme (default: #fff).', 'redux-framework-demo'),
+        'default' => '#FFFFFF',
+        'validate' => 'color',
+    ),
 ***
 ##Color Gradient
 
