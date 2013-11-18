@@ -273,3 +273,6 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|X|X||X||X|||||||||||X|X|X|X||||||||||||||||||||||
 [media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|X|X|X|X|X|X|X||X|||X|X||||||||X|X||||||||||||||||||||
 [multi_text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||||
+[password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|X|X|X|X|X|X|X||X||||||||||||||X|||||||||||||||||||
+[radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
+[select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|X|X|X|X|X|X|X|X|X|X||X||X||||||||||X||||||||||||||||||
