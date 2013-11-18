@@ -36,15 +36,21 @@ Control for setting border properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
-| compiler    | bool   | false    | Flag to run the compiler hook.              |
+| all         | bool   | true     | enable all borders as one value             |
+| left        | bool   | true     | enable value field for left border          |
+| right       | bool   | true     | enable value field for right border         |
+| top         | bool   | true     | enable value field for top border           |
+| bottom      | bool   | true     | enable value field for bottom border        |
+| style       | bool   | true     | enable style select field                   |
+| color       | bool   | true     | enable color picker field                   |
 | default     | array  |          | Array of default values. See options below. |
 
 ###Default options
-| Name        | Type          | Default | Description.                                                     |
-|-------------|---------------|---------|------------------------------------------------------------------|
-| color       | string        |         | Define the hash of a color to be set as default.                 |
-| style       | option select |         | Select the CSS border options of solid, dotted, dashed, or none. |
-| width       | option select |         | Select the width of the border.                                  |      
+| Name          | Type          | Default | Description.                                                     |
+|---------------|---------------|---------|------------------------------------------------------------------|
+| border-color  | string        |         | Define the hash of a color to be set as default.                 |
+| border-style  | option select |         | Set the CSS border option to: solid, dotted, dashed, or none.    |
+| border-width  | string        |         | Set the width of the border.                                     |      
 
 ###Example Declaration
     $fields[] = array( 
