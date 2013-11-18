@@ -21,38 +21,72 @@
 * [Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)
 * [Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)
 
+
+***
 ##Border
 
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          |                                             |
+|             |        |          | Description of item to be displayed.        |
+| min         | int    |          | Minimum border thickness.                   |
+| max         | int    |          | Maximum border thickness.                   |
+| compiler    | bool   | false    |                                             |
+|             |        |          | Flag to run the compiler hook.              |
+| default     | array  |          | Array of default values. See options below. |
+
+
+***
 ##Button Set
 
+***
 ##Checkbox
 
+***
 ##Color
 
+***
 ##Color Gradient
 
+***
 ##Date
 
+***
 ##Divide
 
+***
 ##Editor
 
+***
 ##Image Select
 
+***
 ##Info
 
+***
 ##Media
 
+***
 ##Multi Text
 
+***
 ##Password
 
+***
 ##Radio
 
+***
 ##Select
 
+***
 ##Slider
 
+***
 ##Sorter
 The sorter enables the user to disable/enable blocks and organize them via drag & drop.
 
@@ -89,13 +123,17 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
     'type'        => 'sorter'
     );
 
-
+***
 ##Spacing
 
+***
 ##Switch
 
+***
 ##Text
 
+***
 ##Textarea
 
+***
 ##Typography
