@@ -1,4 +1,4 @@
-** documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the Border field below as a template starting point **
+**documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the Border field below as a template starting point**
 
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)
 * [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)
