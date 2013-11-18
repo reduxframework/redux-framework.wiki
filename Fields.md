@@ -196,6 +196,41 @@ Control for setting color properties.
     ),
 ***
 ##Color Gradient
+Control for setting color gradient properties.
+
+![Color Gradient](https://f.cloud.github.com/assets/3412363/1567422/e9233f90-509d-11e3-9d35-7a3a15ca0237.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| id          | string |          | Must be unique to all other options.        |
+| type        | string | 'color_gradient'  | Controls the field type.                    |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default color.                     |
+| validate    | string | 'color'  | Controls the color validation.              |
+
+###Example Declaration
+    $field = array(
+        'id'=>'color-gradient',
+        'type' => 'color_gradient',
+        'title' => __('Header Gradient Color Option', 'redux-framework-demo'),
+        'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'from' => '#1e73be', 
+            'to' => '#00897e'
+        )
+        'validate' => 'color',
+    ),
+
+###Notes
+- The only validation parameter accepted for the `color` type is: `color`.
+- For transparency, replace either the `to` or `from` field with `transparent`.
 
 ***
 ##Date
