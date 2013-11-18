@@ -74,7 +74,38 @@ Control for setting border properties.
     );
 ***
 ##Button Set
+Control for setting button set properties.
 
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'button_set' | Controls the field type.                |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| fold        | string/array |          | Provide the parent and value which affects this field's visibility. |
+| default     | array  |          | Array of default values. |
+| options     | array  |          | Array of optional values. |
+
+###Example Declaration
+    $field = array(
+        'id'       =>'18',
+        'type'     => 'button_set',
+        'title'    => __('Button Set Option', 'redux-framework'),
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework'),
+
+        //Must provide key => value pairs
+        'options'  => array(
+            '1' => 'Opt 1',
+            '2' => 'Opt 2',
+            '3' => 'Opt 3'
+        ), 
+        'default'  => '2'
+    );
 ***
 ##Checkbox
 
