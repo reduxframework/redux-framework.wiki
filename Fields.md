@@ -279,3 +279,7 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|X|X|X|X|X|X|X||X||||||||||||||||X|X|X|||||||||||||||
 [sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sorter)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||||
 [spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spacing)|X|X|X|X|X|X|X||X|||||||||||||||||||X|X|X|X|X||||||||||
+[switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)|X|X|X|X|X|X|X||X||||||||||||||||||||||||X|X||||||||
+[text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
+[textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X|||||X|||||||||||||||||||||X|||||||
+[typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X||||X|||||||||X||||||X||||||||X|X|X|X|X||
