@@ -1,3 +1,3 @@
 Redux Framework was designed to be simple to configure. All configuration options are in the `~/sample/sample-config.php` file, which is well commented on its own. However, comments only go so far, so we’ve got documentation to supplement them!
  
-To start using Redux, you may want to read the [Getting Started](Getting Started) page.
+To start using Redux, you may want to read the [Getting Started](wiki/Getting Started) page.
