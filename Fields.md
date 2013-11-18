@@ -1,5 +1,4 @@
-* [Border][Border]
-* [my internal link][internal-ref]
+* [[Border|border]]
 * Button Set
 * Checkbox
 * Color
