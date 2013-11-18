@@ -1,4 +1,4 @@
-* [[Border]]
+* [Border][Border]
 * Button Set
 * Checkbox
 * Color
