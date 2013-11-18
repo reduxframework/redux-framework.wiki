@@ -32,12 +32,10 @@
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          |                                             |
-|             |        |          | Description of item to be displayed.        |
+| description | string |          | Description of item to be displayed.        |
 | min         | int    |          | Minimum border thickness.                   |
 | max         | int    |          | Maximum border thickness.                   |
-| compiler    | bool   | false    |                                             |
-|             |        |          | Flag to run the compiler hook.              |
+| compiler    | bool   | false    | Flag to run the compiler hook.              |
 | default     | array  |          | Array of default values. See options below. |
 
 
