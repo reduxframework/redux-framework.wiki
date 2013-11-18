@@ -38,6 +38,12 @@
 | compiler    | bool   | false    | Flag to run the compiler hook.              |
 | default     | array  |          | Array of default values. See options below. |
 
+###Default options
+| Name        | Type          | Default | Description.                                                     |
+| color       | string        |         | Define the hash of a color to be set as default.                 |
+| style       | option select |         | Select the CSS border options of solid, dotted, dashed, or none. |
+| width       | option select |         | Select the width of the border.                                  |      
+
 ###Example Declaration
     $fields[] = array(
     	'id'=>'header-border',
