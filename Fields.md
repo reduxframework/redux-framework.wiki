@@ -115,16 +115,16 @@ Control for setting checkbox properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| id          | string |          | Must be unique to all other options.        |
 | type        | string | 'checkbox' | Controls the field type.                |
+| id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
-| fold        | string/array |          | Provide the parent and value which affects this field's visibility. |
-| default     | array  |          | Array of default values. |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of optional values. |
+| default     | array  |          | Array of default values. |
 | data        | string |          | Populates the options value with Wordpress values. Possible options include: category/categories, menu/menus, menu_location/menu_locations, page/pages, post/posts, post_type/post_types, tag/tags. |
 | args        | string/array  |          | WordPress arguments for the specific data being retrieved. |
 
@@ -174,13 +174,13 @@ Control for setting color properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| id          | string |          | Must be unique to all other options.        |
 | type        | string | 'color'  | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
 | fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
@@ -207,13 +207,13 @@ Control for setting color gradient properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| id          | string |          | Must be unique to all other options.        |
 | type        | string | 'color_gradient'  | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
 | fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
