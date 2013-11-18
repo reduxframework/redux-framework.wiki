@@ -167,6 +167,23 @@ Multi Checkbox
     ),
 ***
 ##Color
+Control for setting color properties.
+
+![Color](https://f.cloud.github.com/assets/3412363/1567207/c4170f0e-509a-11e3-8679-a49ab24cc699.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| id          | string |          | Must be unique to all other options.        |
+| type        | string | 'color'  | Controls the field type.                    |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default color.                     |
+| validate    | string | 'color'  | Controls the color validation.              |
 
 ***
 ##Color Gradient
