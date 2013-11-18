@@ -1,4 +1,4 @@
-* [Border](#border)
+* [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)
 * Button Set
 * Checkbox
 * Color
