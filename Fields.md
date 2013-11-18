@@ -56,7 +56,7 @@
 ##Sorter
 The sorter enables the user to disable/enable blocks and organize them via drag & drop.
 
-###Syntax
+###Arguments
     $my_sortable_elements = array( 
     	"disabled" => array (
     		"placebo" 	=> "placebo", //REQUIRED!
