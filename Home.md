@@ -3,3 +3,5 @@ Redux Framework was designed to be simple to configure. All configuration option
 To start using Redux, you may want to read the [Getting Started](wiki/Getting Started) page.
 
 Don't want to run Redux as a plugin, but rather embed? Read our [embed guide](wiki/embed).
+
+Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Your-Own-Compiler).
