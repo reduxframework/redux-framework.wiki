@@ -63,7 +63,7 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 |----------|--------|------------|-----------------------|
 | id       | string |            | unique string         |
 | title    | string |            | Display label         |
-| type     | string | 'sortable' | Specify type          |
+| type     | string | 'sorter'   | Specify type          |
 | enabled  | array  |            | key =&gt; value pairs |
 | disabled | array  |            | key =&gt; value pairs |
 
