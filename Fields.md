@@ -259,7 +259,9 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 ##Field Arguments Matrix
 The below matrix displays the accepted arguments for each field type. It is simply for quick reference as a more detailed explanation exists within the specific page for each field.
 
-| type | id | title | subtitle | desc | compiler | class | fold | options | default | data | transparent | width | height | placeholder | tiles | presents | style | raw_html | header | icon | url | preview | username | multi | min | max | step | units | top | right | bottom | left | On | Off | rows | google | family | size | script | color |
-|------|----|-------|----------|------|----------|-------|------|---------|---------|------|-------------|-------|--------|-------------|-------|----------|-------|----------|--------|------|-----|---------|----------------|-------|----|-----|-------|-------|-----|-------|--------|------|----|----|-------|--------|------------|------|--------|-------|
-[button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set) | X | X | X | X | X | X | X | X | X | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
-
+<!-- there's no making this look pretty on the code side, so... - kprovance-->
+|type|id|title|subtitle|desc|compiler|class|fold|options|default|data|transparent|width|height|placeholder|tiles|presents|style|raw_html|header|icon|url|preview|username|multi|min|max|step|units|top|right|bottom|left|On|Off|rows|google|family|size|script|color|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+[button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|X|X|X|X|X|X|X|X|X|| |||||||||||||||||||||||||||||||
+[checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
+[color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)|X|X|X|X|X|X|X||X||X|||||||||||||||||||||||||||||||
