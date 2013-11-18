@@ -269,4 +269,7 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
 [divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|X|||X||X||||||||||||||||||||||||||||||||||||
 [editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|X|X|X|X|X|X|X||X|||||||||||||||||||||||||||||||||
-
+[image_select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#image-select)|X|X|X|X|X|X|X|X|X|||X|X||X|X||||||||||||||||||||||||||
+[info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|X|X||X||X|||||||||||X|X|X|X||||||||||||||||||||||
+[media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|X|X|X|X|X|X|X||X|||X|X||||||||X|X||||||||||||||||||||
+[multi_text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||||
