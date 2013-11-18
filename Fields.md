@@ -194,6 +194,10 @@ Control for setting color properties.
         'default' => '#FFFFFF',
         'validate' => 'color',
     ),
+
+###Notes
+- The only validation parameter accepted for the `color` type is: `color`.
+
 ***
 ##Color Gradient
 Control for setting color gradient properties.
@@ -234,6 +238,33 @@ Control for setting color gradient properties.
 
 ***
 ##Date
+Control for setting color gradient properties.
+
+![Date](https://f.cloud.github.com/assets/3412363/1567930/b57bac6a-50a5-11e3-8178-7528307141be.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'date'   | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default color.                     |
+| placeholder | string |          | Sets the default text to be displayed.      |
+
+###Example Declaration
+    $fields = array(
+        'id'=>'opt_date',
+        'type' => 'date',
+        'title' => __('Date Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'placeholder' => 'Click to enter a date'
+    ),
 
 ***
 ##Divide
