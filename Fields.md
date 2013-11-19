@@ -78,14 +78,14 @@ The `theme` argument accepts:
 
 ###Example Declaration
     $fields = array(
-        'id'=>'css_editor',
-        'type' => 'ace_editor',
-        'title' => __('CSS Code', 'redux-framework-demo'), 
+        'id'       => 'css_editor',
+        'type'     => 'ace_editor',
+        'title'    => __('CSS Code', 'redux-framework-demo'), 
         'subtitle' => __('Paste your CSS code here.', 'redux-framework-demo'),
-        'mode' => 'css',
-        'theme' => 'monokai',
-        'desc' => 'Possible modes can be found at <a href="http://ace.c9.io" target="_blank">http://ace.c9.io/</a>.',
-        'default' => "#header{\nmargin: 0 auto;\n}"
+        'mode'     => 'css',
+        'theme'    => 'monokai',
+        'desc'     => 'Possible modes can be found at <a href="http://ace.c9.io" target="_blank">http://ace.c9.io/</a>.',
+        'default'  => "#header{\nmargin: 0 auto;\n}"
     );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
@@ -376,15 +376,15 @@ Note:  The `name` argument also serves as the input placeholder when no value is
 
 ###Example Declaration
     $fields = array(
-        'id'=>'opt_dimensions',
-        'type' => 'dimensions',
-        'units' => array('em','px','%'),
-        'title' => __('Dimensions (Width/Height) Option', 'redux-framework-demo'),
+        'id'       => 'opt_dimensions',
+        'type'     => 'dimensions',
+        'units'    => array('em','px','%'),
+        'title'    => __('Dimensions (Width/Height) Option', 'redux-framework-demo'),
         'subtitle' => __('Allow your users to choose width, height, and/or unit.', 'redux-framework-demo'),
-        'desc' => __('You can enable or disable any piece of this field. Width, Height, or Units.', 'redux-framework-demo'),
-        'default' => array(
-            'Width'  => '200', 
-            'Height' => '100'
+        'desc'     => __('You can enable or disable any piece of this field. Width, Height, or Units.', 'redux-framework-demo'),
+        'default'  => array(
+            'Width'   => '200', 
+            'Height'  => '100'
         ),
     ),
 
@@ -472,11 +472,11 @@ Control for setting gallery properties.
 
 ###Example Declaration
     $fields = array(
-        'id' => 'opt_gallery',
-        'type' => 'gallery',
-        'title' => __('Add/Edit Gallery', 'redux-framework-demo'),
+        'id'       => 'opt_gallery',
+        'type'     => 'gallery',
+        'title'    => __('Add/Edit Gallery', 'redux-framework-demo'),
         'subtitle' => __('Create a new Gallery by selecting existing or uploading new images using the WordPress native uploader', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
     );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
@@ -484,6 +484,22 @@ Control for setting gallery properties.
 ***
 ##Group
 Control for setting group properties.
+
+![Group](https://f.cloud.github.com/assets/3412363/1575118/590074a8-5149-11e3-853c-8828ed1a242e.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'group'  | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+
+
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
