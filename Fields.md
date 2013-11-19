@@ -1036,6 +1036,36 @@ Control for setting the slides properties.
 ##Sortable
 Control for setting sortable properties.
 
+![Sortable](https://f.cloud.github.com/assets/3412363/1575662/28ff06d6-5151-11e3-8aa9-24630262c28e.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'sortable' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| options     | array  |          | Array of paired data defining the input objects.  The first parameter is the objects ID.  The second is the display text. |
+| mode        | string | 'text'   | Sets the mode of the input objects (`text` or `checkbox`).  |
+
+###Example Declaration
+    $fields = array(
+        'id'       => 'text_sortable',
+        'type'     => 'sortable',
+        'title'    => __('Sortable Text Option', 'redux-framework-demo'),
+        'subtitle' => __('Define and reorder these however you want.', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'options' => array(
+	    'si1' => 'Item 1',
+            'si2' => 'Item 2',
+            'si3' => 'Item 3',
+    	)
+    );
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
