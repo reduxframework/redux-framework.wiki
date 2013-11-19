@@ -343,6 +343,27 @@ Control for setting the WYSIWYG Editor properties.
 
 ***
 ##Image Select
+Control for setting image select properties.
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'editor' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| options     | array  |          | Array of images representing options.       |
+| default     | string |          | Sets the default value.                     |
+| width       | string |          | Sets the images width.                     |
+| height      | string |          | Sets the images height.                     |
+| tiles       | bool   | false    | Enabled tiling for array of images.         |
+| presets     | bool   | false    | Allows the use of JSON string or array to override multiple preferences.                     |
+
+![Border Field](https://f.cloud.github.com/assets/1557390/1563931/a79da478-5068-11e3-9431-2fbb4571edc5.png)
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
