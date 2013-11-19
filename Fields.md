@@ -363,7 +363,75 @@ Control for setting image select properties.
 | tiles       | bool   | false    | Enabled tiling for array of images.         |
 | presets     | bool   | false    | Allows the use of JSON string or array to override multiple preferences.                     |
 
-![Border Field](https://f.cloud.github.com/assets/1557390/1563931/a79da478-5068-11e3-9431-2fbb4571edc5.png)
+###Example Declaration
+Image Layout
+![Image Select Layout](https://f.cloud.github.com/assets/3412363/1568558/1c4fdbfc-50b3-11e3-8a58-c7b3998a2822.png)
+
+    $fields = array(
+        'id'=>'opt_layout',
+        'type' => 'image_select',
+        'title' => __('Main Layout', 'redux-framework-demo'), 
+        'subtitle' => __('Select main content and sidebar alignment. Choose between 1, 2 or 3 column layout.', 'redux-framework-demo'),
+        'options' => array(
+            '1' => array(
+                'alt' => '1 Column', 
+                'img' => ReduxFramework::$_url.'assets/img/1col.png'
+            ),
+            '2' => array(
+                'alt' => '2 Column Left', 
+                'img' => ReduxFramework::$_url.'assets/img/2cl.png'
+            ),
+            '3' => array(
+                'alt' => '2 Column Right', 
+                'img' => ReduxFramework::$_url.'assets/img/2cr.png'
+            ),
+            '4' => array(
+                'alt' => '3 Column Middle', 
+                'img' => ReduxFramework::$_url.'assets/img/3cm.png'
+            ),
+            '5' => array(
+                'alt' => '3 Column Left', 
+                'img' => ReduxFramework::$_url.'assets/img/3cl.png'
+            ),
+            '6' => array(
+                'alt' => '3 Column Right', 
+                'img' => ReduxFramework::$_url.'assets/img/3cr.png'
+            )
+	),
+        'default' => '2'
+    )
+
+Image Select Preset
+![Image Select Preset](https://f.cloud.github.com/assets/3412363/1568564/342a0ebe-50b3-11e3-90b7-195e0149a96c.png)
+
+    $fields = array(
+        'id'=>'opt_presets',
+        'type' => 'image_select', 
+        'presets' => true,
+        'title' => __('Preset', 'redux-framework-demo'),
+        'subtitle'=> __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
+        'default' 		=> 0,
+	'desc'=> __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
+        'options' => array(
+            // Array of preset options
+            '1' => array(
+                'alt' => 'Preset 1', 
+                'img' => ReduxFramework::$_url.'../sample/presets/preset1.png', 
+                'presets' => array(
+                    'switch-on' => 1,
+                    'switch-off' => 1, 
+                    'switch-custom'=>1
+                )
+            ),
+            // JSON string of preset options
+            '2' => array(
+                'alt' => 'Preset 2', 
+                'img' => ReduxFramework::$_url.'../sample/presets/preset2.png', 
+                'presets' => '{"slider1":"1", "slider2":"0", "switch-on":"0"}'
+            ),
+	),
+    ),				
+
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
