@@ -447,8 +447,8 @@ Control for setting info box properties.
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
 | style       | string |          | Sets the mode of the info box.  See Notes below.             |
-| raw_html    | string |          | Append any number of classes to the field.  |
-| icon        | string |          | Append any number of classes to the field.  |
+| raw_html    | string |          | Sets the raw HTML to use in the description field.  |
+| icon        | string |          | Set the icon to use into the info box.  |
 
 ###Example Declaration
 Normal Style
@@ -493,6 +493,39 @@ The `style` argument accepts one of the following: `normal`,`info`,`warning`,`su
 
 ***
 ##Media
+Control for setting media properties.
+
+![Media](https://f.cloud.github.com/assets/3412363/1569351/7a47f9c6-50c5-11e3-8b42-25937b50f5e2.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'media'   | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+| width       | string |          | Sets the image width.                       |
+| height      | string |          | Sets the image height.                       |
+| url         | bool   | false    | Flag to display the image URL.               |
+| preview     | bool   | true     | Flag to display a preview of the image.      |
+
+###Example Declaration
+    $fields = array(
+        'id'       => 'opt_media',
+        'type'     => 'media', 
+        'url'      => true,
+        'title'    => __('Media w/ URL', 'redux-framework-demo'),
+        'desc'     => __('Basic media uploader with disabled URL input field.', 'redux-framework-demo'),
+        'subtitle' => __('Upload any media using the WordPress native uploader', 'redux-framework-demo'),
+        'default'  => array(
+            'url'=>'http://s.wordpress.org/style/images/codeispoetry.png'
+        ),
+    ),
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
