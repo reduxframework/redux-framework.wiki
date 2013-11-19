@@ -1073,33 +1073,49 @@ Control for setting sortable properties.
 Control for setting the Sorter properties.
 The sorter enables the user to disable/enable blocks and organize them via drag & drop.
 
-![Sorter Field](https://f.cloud.github.com/assets/1557390/1563394/6c3fb49c-505f-11e3-83a4-3b6446d8edec.png)
+![Sorter Field](https://f.cloud.github.com/assets/3412363/1576109/ae3b5c72-5157-11e3-8512-000c3bad0778.png)
+
 
 ###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'sorter' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| options     | array  |          | Array of options.  See options below. |
+
+###Options Array
 | Name     | Type   | Default    | Description             |
 |----------|--------|------------|-------------------------|
-| id       | string |            | unique string           |
-| title    | string |            | Display label           |
-| type     | string | 'sorter'   | Controls the field type |
-| enabled  | array  |            | key =&gt; value pairs   |
-| disabled | array  |            | key =&gt; value pairs   |
+| disabled | array |            | key =&gt; value pairs for the disabled column |
+| enabled  | array |            | key =&gt; value pairs for the enabled column. |
+The first parameter of the value pair must be a string type representing a unique ID for the element.  The second parameter must be a string type representing the display name of the element.  See the code below for an example.
 
 ###Example Declaration
-    $fields[] = array( 
-        'id'      => 'opt_sorter',
+    $fields = array(
+        'id'      => 'homepage_blocks',
         'type'    => 'sorter',
-        'title'   => __( 'Activate and order elements', 'redux-framework-demo' ),
-        'options' => array(    
-            'disabled'  => array (
-                'element-one'  => 'Element One',
-                'element-two'  => 'Element Two'
-            ), 
-            'enabled'   => array (
-                'element-three' => 'Element Three',
-                'element-four'  => 'Element Four'
+        'title'   => 'Homepage Layout Manager',
+        'desc'    => 'Organize how you want the layout to appear on the homepage',
+        'options' => array(
+            'enabled'  => array(
+                'placebo'    => 'placebo', //REQUIRED!
+                'highlights' => 'Highlights',
+                'slider'     => 'Slider',
+                'staticpage' => 'Static Page',
+                'services'   => 'Services'
+            ),
+            'disabled' => array(
+                'placebo'    => 'placebo', //REQUIRED!
             )
         ),
     );
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
