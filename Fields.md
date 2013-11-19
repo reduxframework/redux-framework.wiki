@@ -1,29 +1,41 @@
 Documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the [border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border) field below as a template starting point. To upload an image to be hosted on the repo: Open a new ticket, drag the image into the txt field, copy the generated url, and please close the window **without** saving the ticket.
 
 ##Table of Contents
+* [Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#ace-editor)
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)
 * [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)
 * [Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)
 * [Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)
 * [Color Gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color-gradient)
 * [Date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)
+* [Dimensions](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#dimensions)
 * [Divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)
 * [Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)
+* [Gallery](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#gallery)
+* [Group](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#group)
 * [Image Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#image-select)
 * [Info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)
+* [Link Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#link-color)
 * [Media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)
 * [Multi Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)
 * [Password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)
 * [Radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)
 * [Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)
 * [Slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)
+* [Slides](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slides)
+* [Sortable](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sortable)
 * [Sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sorter)
 * [Spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spacing)
+* [Spinner](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spinner)
 * [Switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)
 * [Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)
 * [Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)
 * [Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)
 
+##Ace Editor
+Control for setting the Ace Editor properties.
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Border
@@ -280,6 +292,12 @@ Control for setting date field properties.
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
+##Dimensions
+Control for setting the dimensions properties.
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
 ##Divide
 Control for setting content divider properties.
 
@@ -338,6 +356,18 @@ Control for setting the WYSIWYG Editor properties.
 - [site-title] 
 - [site-tagline] 
 - [current-year]
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
+##Gallery
+Control for setting gallery properties.
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
+##Group
+Control for setting group properties.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -488,6 +518,11 @@ Success Style
 
 ###Notes
 The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+##Link Color
+Control for setting link color properties.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -758,7 +793,20 @@ Control for setting slider properties.
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
+##Slides
+Control for setting the slides properties.
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
+##Sortable
+Control for setting sortable properties.
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
 ##Sorter
+Control for setting the Sorter properties.
 The sorter enables the user to disable/enable blocks and organize them via drag & drop.
 
 ![Sorter Field](https://f.cloud.github.com/assets/1557390/1563394/6c3fb49c-505f-11e3-83a4-3b6446d8edec.png)
@@ -792,6 +840,12 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 
 ***
 ##Spacing
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+***
+##Spinner
+Control for setting spinner properties.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
