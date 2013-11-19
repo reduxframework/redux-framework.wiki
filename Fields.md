@@ -338,31 +338,48 @@ Control for setting the WYSIWYG Editor properties.
 - [site-title] 
 - [site-tagline] 
 - [current-year]
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Image Select
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Info
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Media
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Multi Text
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Password
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Radio
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Select
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Slider
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Sorter
@@ -400,21 +417,33 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
   
     'type'        => 'sorter'
     );
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Spacing
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Switch
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Text
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Textarea
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Typography
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Field Arguments Matrix
 The below matrix displays the accepted arguments for each field type. It is simply for quick reference as a more detailed explanation exists within the specific page for each field.
@@ -443,3 +472,5 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
 [textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X|||||X|||||||||||||||||||||X|||||||
 [typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X||||X|||||||||X||||||X||||||||X|X|X|X|X||
+
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
