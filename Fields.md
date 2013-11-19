@@ -589,28 +589,28 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 The below matrix displays the accepted arguments for each field type. It is simply for quick reference as a more detailed explanation exists within the specific page for each field.
 
 <!-- there's no making this look pretty on the code side, so... - kprovance-->
-|type|id|title|subtitle|desc|compiler|class|fold|options|default|data|transparent|width|height|placeholder|tiles|presents|style|raw_html|header|icon|url|preview|username|multi|min|max|step|units|top|right|bottom|left|On|Off|rows|google|family|size|script|color|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-[button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|X|X|X|X|X|X|X|X|X|| |||||||||||||||||||||||||||||||
-[checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
-[color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)|X|X|X|X|X|X|X||X||X|||||||||||||||||||||||||||||||
-[color_gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color-gradient)|X|X|X|X|X|X|X||X||X|||||||||||||||||||||||||||||||
-[date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
-[divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|X|||X||X||||||||||||||||||||||||||||||||||||
-[editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|X|X|X|X|X|X|X||X|||||||||||||||||||||||||||||||||
-[image_select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#image-select)|X|X|X|X|X|X|X|X|X|||X|X||X|X||||||||||||||||||||||||||
-[info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|X|X||X||X|||||||||||X|X|X|X||||||||||||||||||||||
-[media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|X|X|X|X|X|X|X||X|||X|X||||||||X|X||||||||||||||||||||
-[multi_text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||||
-[password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|X|X|X|X|X|X|X||X||||||||||||||X|||||||||||||||||||
-[radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
-[select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|X|X|X|X|X|X|X|X|X|X||X||X||||||||||X||||||||||||||||||
-[slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|X|X|X|X|X|X|X||X||||||||||||||||X|X|X|||||||||||||||
-[sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sorter)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||||
-[spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spacing)|X|X|X|X|X|X|X||X|||||||||||||||||||X|X|X|X|X||||||||||
-[switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)|X|X|X|X|X|X|X||X||||||||||||||||||||||||X|X||||||||
-[text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||||||||||
-[textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X|||||X|||||||||||||||||||||X|||||||
-[typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X||||X|||||||||X||||||X||||||||X|X|X|X|X||
+|type|id|title|subtitle|desc|compiler|class|fold|options|default|data|transparent|width|height|placeholder|tiles|presents|style|raw_html|icon|url|preview|username|multi|min|max|step|units|top|right|bottom|left|On|Off|rows|google|family|size|script|color|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+[button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|X|X|X|X|X|X|X|X|X|| ||||||||||||||||||||||||||||||
+[checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)|X|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||
+[color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)|X|X|X|X|X|X|X||X||X||||||||||||||||||||||||||||||
+[color_gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color-gradient)|X|X|X|X|X|X|X||X||X||||||||||||||||||||||||||||||
+[date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|X|X|X|X|X|X|X||X|||||X|||||||||||||||||||||||||||
+[divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|X|||X||X|||||||||||||||||||||||||||||||||||
+[editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|X|X|X|X|X|X|X||X||||||||||||||||||||||||||||||||
+[image_select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#image-select)|X|X|X|X|X|X|X|X|X|||X|X||X|X|||||||||||||||||||||||||
+[info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|X|X||X||X|||||||||||X|X|X||||||||||||||||||||||
+[media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|X|X|X|X|X|X|X||X|||X|X|||||||X|X||||||||||||||||||||
+[multi_text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
+[password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|X|X|X|X|X|X|X||X|||||||||||||X|||||||||||||||||||
+[radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|X|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||
+[select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|X|X|X|X|X|X|X|X|X|X||X||X|||||||||X||||||||||||||||||
+[slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|X|X|X|X|X|X|X||X|||||||||||||||X|X|X|||||||||||||||
+[sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sorter)|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||||
+[spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spacing)|X|X|X|X|X|X|X||X||||||||||||||||||X|X|X|X|X||||||||||
+[switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)|X|X|X|X|X|X|X||X|||||||||||||||||||||||X|X||||||||
+[text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|X|X|X|X|X|X|X||X|||||X|||||||||||||||||||||||||||
+[textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X|||||X||||||||||||||||||||X|||||||
+[typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X||||X||||||||X||||||X||||||||X|X|X|X|X||
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
