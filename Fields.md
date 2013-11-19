@@ -352,7 +352,7 @@ Control for setting the dimensions properties.
 
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'editor' | Controls the field type.                    |
+| type        | string | 'dimensions' | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
