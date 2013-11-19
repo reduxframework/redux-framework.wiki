@@ -139,26 +139,26 @@ Single Checkbox
 ![Checkbox](https://f.cloud.github.com/assets/3412363/1565303/f02092aa-507c-11e3-8fb0-ac4b3877005d.png)
 
     $field = array(
-        'id'=>'opt_checkbox',
-        'type' => 'checkbox',
-        'title' => __('Checkbox Option', 'redux-framework-demo'), 
+        'id'       => 'opt_checkbox',
+        'type'     => 'checkbox',
+        'title'    => __('Checkbox Option', 'redux-framework-demo'), 
         'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => '1'// 1 = on | 0 = off
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default'  => '1'// 1 = on | 0 = off
     ),
 
 Multi Checkbox
 ![Multi Checkbox](https://f.cloud.github.com/assets/3412363/1565388/9519a958-507e-11e3-8681-7660a8b1e165.png)
 
     $field = array(
-        'id'=>'opt_multi_checkbox',
-        'type' => 'checkbox',
-        'title' => __('Multi Checkbox Option', 'redux-framework-demo'), 
+        'id'       => 'opt_multi_checkbox',
+        'type'     => 'checkbox',
+        'title'    => __('Multi Checkbox Option', 'redux-framework-demo'), 
         'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
 
         //Must provide key => value pairs for multi checkbox options
-        'options' => array(
+        'options'  => array(
             '1' => 'Opt 1',
             '2' => 'Opt 2',
             '3' => 'Opt 3'
@@ -195,11 +195,11 @@ Control for setting color properties.
 
 ###Example Declaration
     $field = array(
-        'id'=>'color-background',
-        'type' => 'color',
-        'title' => __('Body Background Color', 'redux-framework-demo'), 
+        'id'       => 'color-background',
+        'type'     => 'color',
+        'title'    => __('Body Background Color', 'redux-framework-demo'), 
         'subtitle' => __('Pick a background color for the theme (default: #fff).', 'redux-framework-demo'),
-        'default' => '#FFFFFF',
+        'default'  => '#FFFFFF',
         'validate' => 'color',
     ),
 
@@ -230,14 +230,14 @@ Control for setting color gradient properties.
 
 ###Example Declaration
     $field = array(
-        'id'=>'color-gradient',
-        'type' => 'color_gradient',
-        'title' => __('Header Gradient Color Option', 'redux-framework-demo'),
+        'id'       => 'color-gradient',
+        'type'     => 'color_gradient',
+        'title'    => __('Header Gradient Color Option', 'redux-framework-demo'),
         'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'from' => '#1e73be', 
-            'to' => '#00897e'
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default'  => array(
+            'from'   => '#1e73be', 
+            'to'     => '#00897e'
         )
         'validate' => 'color',
     ),
@@ -270,11 +270,11 @@ Control for setting date field properties.
 
 ###Example Declaration
     $fields = array(
-        'id'=>'opt_date',
-        'type' => 'date',
-        'title' => __('Date Option', 'redux-framework-demo'), 
-        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'id'          => 'opt_date',
+        'type'        => 'date',
+        'title'       => __('Date Option', 'redux-framework-demo'), 
+        'subtitle'    => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc'        => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'placeholder' => 'Click to enter a date'
     ),
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
@@ -295,7 +295,7 @@ Control for setting content divider properties.
 
 ###Example Declaration
     $fields = array(
-        'id'=>'divider_1',
+        'id'   =>'divider_1',
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'type' => 'divide'
     ),
@@ -322,11 +322,11 @@ Control for setting the WYSIWYG Editor properties.
 
 ###Example Declaration
     $fields = array(
-        'id'=>'editor-text',
-        'type' => 'editor',
-        'title' => __('Editor Text', 'redux-framework-demo'), 
+        'id'       => 'editor-text',
+        'type'     => 'editor',
+        'title'    => __('Editor Text', 'redux-framework-demo'), 
         'subtitle' => __('You can use the shortcodes in the editor text!', 'redux-framework-demo'),
-        'default' => 'Powered by [wp-url]. Built on the [theme-url].',
+        'default'  => 'Powered by [wp-url]. Built on the [theme-url].',
     ),
 
 ###Available Shortcodes
@@ -368,34 +368,34 @@ Image Layout
 ![Image Select Layout](https://f.cloud.github.com/assets/3412363/1568558/1c4fdbfc-50b3-11e3-8a58-c7b3998a2822.png)
 
     $fields = array(
-        'id'=>'opt_layout',
-        'type' => 'image_select',
-        'title' => __('Main Layout', 'redux-framework-demo'), 
+        'id'       => 'opt_layout',
+        'type'     => 'image_select',
+        'title'    => __('Main Layout', 'redux-framework-demo'), 
         'subtitle' => __('Select main content and sidebar alignment. Choose between 1, 2 or 3 column layout.', 'redux-framework-demo'),
-        'options' => array(
-            '1' => array(
-                'alt' => '1 Column', 
-                'img' => ReduxFramework::$_url.'assets/img/1col.png'
+        'options'  => array(
+            '1'      => array(
+                'alt'   => '1 Column', 
+                'img'   => ReduxFramework::$_url.'assets/img/1col.png'
             ),
-            '2' => array(
-                'alt' => '2 Column Left', 
-                'img' => ReduxFramework::$_url.'assets/img/2cl.png'
+            '2'      => array(
+                'alt'   => '2 Column Left', 
+                'img'   => ReduxFramework::$_url.'assets/img/2cl.png'
             ),
-            '3' => array(
-                'alt' => '2 Column Right', 
-                'img' => ReduxFramework::$_url.'assets/img/2cr.png'
+            '3'      => array(
+                'alt'   => '2 Column Right', 
+                'img'  => ReduxFramework::$_url.'assets/img/2cr.png'
             ),
-            '4' => array(
-                'alt' => '3 Column Middle', 
-                'img' => ReduxFramework::$_url.'assets/img/3cm.png'
+            '4'      => array(
+                'alt'   => '3 Column Middle', 
+                'img'   => ReduxFramework::$_url.'assets/img/3cm.png'
             ),
-            '5' => array(
-                'alt' => '3 Column Left', 
-                'img' => ReduxFramework::$_url.'assets/img/3cl.png'
+            '5'      => array(
+                'alt'   => '3 Column Left', 
+                'img'   => ReduxFramework::$_url.'assets/img/3cl.png'
             ),
-            '6' => array(
-                'alt' => '3 Column Right', 
-                'img' => ReduxFramework::$_url.'assets/img/3cr.png'
+            '6'      => array(
+                'alt'  => '3 Column Right', 
+                'img'  => ReduxFramework::$_url.'assets/img/3cr.png'
             )
         ),
         'default' => '2'
@@ -405,28 +405,28 @@ Image Select Preset
 ![Image Select Preset](https://f.cloud.github.com/assets/3412363/1568564/342a0ebe-50b3-11e3-90b7-195e0149a96c.png)
 
     $fields = array(
-        'id'=>'opt_presets',
-        'type' => 'image_select', 
-        'presets' => true,
-        'title' => __('Preset', 'redux-framework-demo'),
-        'subtitle'=> __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
-        'default' 		=> 0,
-	'desc'=> __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
-        'options' => array(
+        'id'       => 'opt_presets',
+        'type'     => 'image_select', 
+        'presets'  => true,
+        'title'    => __('Preset', 'redux-framework-demo'),
+        'subtitle' => __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
+        'default'  => 0,
+	'desc'     => __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
+        'options'  => array(
             // Array of preset options
-            '1' => array(
-                'alt' => 'Preset 1', 
-                'img' => ReduxFramework::$_url.'../sample/presets/preset1.png', 
-                'presets' => array(
-                    'switch-on' => 1,
-                    'switch-off' => 1, 
-                    'switch-custom'=>1
+            '1'      => array(
+                'alt'   => 'Preset 1', 
+                'img'   => ReduxFramework::$_url.'../sample/presets/preset1.png', 
+                'presets'   => array(
+                    'switch-on'     => 1,
+                    'switch-off'    => 1, 
+                    'switch-custom' => 1
                 )
             ),
             // JSON string of preset options
-            '2' => array(
-                'alt' => 'Preset 2', 
-                'img' => ReduxFramework::$_url.'../sample/presets/preset2.png', 
+            '2'       => array(
+                'alt'     => 'Preset 2', 
+                'img'     => ReduxFramework::$_url.'../sample/presets/preset2.png', 
                 'presets' => '{"slider1":"1", "slider2":"0", "switch-on":"0"}'
             ),
         ),
@@ -456,7 +456,7 @@ Normal Style
 ![Info](https://f.cloud.github.com/assets/3412363/1569159/edbda858-50be-11e3-9d49-3af67b598e22.png)
 
     $fields = array(
-        'id'=>'info_normal',
+        'id'   => 'info_normal',
         'type' => 'info',
         'desc' => __('This is the info field, if you want to break sections up.', 'redux-framework-demo')
     ),
