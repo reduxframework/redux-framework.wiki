@@ -605,6 +605,50 @@ Control for password properties.
 
 ***
 ##Radio
+Control for radio properties.
+
+![Radio](https://f.cloud.github.com/assets/3412363/1569713/8eec79d2-50d0-11e3-90ab-0677283df0ce.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'radio'  | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+| options     | array  |          | Array of options.       |
+| data        | string |          | Populate the options value with WordPress values.  See options below.    |
+| args    | string/array |      | WordPress arguments for the specific data being retrieved.                     |
+
+###Wordpress Values
+- category/categories 
+- menu/menus
+- menu_location/menu_locations 
+- page/pages
+- post/posts
+- post_type/post_types
+- tag/tags
+
+###Example Declaration
+    $fields = array(
+        'id'       => 'opt_radio',
+        'type'     => 'radio',
+        'title'    => __('Radio Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        //Must provide key => value pairs for radio options
+        'options'  => array(
+            '1' => 'Opt 1', 
+            '2' => 'Opt 2', 
+            '3' => 'Opt 3'
+        ),
+        'default' => '2'
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
