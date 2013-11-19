@@ -397,7 +397,7 @@ Image Layout
                 'alt' => '3 Column Right', 
                 'img' => ReduxFramework::$_url.'assets/img/3cr.png'
             )
-	),
+        ),
         'default' => '2'
     )
 
@@ -429,14 +429,29 @@ Image Select Preset
                 'img' => ReduxFramework::$_url.'../sample/presets/preset2.png', 
                 'presets' => '{"slider1":"1", "slider2":"0", "switch-on":"0"}'
             ),
-	),
+        ),
     ),				
-
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Info
+Control for setting info box properties.
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'editor' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| style       | string |          | Sets the mode of the info box.  See Notes below.             |
+| raw_html    | string |          | Append any number of classes to the field.  |
+| icon        | string |          | Append any number of classes to the field.  |
+
+###Notes
+The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
