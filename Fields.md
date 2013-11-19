@@ -1,5 +1,6 @@
-documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the [border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border) field below as a template starting point. To upload an image to be hosted on the repo: Open a new ticket, drag the image into the txt field, copy the generated url, and please close the window **without** saving the ticket.
+Documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the [border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border) field below as a template starting point. To upload an image to be hosted on the repo: Open a new ticket, drag the image into the txt field, copy the generated url, and please close the window **without** saving the ticket.
 
+##Table of Contents
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)
 * [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)
 * [Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)
@@ -72,6 +73,9 @@ Control for setting border properties.
           'border-color'     => '#444444',
         ),
     );
+
+[Top](#table-of-contents)
+
 ***
 ##Button Set
 Control for setting button set properties.
