@@ -1,5 +1,21 @@
 Documentation is currently being ported from <http://reduxframework.com/docs/user-guide/fields/> feel free to participate! Use the [border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border) field below as a template starting point. To upload an image to be hosted on the repo: Open a new ticket, drag the image into the txt field, copy the generated url, and please close the window **without** saving the ticket.
 
+
+##Table of Contents
+||||
+|---|---|---|
+|[Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#ace-editor)|[Gallery](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#gallery)|[Slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|
+|[Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)|[Group](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#group)|[Slides](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slides)|
+|[Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|[Image Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#image-select)|[Sortable](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sortable)|
+|[Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#checkbox)|[Info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|[Sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#sorter)|
+|[Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color)|[Link Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#link-color)|[Spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spacing)|
+|[Color Gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#color-gradient)|[Media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|[Spinner](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#spinner)|
+|[Date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|[Multi Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|[Switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)|
+|[Dimensions](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#dimensions)|[Password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|[Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|
+|[Divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|[Radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|[Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|
+|[Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|[Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|[Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|
+
+<!--
 ##Table of Contents
 * [Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#ace-editor)
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)
@@ -31,7 +47,7 @@ Documentation is currently being ported from <http://reduxframework.com/docs/use
 * [Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)
 * [Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)
 * [Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)
-
+-->
 ##Ace Editor
 Control for setting the Ace Editor properties.
 
