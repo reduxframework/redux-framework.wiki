@@ -531,6 +531,35 @@ Control for setting media properties.
 
 ***
 ##Multi Text
+Control for multi-text properties.
+
+![Multi Text](https://f.cloud.github.com/assets/3412363/1569564/2788a378-50cc-11e3-8e4c-0a972ede411f.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'media'   | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| options     | array  |          | Array of options.       |
+| default     | string |          | Sets the default value.                     |
+| validate    | string |          | Controls the entered validation.              |
+
+###Example Declaration
+    $fields = array(
+        'id'=>'multi_text',
+        'type' => 'multi_text',
+        'title' => __('Multi Text Option - Color Validated', 'redux-framework-demo'),
+        'validate' => 'color',
+        'subtitle' => __('If you enter an invalid color it will be removed. Try using the text "blue" as a color.  ;)', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo')
+        ),
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
