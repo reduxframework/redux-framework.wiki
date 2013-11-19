@@ -145,7 +145,7 @@ Single Checkbox
         'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'default'  => '1'// 1 = on | 0 = off
-    ),
+    );
 
 Multi Checkbox
 ![Multi Checkbox](https://f.cloud.github.com/assets/3412363/1565388/9519a958-507e-11e3-8681-7660a8b1e165.png)
@@ -170,7 +170,7 @@ Multi Checkbox
             '2' => '0', 
             '3' => '0'
         )
-    ),
+    );
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -201,7 +201,7 @@ Control for setting color properties.
         'subtitle' => __('Pick a background color for the theme (default: #fff).', 'redux-framework-demo'),
         'default'  => '#FFFFFF',
         'validate' => 'color',
-    ),
+    );
 
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
@@ -240,7 +240,7 @@ Control for setting color gradient properties.
             'to'     => '#00897e'
         )
         'validate' => 'color',
-    ),
+    );
 
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
@@ -276,7 +276,7 @@ Control for setting date field properties.
         'subtitle'    => __('No validation can be done on this field type', 'redux-framework-demo'),
         'desc'        => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'placeholder' => 'Click to enter a date'
-    ),
+    );
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -298,7 +298,7 @@ Control for setting content divider properties.
         'id'   =>'divider_1',
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'type' => 'divide'
-    ),
+    );
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -327,7 +327,7 @@ Control for setting the WYSIWYG Editor properties.
         'title'    => __('Editor Text', 'redux-framework-demo'), 
         'subtitle' => __('You can use the shortcodes in the editor text!', 'redux-framework-demo'),
         'default'  => 'Powered by [wp-url]. Built on the [theme-url].',
-    ),
+    );
 
 ###Available Shortcodes
 - [wp-url] 
@@ -399,7 +399,7 @@ Image Layout
             )
         ),
         'default' => '2'
-    )
+    );
 
 Image Select Preset
 ![Image Select Preset](https://f.cloud.github.com/assets/3412363/1568564/342a0ebe-50b3-11e3-90b7-195e0149a96c.png)
@@ -430,7 +430,7 @@ Image Select Preset
                 'presets' => '{"slider1":"1", "slider2":"0", "switch-on":"0"}'
             ),
         ),
-    ),				
+    );				
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -459,7 +459,7 @@ Normal Style
         'id'   => 'info_normal',
         'type' => 'info',
         'desc' => __('This is the info field, if you want to break sections up.', 'redux-framework-demo')
-    ),
+    );
 
 Warning Style
 
@@ -484,7 +484,7 @@ Success Style
         'title' => __('Success!', 'redux-framework-demo'),
         'icon'  => 'el-icon-info-sign',
         'desc'  => __( 'This is an info field with the success style applied, a header and an icon.', 'redux-framework-demo')
-    ),
+    );
 
 ###Notes
 The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
@@ -525,7 +525,7 @@ Control for setting media properties.
         'default'  => array(
             'url'=>'http://s.wordpress.org/style/images/codeispoetry.png'
         ),
-    ),
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -575,11 +575,11 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
         'type'    => 'sorter',
         'title'   => __( 'Activate and order elements', 'redux-framework-demo' ),
         'options' => array(    
-            "disabled"  => array (
+            'disabled'  => array (
                 'element-one'  => 'Element One',
                 'element-two'  => 'Element Two'
             ), 
-            "enabled"   => array (
+            'enabled'   => array (
                 'element-three' => 'Element Three',
                 'element-four'  => 'Element Four'
             )
