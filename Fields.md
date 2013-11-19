@@ -724,6 +724,36 @@ Multi Select
 
 ***
 ##Slider
+Control for setting slider properties.
+![Slider](https://f.cloud.github.com/assets/3412363/1569829/89251a12-50d6-11e3-9198-351873debbe5.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'slider' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+| min         | string | 0         | Sets the minimum slider value.             |
+| max         | string | 1         | Sets the maximum slider value.             |
+| step        | string | 1         | Sets the slider step value.                |
+
+###Example Declaration
+    $fields = array(
+        'id'      => 'opt_slider',
+        'type'    => 'slider', 
+        'title'   => __('JQuery UI Slider Example 1', 'redux-framework-demo'),
+        'desc'    => __('JQuery UI slider description. Min: 1, max: 500, step: 3, default value: 45', 'redux-framework-demo'),
+        'default' => '45',
+        'min'     => '1',
+        'step'    => '3',
+        'max'     => '500',
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
