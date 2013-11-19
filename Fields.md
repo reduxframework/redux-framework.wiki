@@ -696,6 +696,45 @@ The `style` argument accepts one of the following: `normal`,`info`,`warning`,`su
 ##Link Color
 Control for setting link color properties.
 
+![Link Color](https://f.cloud.github.com/assets/3412363/1575411/a1e2aa02-514d-11e3-8abb-2b0adef2548b.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'link_color'| Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | array |          | Sets the default value.  See options below   |
+| regular     | bool  | true     | Flag to display the regular color option.    |
+| hover       | bool  | true     | Flag to display the hover color option.      |
+| active      | bool  | true     | Flag to display the active color option.     |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| regular     | string |          | Sets the default regular color.             |
+| hover       | string |          | Sets the default hover color.               |
+| active      | string |          | Sets the default active color.              |
+
+###Example Declaration
+    $fields = array(
+        'id'       => 'opt_link-color',
+        'type'     => 'link_color',
+        'title'    => __('Links Color Option', 'redux-framework-demo'),
+        'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default'  => array(
+            'regular'  => '#1e73be', // blue
+            'hover'    => '#dd3333', // red
+            'active'   => '#8224e3'  // purple
+        )
+    );
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
