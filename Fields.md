@@ -456,6 +456,29 @@ Control for setting the WYSIWYG Editor properties.
 ##Gallery
 Control for setting gallery properties.
 
+![Gallery](https://f.cloud.github.com/assets/3412363/1575056/785f1e54-5148-11e3-9623-1567a3adda68.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'gallery' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+
+###Example Declaration
+    $fields = array(
+        'id' => 'opt_gallery',
+        'type' => 'gallery',
+        'title' => __('Add/Edit Gallery', 'redux-framework-demo'),
+        'subtitle' => __('Create a new Gallery by selecting existing or uploading new images using the WordPress native uploader', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+    );
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
