@@ -94,7 +94,7 @@ The `theme` argument accepts:
 ##Border
 Control for setting border properties.
 
-![Border Field](https://f.cloud.github.com/assets/1557390/1563931/a79da478-5068-11e3-9431-2fbb4571edc5.png)
+![Border Field](https://f.cloud.github.com/assets/3412363/1577088/1b5e572e-5166-11e3-9673-e5f5e832f409.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
@@ -104,13 +104,13 @@ Control for setting border properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
-| all         | bool   | true     | enable all borders as one value             |
-| left        | bool   | true     | enable value field for left border          |
-| right       | bool   | true     | enable value field for right border         |
-| top         | bool   | true     | enable value field for top border           |
-| bottom      | bool   | true     | enable value field for bottom border        |
-| style       | bool   | true     | enable style select field                   |
-| color       | bool   | true     | enable color picker field                   |
+| all         | bool   | true     | Enable all borders as one value             |
+| left        | bool   | true     | Enable value field for left border          |
+| right       | bool   | true     | Enable value field for right border         |
+| top         | bool   | true     | Enable value field for top border           |
+| bottom      | bool   | true     | Enable value field for bottom border        |
+| style       | bool   | true     | Enable style select field                   |
+| color       | bool   | true     | Enable color picker field                   |
 | default     | array  |          | Array of default values. See options below. |
 
 ###Default options
@@ -123,24 +123,24 @@ Control for setting border properties.
 | border-bottom | string        |       | Set the bottom of the border.                               |
 | border-left | string        |       | Set the left position of the border.                          |
 | border-width | string        |       | Set the width of the border.                               |
+Note: It is only necessary to set the `border-width` default when `all` is set to true.
 
 ###Example Declaration
     $fields[] = array( 
-        'title'       => 'Footer Top Border',
-        'desc'        => 'Select the border options for your Footer',
-        'id'          => 'footer_border_top',
-        'type'        => 'border',
-        'all'         => false, 
-        'left'        => false,
-        'right'       => false,
-        'top'         => true,
-        'bottom'      => true, 
-
-        'default'     => array( 
-          'border-width'     => '2',
-          'border-style'     => 'solid',
-          'border-color'     => '#444444',
-        ),
+        'id'       => 'header-border',
+        'type'     => 'border',
+        'title'    => __('Header Border Option', 'redux-framework-demo'),
+        'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
+        'output'   => array('.site-header'), // An array of CSS selectors to apply this font style to
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
     );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
