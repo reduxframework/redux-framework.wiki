@@ -112,6 +112,7 @@ Control for setting border properties.
 | style       | bool   | true     | Enable style select field                   |
 | color       | bool   | true     | Enable color picker field                   |
 | default     | array  |          | Array of default values. See options below. |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
 
 ###Default options
 | Name         | Type          | Default | Description.                                               |
@@ -131,7 +132,7 @@ Note: It is only necessary to set the `border-width` default when `all` is set t
         'type'     => 'border',
         'title'    => __('Header Border Option', 'redux-framework-demo'),
         'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
-        'output'   => array('.site-header'), // An array of CSS selectors to apply this font style to
+        'output'   => array('.site-header'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'default' => array(
             'border-color'  => '#1e73be', 
