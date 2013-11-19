@@ -477,7 +477,7 @@ Control for setting info box properties.
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
 | style       | string |          | Sets the mode of the info box.  See Notes below.             |
-| raw_html    | string |          | Sets the raw HTML to use in the description field.  |
+| raw_html    | bool   |          | Sets the raw HTML flag so HTML may be used in the description field.  |
 | icon        | string |          | Set the icon to use into the info box.  |
 
 ###Example Declaration
