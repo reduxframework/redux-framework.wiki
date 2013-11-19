@@ -441,7 +441,7 @@ Control for setting info box properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'editor' | Controls the field type.                    |
+| type        | string | 'info'   | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | desc        | string |          | Description of item to be displayed.        |
@@ -449,6 +449,42 @@ Control for setting info box properties.
 | style       | string |          | Sets the mode of the info box.  See Notes below.             |
 | raw_html    | string |          | Append any number of classes to the field.  |
 | icon        | string |          | Append any number of classes to the field.  |
+
+###Example Declaration
+Normal Style
+
+![Info](https://f.cloud.github.com/assets/3412363/1569159/edbda858-50be-11e3-9d49-3af67b598e22.png)
+
+    $fields = array(
+        'id'=>'info_normal',
+        'type' => 'info',
+        'desc' => __('This is the info field, if you want to break sections up.', 'redux-framework-demo')
+    ),
+
+Warning Style
+
+![Info Warning](https://f.cloud.github.com/assets/3412363/1569169/221c1d50-50bf-11e3-8819-83aaebee946d.png)
+
+    $fields = array(
+        'id'    => 'info_warning',
+        'type'  => 'info',
+        'title' => __('Danger, Will Robinson!', 'redux-framework-demo'),
+        'style' => 'warning',
+        'desc'  => __('This is an info field with the warning style applied and a header.', 'redux-framework-demo')
+    );
+
+Success Style
+
+![Info Success](https://f.cloud.github.com/assets/3412363/1569170/2d5bdaac-50bf-11e3-9695-7176ba9db820.png)
+
+    $fields = array(
+        'id'    => 'info_success',
+        'type'  => 'info',
+        'style' => 'success',
+        'title' => __('Success!', 'redux-framework-demo'),
+        'icon'  => 'el-icon-info-sign',
+        'desc'  => __( 'This is an info field with the success style applied, a header and an icon.', 'redux-framework-demo')
+    ),
 
 ###Notes
 The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
