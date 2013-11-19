@@ -51,6 +51,43 @@ Documentation is currently being ported from <http://reduxframework.com/docs/use
 ##Ace Editor
 Control for setting the Ace Editor properties.
 
+![Ace Editor](https://f.cloud.github.com/assets/3412363/1574325/110f1fbc-513c-11e3-9e02-2c5038e44b43.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'ace_editor' | Controls the field type.                |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | array  |          | Array of default values. |
+| mode        | string |'javascript' | Sets the language mode of the editor.  See options below |
+| theme       | string |'monokai' | Sets the theme of the editor.  See options below |
+
+###Mode Options
+The `mode` argument accepts:
+`css`,`html`,`javascript`,`json`,`less`,`markdown`,`mysql`,`php`,`plain_text`,`sass`,`scss`,`text`,`xml`
+
+###Theme Options
+The `theme` argument accepts:
+`chrome`,`monokai`
+
+###Example Declaration
+    $fields = array(
+        'id'=>'css_editor',
+        'type' => 'ace_editor',
+        'title' => __('CSS Code', 'redux-framework-demo'), 
+        'subtitle' => __('Paste your CSS code here.', 'redux-framework-demo'),
+        'mode' => 'css',
+        'theme' => 'monokai',
+        'desc' => 'Possible modes can be found at <a href="http://ace.c9.io" target="_blank">http://ace.c9.io/</a>.',
+        'default' => "#header{\nmargin: 0 auto;\n}"
+    );
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -77,11 +114,11 @@ Control for setting border properties.
 | default     | array  |          | Array of default values. See options below. |
 
 ###Default options
-| Name          | Type          | Default | Description.                                                     |
-|---------------|---------------|---------|------------------------------------------------------------------|
-| border-color  | string        |         | Define the hash of a color to be set as default.                 |
-| border-style  | option select |         | Set the CSS border option to: solid, dotted, dashed, or none.    |
-| border-width  | string        |         | Set the width of the border.                                     |      
+| Name         | Type          | Default | Description.                                               |
+|--------------|---------------|---------|------------------------------------------------------------|
+| border-color | string        |       | Define the hash of a color to be set as default.             |
+| border-style | option select |       | Set the CSS border option to: solid, dotted, dashed, or none.|
+| border-width | string        |       | Set the width of the border.                               |      
 
 ###Example Declaration
     $fields[] = array( 
