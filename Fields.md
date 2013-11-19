@@ -117,7 +117,7 @@ Control for setting border properties.
 | Name         | Type          | Default | Description.                                               |
 |--------------|---------------|---------|------------------------------------------------------------|
 | border-color | string        |       | Define the hash of a color to be set as default.             |
-| border-style | option select |       | Set the CSS border option to: solid, dotted, dashed, or none.|
+| border-style | string        |       | Set the CSS border option to: `solid`, `dotted`, `dashed`, or `none`.|
 | border-top   | string        |       | Set the top of the border.                               |      
 | border-right | string        |       | Set the right position of the border.                       |
 | border-bottom | string        |       | Set the bottom of the border.                               |
