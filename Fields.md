@@ -538,7 +538,7 @@ Control for multi-text properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'media'   | Controls the field type.                    |
+| type        | string | 'multi_text'   | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
@@ -565,6 +565,41 @@ Control for multi-text properties.
 
 ***
 ##Password
+Control for password properties.
+
+![Password](https://f.cloud.github.com/assets/3412363/1569611/b315e922-50cd-11e3-8a48-b2520d988297.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'password'   | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+| placeholder | array |          | Array of placeholder values.  See options below.    |
+| username    | bool | false     | Flag to include username field.                     |
+
+###Placeholder Options
+| Name     | Type   | Default | Description                              |
+|----------|--------|---------|------------------------------------------|
+| username | string |         | Placeholder text for the username field. |
+| password | string |         | Placeholder text for the password field. |
+
+###Example Declaration
+    $fields = array(
+        'id'          => 'opt_password',
+        'type'        => 'password',
+        'username'    => true,
+        'title'       => 'SMTP Account',
+        'placeholder' => array(
+            'username'   => 'Enter your Username'
+        )
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -659,7 +694,7 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#info)|X|X||X||X||||||||||X|X|X||||||||||||||||||||||
 [media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#media)|X|X|X|X|X|X|X||X||X|X|||||||X|X||||||||||||||||||||
 [multi_text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|X|X|X|X|X|X|X|X|X|||||||||||||||||||||||||||||||
-[password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|X|X|X|X|X|X|X||X||||||||||||X|||||||||||||||||||
+[password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|X|X|X|X|X|X|X||X||||X||||||||X|||||||||||||||||||
 [radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|X|X|X|X|X|X|X|X|X|X||||||||||||||||||||||||||||||
 [select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|X|X|X|X|X|X|X|X|X|X|X||X|||||||||X||||||||||||||||||
 [slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|X|X|X|X|X|X|X||X||||||||||||||X|X|X|||||||||||||||
