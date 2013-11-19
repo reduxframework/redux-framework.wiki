@@ -205,6 +205,7 @@ Control for setting color properties.
 
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -244,6 +245,7 @@ Control for setting color gradient properties.
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
