@@ -289,6 +289,41 @@ Control for setting content divider properties.
 
 ***
 ##Editor
+Control for setting the WYSIWYG Editor properties.
+
+![Editor](https://f.cloud.github.com/assets/3412363/1568377/273391f8-50ae-11e3-8433-f0e734190c9f.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'editor' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+
+###Example Declaration
+    $fields = array(
+        'id'=>'editor-text',
+        'type' => 'editor',
+        'title' => __('Editor Text', 'redux-framework-demo'), 
+        'subtitle' => __('You can use the shortcodes in the editor text!', 'redux-framework-demo'),
+        'default' => 'Powered by [wp-url]. Built on the [theme-url].',
+    ),
+
+###Available Shortcodes
+- [wp-url] 
+- [site-url] 
+- [theme-url] 
+- [login-url] 
+- [logout-url] 
+- [site-title] 
+- [site-tagline] 
+- [current-year]
 
 ***
 ##Image Select
