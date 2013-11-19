@@ -349,6 +349,7 @@ Control for setting date field properties.
 Control for setting the dimensions properties.
 
 ![Dimensions](https://f.cloud.github.com/assets/3412363/1574714/78196900-5142-11e3-8445-e5c680abf014.png)
+
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
 | type        | string | 'editor' | Controls the field type.                    |
