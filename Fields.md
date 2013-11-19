@@ -74,7 +74,7 @@ Control for setting border properties.
         ),
     );
 
-[Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Button Set
@@ -112,6 +112,8 @@ Control for setting button set properties.
         ), 
         'default'  => '2'
     );
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Checkbox
 Control for setting checkbox properties.
@@ -169,6 +171,8 @@ Multi Checkbox
             '3' => '0'
         )
     ),
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
 ***
 ##Color
 Control for setting color properties.
@@ -201,6 +205,7 @@ Control for setting color properties.
 
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Color Gradient
@@ -239,6 +244,7 @@ Control for setting color gradient properties.
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Date
@@ -269,6 +275,7 @@ Control for setting date field properties.
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'placeholder' => 'Click to enter a date'
     ),
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Divide
@@ -290,6 +297,7 @@ Control for setting content divider properties.
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'type' => 'divide'
     ),
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Editor
@@ -328,6 +336,7 @@ Control for setting the WYSIWYG Editor properties.
 - [site-title] 
 - [site-tagline] 
 - [current-year]
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Image Select
