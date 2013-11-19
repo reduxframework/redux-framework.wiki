@@ -498,7 +498,47 @@ Control for setting group properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| groupname   | string |          | Sets the name of the group.                 |
+| subfields   | array |          | Provide arrays of data to include in the group. |
 
+###Example Declaration
+    $fields = array(
+        'id'        => 'opt_group',
+        'type'      => 'group', //doesn't need to be called for callback fields
+        'title'     => __('Group', 'redux-framework-demo'), 
+        'subtitle'  => __('Group any items together.', 'redux-framework-demo'),
+        'desc'      => __('No limit as to what you can group. Just don\'t try to group a group.', 'redux-framework-demo'),
+        'groupname' => __('Group', 'redux-framework-demo'), // Group name
+        'subfields' => 
+            array(
+                array(
+                    'id'       => 'switch-fold',
+                    'type'     => 'switch', 
+                    'title'    => __('testing fold with Group', 'redux-framework-demo'),
+                    'subtitle' => __('Look, it\'s on!', 'redux-framework-demo'),
+                    'default'  => 1,
+                ),	
+                array(
+                    'id'       => 'text-group',
+                    'type'     => 'text',
+                    'title'    => __('Text', 'redux-framework-demo'), 
+                    'subtitle' => __('Here you put your subtitle', 'redux-framework-demo'),
+                    'required' => array('switch-fold', '=' , '1'),
+                ),
+                array(
+                    'id'       => 'select-group',
+                    'type'     => 'select',
+                    'title'    => __('Testing select', 'redux-framework-demo'), 
+                    'subtitle' => __('Select your themes alternative color scheme.', 'redux-framework-demo'),
+                    'options'  => array(
+                        'default.css' => 'default.css', 
+                        'color1.css'  => 'color1.css'
+                    ),
+                    'default'  => 'default.css',
+                ),
+            ),
+        ),			
+    );
 
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
