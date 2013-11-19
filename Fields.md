@@ -571,24 +571,19 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 
 ###Example Declaration
     $fields[] = array( 
-    
-    'id'          => 'shoestrap_entry_meta_config',
-    
-    'title'       => __( 'Activate and order elements', 'shoestrap' ),
-     
-    'options'     => array(    
-      "disabled"  => array (
-        "element-one"    => "Element One",
-        "element-two"  => "Element Two"
-      ), 
-    
-      "enabled" => array (
-        "element-three"  => "Element Three",
-        "element-four"  => "Element Four"
-      )
-    ),
-  
-    'type'        => 'sorter'
+        'id'      => 'opt_sorter',
+        'type'    => 'sorter',
+        'title'   => __( 'Activate and order elements', 'redux-framework-demo' ),
+        'options' => array(    
+            "disabled"  => array (
+                'element-one'  => 'Element One',
+                'element-two'  => 'Element Two'
+            ), 
+            "enabled"   => array (
+                'element-three' => 'Element Three',
+                'element-four'  => 'Element Four'
+            )
+        ),
     );
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
