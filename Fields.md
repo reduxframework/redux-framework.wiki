@@ -74,7 +74,7 @@ Control for setting border properties.
         ),
     );
 
-[Top](#table-of-contents)
+[Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
 ##Button Set
