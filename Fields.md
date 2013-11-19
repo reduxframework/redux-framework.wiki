@@ -1007,6 +1007,29 @@ Control for setting slider properties.
 ##Slides
 Control for setting the slides properties.
 
+![Slides](https://f.cloud.github.com/assets/3412363/1575597/31edabc2-5150-11e3-8e72-3819ed12e976.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'slides' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+
+###Example Declaration
+    $fields = array(
+        'id'       => 'opt_slides',
+        'type'     => 'slides',
+        'title'    => __('Slides Options', 'redux-framework-demo'),
+        'subtitle' => __('Unlimited slides with drag and drop sortings.', 'redux-framework-demo'),
+        'desc'     => __('This field will store all slides values into a multidimensional array to use into a foreach loop.', 'redux-framework-demo')
+    ),
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
