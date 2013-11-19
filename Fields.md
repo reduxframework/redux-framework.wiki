@@ -64,7 +64,7 @@ Control for setting the Ace Editor properties.
 | class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
-| default     | array  |          | Array of default values. |
+| default     | string |          | Default value.                              |
 | mode        | string |'javascript' | Sets the language mode of the editor.  See options below |
 | theme       | string |'monokai' | Sets the theme of the editor.  See options below |
 
@@ -347,6 +347,23 @@ Control for setting date field properties.
 ***
 ##Dimensions
 Control for setting the dimensions properties.
+
+![Dimensions](https://f.cloud.github.com/assets/3412363/1574714/78196900-5142-11e3-8445-e5c680abf014.png)
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'editor' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | array |           | Sets the default value.  See options below.  |
+| units       | string/array | px | Specifies the unit value. |
+| units_extended | bool | false   | Flag to allow users to select any type of unit. |
+| height       | bool | true      | Flag to display the height input. |
+| width       | bool | true       | Flag to display the width input. |
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
