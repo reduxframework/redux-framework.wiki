@@ -118,7 +118,11 @@ Control for setting border properties.
 |--------------|---------------|---------|------------------------------------------------------------|
 | border-color | string        |       | Define the hash of a color to be set as default.             |
 | border-style | option select |       | Set the CSS border option to: solid, dotted, dashed, or none.|
-| border-width | string        |       | Set the width of the border.                               |      
+| border-top   | string        |       | Set the top of the border.                               |      
+| border-right | string        |       | Set the right position of the border.                       |
+| border-bottom | string        |       | Set the bottom of the border.                               |
+| border-left | string        |       | Set the left position of the border.                          |
+| border-width | string        |       | Set the width of the border.                               |
 
 ###Example Declaration
     $fields[] = array( 
