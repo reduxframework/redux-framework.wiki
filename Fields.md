@@ -654,6 +654,71 @@ Control for radio properties.
 
 ***
 ##Select
+Control for select properties.
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'select' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| fold        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Sets the default value.                     |
+| options     | array  |          | Array of options.       |
+| data        | string |          | Populate the options value with WordPress values.  See options below.    |
+| args        | string/array |      | WordPress arguments for the specific data being retrieved.                     |
+| width       | string  | 40%      | Sets the width of the select field.       |
+| multi       | bool    | false    | Enabled the multi-select variation of the select field.       |
+| placeholder | string  |          | Sets the default text to be displayed.       |
+
+###Wordpress Values
+- category/categories 
+- menu/menus
+- menu_location/menu_locations 
+- page/pages
+- post/posts
+- post_type/post_types
+- tag/tags
+
+###Example Declaration
+Standard Select
+![Select](https://f.cloud.github.com/assets/3412363/1569797/d77655e8-50d4-11e3-8580-cf1eba05ea7e.png)
+
+    $fields = array(
+        'id'       => 'opt_select',
+        'type'     => 'select',
+        'title'    => __('Select Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        // Must provide key => value pairs for select options
+        'options'  => array(
+            '1' => 'Opt 1',
+            '2' => 'Opt 2',
+            '3' => 'Opt 3'
+        ),
+        'default'  => '2',
+    );
+Multi Select
+![Multi Select](https://f.cloud.github.com/assets/3412363/1569753/520e4200-50d2-11e3-85e4-7807855811a0.png)
+
+    $fields = array(
+        'id'       => 'opt_multi_select',
+        'type'     => 'select',
+        'multi'    => true,
+        'title'    => __('Multi Select Option', 'redux-framework-demo'), 
+        'subtitle' => __('No validation can be done on this field type', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        //Must provide key => value pairs for radio options
+        'options'  => array(
+            '1' => 'Opt 1',
+            '2' => 'Opt 2',
+            '3' => 'Opt 3'),
+        'default'  => array('2','3')
+    );
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
