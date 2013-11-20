@@ -27,7 +27,7 @@ function removePanelCSS() {
   wp_dequeue_style( 'redux-css' );
 }
 // This example assumes your opt_name is set to redux_demo, replace with your opt_name value
-add_action('redux-enqueue-redux_demo', 'removePanelCSS');
+add_action( 'redux/page/redux_demo/enqueue', 'removePanelCSS' );
 ```
 
 ## The Complete Solution
@@ -47,7 +47,7 @@ function addAndOverridePanelCSS() {
   wp_enqueue_style('redux-custom-css');
 }
 // This example assumes your opt_name is set to redux_demo, replace with your opt_name value
-add_action('redux-enqueue-redux_demo', 'addAndOverridePanelCSS');
+add_action( 'redux/page/redux_demo/enqueue', 'addAndOverridePanelCSS' );
 ```
 
 There you have it. Full CSS override. Have fun developers, the power is in your hands!
