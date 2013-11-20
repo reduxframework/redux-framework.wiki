@@ -18,7 +18,7 @@ function newIconFont() {
     );	
     wp_enqueue_style( 'redux-font-awesome' );
 }
-// This assumes your opt_name is redux_demo
+// This example assumes your opt_name is set to redux_demo, replace with your opt_name value
 add_action( 'redux/page/redux_demo/enqueue', 'newIconFont' );
 ```
 
