@@ -1102,7 +1102,10 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 The first parameter of the value pair must be a string type representing a unique ID for the element.  The second parameter must be a string type representing the display name of the element.  See the code below for an example.
 
 ###Example Declaration
-    $fields = array(
+
+```php
+<?php
+$fields = array(
         'id'      => 'homepage_blocks',
         'type'    => 'sorter',
         'title'   => 'Homepage Layout Manager',
@@ -1119,7 +1122,9 @@ The first parameter of the value pair must be a string type representing a uniqu
                 'placebo'    => 'placebo', //REQUIRED!
             )
         ),
-    );
+);
+?>
+```
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -1127,7 +1132,7 @@ The first parameter of the value pair must be a string type representing a uniqu
 ##Spacing
 Control for setting spinner properties.
 
-![Spinner](https://f.cloud.github.com/assets/3412363/1577157/11b758be-5167-11e3-8dc8-1e230492a6c9.png)
+![Spacing](https://f.cloud.github.com/assets/3412363/1577157/11b758be-5167-11e3-8dc8-1e230492a6c9.png)
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
