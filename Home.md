@@ -9,3 +9,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 ###TOC
 * [[Getting Started]]
 * [[Fields]]
+
+### Advanced
+* [[Custom Panel CSS]]
+* [[Adding Another Icon Web Font]]
