@@ -1281,7 +1281,42 @@ Note: The asterisk at the beginning of these values is a wildcard value to be re
 ##Spinner
 Control for setting spinner properties.
 
+![Spinner](https://f.cloud.github.com/assets/3412363/1587577/42bc2ba8-523c-11e3-8600-0333c96d9cf7.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'spinner' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string  |          | Default spinner value. |
+| min         | string  | 0        | The minimum spinner value. |
+| max         | string  | 1        | The maximum spinner value. |
+| step        | string  | 1        | The spinner step value. |
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+
+###Example Declaration
+```php
+<?php
+    $fields = array(
+        'id'       => 'opt_spinner',
+        'type'     => 'spinner', 
+        'title'    => __('JQuery UI Spinner Example 1', 'redux-framework-demo'),
+        'subtitle' => __('No validation can be done on this field type','redux-framework-demo'),
+        'desc'     => __('JQuery UI spinner description. Min:20, max: 100, step:20, default value: 40', 'redux-framework-demo'),
+        'default'  => '40',
+        'min'      => '20',
+        'step'     => '20',
+        'max'      => '100',
+    );
+?>
+```
 
 ***
 ##Switch
