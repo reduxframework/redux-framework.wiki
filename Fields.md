@@ -1145,13 +1145,22 @@ Control for setting spinner properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
-| default     | array  |          | Array of defaults.  See options below. |
+| default     | array  |          | Array of defaults.  See options *and* note below. |
 | mode        | string | padding  | Set to `absolute`, `padding`, or `margin`. |
 | units       | array/string  |   | String or Array of units.  Options include `px`,`em`, and `%` |
 | units_extended | bool  | false  | Allow users to select any type of unit. |
 | display_units | bool  | true | Flag to hide units is units are specified. |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
 
+###Default options
+| Name         | Type      | Default | Description.                                               |
+|--------------|-----------|---------|------------------------------------------------------------|
+| *-top    | string        |         | Set the top spacer value.                                  |      
+| *-right  | string        |         | Set the right spacer value.                                |
+| *-bottom | string        |         | Set the bottom spacer value.                               |
+| *-left   | string        |         | Set the left spacer value.                                 |
+
+Note: The asterisk at the beginning of these values is a wildcard value to be replace with the `mode` name.  For example, if the chosen `mode` is `margin`, the default names would be specified as `margin-top`, `margin-left`, etc.  If the chosen `mode` is `padding`, the default names would be specified as `padding-top`, `padding-left`, etc.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
