@@ -16,7 +16,7 @@ function addPanelCSS() {
     wp_enqueue_style('redux-custom-css');
 }
 // This example assumes your opt_name is set to redux_demo, replace with your opt_name value
-add_action('redux-enqueue-redux_demo', 'addPanelCSS');
+add_action( 'redux/page/redux_demo/enqueue', 'addPanelCSS' );
 ```
 
 ## Replacing CSS
