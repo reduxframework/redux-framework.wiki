@@ -77,6 +77,8 @@ The `theme` argument accepts:
 `chrome`,`monokai`
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'css_editor',
         'type'     => 'ace_editor',
@@ -87,7 +89,8 @@ The `theme` argument accepts:
         'desc'     => 'Possible modes can be found at <a href="http://ace.c9.io" target="_blank">http://ace.c9.io/</a>.',
         'default'  => "#header{\nmargin: 0 auto;\n}"
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -127,6 +130,8 @@ Control for setting border properties.
 Note: It is only necessary to set the `border-width` default when `all` is set to true.
 
 ###Example Declaration
+```php
+<?php
     $fields[] = array( 
         'id'       => 'header-border',
         'type'     => 'border',
@@ -143,7 +148,8 @@ Note: It is only necessary to set the `border-width` default when `all` is set t
             'border-left'   => '3px'
         )
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -167,6 +173,8 @@ Control for setting button set properties.
 | options     | array  |          | Array of optional values. |
 
 ###Example Declaration
+```php
+<?php
     $field = array(
         'id'       =>'opt_button_set',
         'type'     => 'button_set',
@@ -182,6 +190,8 @@ Control for setting button set properties.
         ), 
         'default'  => '2'
     );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -208,6 +218,8 @@ Control for setting checkbox properties.
 Single Checkbox
 ![Checkbox](https://f.cloud.github.com/assets/3412363/1565303/f02092aa-507c-11e3-8fb0-ac4b3877005d.png)
 
+```php
+<?php
     $field = array(
         'id'       => 'opt_checkbox',
         'type'     => 'checkbox',
@@ -216,10 +228,12 @@ Single Checkbox
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'default'  => '1'// 1 = on | 0 = off
     );
-
+?>
+```
 Multi Checkbox
 ![Multi Checkbox](https://f.cloud.github.com/assets/3412363/1565388/9519a958-507e-11e3-8681-7660a8b1e165.png)
-
+```php
+<?php
     $field = array(
         'id'       => 'opt_multi_checkbox',
         'type'     => 'checkbox',
@@ -241,6 +255,8 @@ Multi Checkbox
             '3' => '0'
         )
     );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -264,6 +280,8 @@ Control for setting color properties.
 | validate    | string | 'color'  | Controls the color validation.              |
 
 ###Example Declaration
+```php
+<?php
     $field = array(
         'id'       => 'color-background',
         'type'     => 'color',
@@ -272,7 +290,8 @@ Control for setting color properties.
         'default'  => '#FFFFFF',
         'validate' => 'color',
     );
-
+?>
+```
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
 
@@ -299,6 +318,8 @@ Control for setting color gradient properties.
 | validate    | string | 'color'  | Controls the color validation.              |
 
 ###Example Declaration
+```php
+<?php
     $field = array(
         'id'       => 'color-gradient',
         'type'     => 'color_gradient',
@@ -311,7 +332,8 @@ Control for setting color gradient properties.
         )
         'validate' => 'color',
     );
-
+?>
+```
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
@@ -339,6 +361,8 @@ Control for setting date field properties.
 | placeholder | string |          | Sets the default text to be displayed.      |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'          => 'opt_date',
         'type'        => 'date',
@@ -347,6 +371,8 @@ Control for setting date field properties.
         'desc'        => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'placeholder' => 'Click to enter a date'
     );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -380,6 +406,8 @@ Control for setting the dimensions properties.
 Note:  The `name` argument also serves as the input placeholder when no value is present.  It is acceptable to capitalize them, if desired.
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_dimensions',
         'type'     => 'dimensions',
@@ -392,7 +420,8 @@ Note:  The `name` argument also serves as the input placeholder when no value is
             'Height'  => '100'
         ),
     ),
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -410,11 +439,15 @@ Control for setting content divider properties.
 | class       | string |          | Append any number of classes to the field.  |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'   =>'divider_1',
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'type' => 'divide'
     );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -437,6 +470,8 @@ Control for setting the WYSIWYG Editor properties.
 | default     | string |          | Sets the default value.                     |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'editor-text',
         'type'     => 'editor',
@@ -444,7 +479,8 @@ Control for setting the WYSIWYG Editor properties.
         'subtitle' => __('You can use the shortcodes in the editor text!', 'redux-framework-demo'),
         'default'  => 'Powered by [wp-url]. Built on the [theme-url].',
     );
-
+?>
+```
 ###Available Shortcodes
 - [wp-url] 
 - [site-url] 
@@ -476,6 +512,8 @@ Control for setting gallery properties.
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_gallery',
         'type'     => 'gallery',
@@ -483,7 +521,8 @@ Control for setting gallery properties.
         'subtitle' => __('Create a new Gallery by selecting existing or uploading new images using the WordPress native uploader', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -507,6 +546,8 @@ Control for setting group properties.
 | subfields   | array |          | Provide arrays of data to include in the group. |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'        => 'opt_group',
         'type'      => 'group', //doesn't need to be called for callback fields
@@ -544,7 +585,8 @@ Control for setting group properties.
             ),
         ),			
     );
-
+?>
+```
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
@@ -574,6 +616,8 @@ Control for setting image select properties.
 Image Layout
 ![Image Select Layout](https://f.cloud.github.com/assets/3412363/1568558/1c4fdbfc-50b3-11e3-8a58-c7b3998a2822.png)
 
+```php
+<?php
     $fields = array(
         'id'       => 'opt_layout',
         'type'     => 'image_select',
@@ -607,10 +651,14 @@ Image Layout
         ),
         'default' => '2'
     );
+?>
+```
 
 Image Select Preset
 ![Image Select Preset](https://f.cloud.github.com/assets/3412363/1568564/342a0ebe-50b3-11e3-90b7-195e0149a96c.png)
 
+```php
+<?php
     $fields = array(
         'id'       => 'opt_presets',
         'type'     => 'image_select', 
@@ -638,7 +686,8 @@ Image Select Preset
             ),
         ),
     );				
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -662,16 +711,21 @@ Normal Style
 
 ![Info](https://f.cloud.github.com/assets/3412363/1569159/edbda858-50be-11e3-9d49-3af67b598e22.png)
 
+```php
+<?php
     $fields = array(
         'id'   => 'info_normal',
         'type' => 'info',
         'desc' => __('This is the info field, if you want to break sections up.', 'redux-framework-demo')
     );
-
+?>
+```
 Warning Style
 
 ![Info Warning](https://f.cloud.github.com/assets/3412363/1569169/221c1d50-50bf-11e3-8819-83aaebee946d.png)
 
+```php
+<?php
     $fields = array(
         'id'    => 'info_warning',
         'type'  => 'info',
@@ -679,11 +733,15 @@ Warning Style
         'style' => 'warning',
         'desc'  => __('This is an info field with the warning style applied and a header.', 'redux-framework-demo')
     );
+?>
+```
 
 Success Style
 
 ![Info Success](https://f.cloud.github.com/assets/3412363/1569170/2d5bdaac-50bf-11e3-9695-7176ba9db820.png)
 
+```php
+<?php
     $fields = array(
         'id'    => 'info_success',
         'type'  => 'info',
@@ -692,7 +750,8 @@ Success Style
         'icon'  => 'el-icon-info-sign',
         'desc'  => __( 'This is an info field with the success style applied, a header and an icon.', 'redux-framework-demo')
     );
-
+?>
+```
 ###Notes
 The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
 
@@ -727,6 +786,8 @@ Control for setting link color properties.
 | active      | string |          | Sets the default active color.              |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_link-color',
         'type'     => 'link_color',
@@ -739,7 +800,8 @@ Control for setting link color properties.
             'active'   => '#8224e3'  // purple
         )
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -766,6 +828,8 @@ Control for setting media properties.
 | preview     | bool   | true     | Flag to display a preview of the image.      |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_media',
         'type'     => 'media', 
@@ -777,7 +841,8 @@ Control for setting media properties.
             'url'=>'http://s.wordpress.org/style/images/codeispoetry.png'
         ),
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -802,6 +867,8 @@ Control for multi-text properties.
 | validate    | string |          | Controls the entered validation.              |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'=>'multi_text',
         'type' => 'multi_text',
@@ -811,7 +878,8 @@ Control for multi-text properties.
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo')
         ),
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -842,6 +910,8 @@ Control for password properties.
 | password | string |         | Placeholder text for the password field. |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'          => 'opt_password',
         'type'        => 'password',
@@ -851,7 +921,8 @@ Control for password properties.
             'username'   => 'Enter your Username'
         )
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -886,6 +957,8 @@ Control for radio properties.
 - tag/tags
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_radio',
         'type'     => 'radio',
@@ -900,7 +973,8 @@ Control for radio properties.
         ),
         'default' => '2'
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -939,6 +1013,8 @@ Control for select properties.
 Standard Select
 ![Select](https://f.cloud.github.com/assets/3412363/1569797/d77655e8-50d4-11e3-8580-cf1eba05ea7e.png)
 
+```php
+<?php
     $fields = array(
         'id'       => 'opt_select',
         'type'     => 'select',
@@ -953,9 +1029,14 @@ Standard Select
         ),
         'default'  => '2',
     );
+?>
+```
+
 Multi Select
 ![Multi Select](https://f.cloud.github.com/assets/3412363/1569753/520e4200-50d2-11e3-85e4-7807855811a0.png)
 
+```php
+<?php
     $fields = array(
         'id'       => 'opt_multi_select',
         'type'     => 'select',
@@ -970,7 +1051,8 @@ Multi Select
             '3' => 'Opt 3'),
         'default'  => array('2','3')
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -995,6 +1077,8 @@ Control for setting slider properties.
 | step        | string | 1         | Sets the slider step value.                |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'      => 'opt_slider',
         'type'    => 'slider', 
@@ -1005,7 +1089,8 @@ Control for setting slider properties.
         'step'    => '3',
         'max'     => '500',
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -1027,6 +1112,8 @@ Control for setting the slides properties.
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'opt_slides',
         'type'     => 'slides',
@@ -1034,7 +1121,8 @@ Control for setting the slides properties.
         'subtitle' => __('Unlimited slides with drag and drop sortings.', 'redux-framework-demo'),
         'desc'     => __('This field will store all slides values into a multidimensional array to use into a foreach loop.', 'redux-framework-demo')
     ),
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
@@ -1058,6 +1146,8 @@ Control for setting sortable properties.
 | mode        | string | 'text'   | Sets the mode of the input objects (`text` or `checkbox`).  |
 
 ###Example Declaration
+```php
+<?php
     $fields = array(
         'id'       => 'text_sortable',
         'type'     => 'sortable',
@@ -1070,7 +1160,8 @@ Control for setting sortable properties.
             'si3' => 'Item 3',
     	)
     );
-
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
