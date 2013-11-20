@@ -1160,8 +1160,30 @@ Control for setting spinner properties.
 | *-bottom | string        |         | Set the bottom spacer value.                               |
 | *-left   | string        |         | Set the left spacer value.                                 |
 
-Note: The asterisk at the beginning of these values is a wildcard value to be replace with the `mode` name.  For example, if the chosen `mode` is `margin`, the default names would be specified as `margin-top`, `margin-left`, etc.  If the chosen `mode` is `padding`, the default names would be specified as `padding-top`, `padding-left`, etc.
+Note: The asterisk at the beginning of these values is a wildcard value to be replaced with the `mode` name.  For example, if the chosen `mode` is `margin`, the default names would be specified as `margin-top`, `margin-left`, etc.  If the chosen `mode` is `padding`, the default names would be specified as `padding-top`, `padding-left`, etc.
 
+###Example Declaration
+```php
+<?php
+$fields = array(
+    'id'             => 'opt_spacing',
+    'type'           => 'spacing',
+    'output'         => array('.site-header'),
+    'mode'           => 'margin',
+    'units'          => 'em',
+    'units_extended' => 'true',
+    'title'          => __('Padding/Margin Option', 'redux-framework-demo'),
+    'subtitle'       => __('Allow your users to choose the spacing or margin they want.', 'redux-framework-demo'),
+    'desc'           => __('You can enable or disable any piece of this field. Top, Right, Bottom, Left, or Units.', 'redux-framework-demo'),
+    'default'            => array(
+        'margin-top'     => '1px', 
+        'margin-right'   => '2px', 
+        'margin-bottom'  => '3px', 
+        'margin-left'    => '4px' 
+    )
+);
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
