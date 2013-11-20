@@ -1125,6 +1125,9 @@ The first parameter of the value pair must be a string type representing a uniqu
 
 ***
 ##Spacing
+Control for setting spinner properties.
+
+![Spinner](https://f.cloud.github.com/assets/3412363/1577157/11b758be-5167-11e3-8dc8-1e230492a6c9.png)
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
