@@ -3,6 +3,7 @@ We use Elusive Icon baked into our panel. Why do we do that? A good friend of mi
 That's why it's super easy to add a new icon pack. Here's how you do it.
 
 ```php
+<?php
 function newIconFont() {
 	// Uncomment this to remove elusive icon from the panel completely
 	//wp_deregister_style( 'redux-elusive-icon' );
@@ -17,6 +18,7 @@ function newIconFont() {
     );	
     wp_enqueue_style( 'redux-font-awesome' );
 }
+// This assumes your opt_name is redux_demo
 add_action( 'redux/page/redux_demo/enqueue', 'newIconFont' );
 ```
 
