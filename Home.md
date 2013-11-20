@@ -12,4 +12,4 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 
 ### Advanced
 * [[Custom Panel CSS]]
-* [[Adding Another Icon Web Font]]
+* [[Adding Another Icon Web Font to the Panel]]
