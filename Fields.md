@@ -1134,6 +1134,25 @@ Control for setting spinner properties.
 
 ![Spacing](https://f.cloud.github.com/assets/3412363/1577157/11b758be-5167-11e3-8dc8-1e230492a6c9.png)
 
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'spacing' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | array  |          | Array of defaults.  See options below. |
+| mode        | string | padding  | Set to `absolute`, `padding`, or `margin`. |
+| units       | array/string  |   | String or Array of units.  Options include `px`,`em`, and `%` |
+| units_extended | bool  | false  | Allow users to select any type of unit. |
+| display_units | bool  | true | Flag to hide units is units are specified. |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
