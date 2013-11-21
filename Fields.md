@@ -1456,7 +1456,7 @@ Control for setting spinner properties.
 | default     | array |           | Array of pair keys. See options below. |
 | units       | string | px       | Defines the unit value. |
 | output     | array |           | Array of CSS selectors to apply this font style dynamically. |
-| google     | bool  | true       | Flag to set Google fonts. |
+| google     | bool  | true       | Flag to set Google fonts.  Please make sure the Google API key is defined, or this feature will not work. |
 | font-backup | bool | false       | Flag to select a backup non-Google font in addition to a Google font.|
 | font-style | bool | true       | Flag to display the font style input. |
 | font-weight | bool | true       | Flag to display the font weight input. |
@@ -1474,17 +1474,40 @@ Control for setting spinner properties.
 | Name           | Type   | Default | Description.                                |
 |----------------|--------|---------|---------------------------------------------|
 | font-backup    | bool   |        | Flag to select a backup non-Google font in addition to a Google font.|
-| font-style     | bool   |        | Flag to display the font style input. |
-| font-weight    | bool   |        | Flag to display the font weight input. |
-| font-size      | bool   |        | Flag to display the font size input. |
-| font-family    | bool   |        | Flag to display the font family input. |
-| line-height    | bool   |        | Flag to display the font line height input. |
-| word-spacing   | bool   |        | Flag to display the word spacing input. |
-| letter-spacing | bool   |        | Flag to display the letter spacing input. |
-| subsets        | string |        | Subsets only appear if `google` is set to true and `subsets` is set to 
+| font-style     | string |        | Font style. |
+| font-weight    | string |        | Flag to display the font weight input. |
+| font-size      | string |        | Flag to display the font size input. |
+| font-family    | string |        | Flag to display the font family input. |
+| line-height    | string |        | Flag to display the font line height input. |
+| word-spacing   | string |        | Flag to display the word spacing input. |
+| letter-spacing | string |        | Flag to display the letter spacing input. |
+| subsets        | bool   |        | Subsets only appear if `google` is set to true and `subsets` is set to 
 | google         | bool   |        | Flag to set Google fonts. |
 | color          | string |        | Flag to display the font color input. |
 
+###Example Declaration
+```php
+<?php
+    $fields = array(
+        'id'          => 'opt_typography',
+        'type'        => 'typography', 
+        'title'       => __('Typography', 'redux-framework-demo'),
+        'google'      => true, 
+        'font-backup' => true,
+        'output'      => array('h2.site-description'),
+        'units'       =>'px',
+        'subtitle'    => __('Typography option with each property can be called individually.', 'redux-framework-demo'),
+        'default'     => array(
+            'color'       => '#333', 
+            'font-style'  => '700', 
+            'font-family' => 'Abel', 
+            'google'      => true,
+            'font-size'   => '33px', 
+            'line-height' => '40'
+        ),
+    );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
