@@ -1470,7 +1470,20 @@ Control for setting spinner properties.
 | preview    | bool | true       | Flag to display the font preview output. |
 | update-weekly | bool | false    | Flag to update the Google fonts on a weekly basis. |
 
-
+###Default Options
+| Name           | Type   | Default | Description.                                |
+|----------------|--------|---------|---------------------------------------------|
+| font-backup    | bool   |        | Flag to select a backup non-Google font in addition to a Google font.|
+| font-style     | bool   |        | Flag to display the font style input. |
+| font-weight    | bool   |        | Flag to display the font weight input. |
+| font-size      | bool   |        | Flag to display the font size input. |
+| font-family    | bool   |        | Flag to display the font family input. |
+| line-height    | bool   |        | Flag to display the font line height input. |
+| word-spacing   | bool   |        | Flag to display the word spacing input. |
+| letter-spacing | bool   |        | Flag to display the letter spacing input. |
+| subsets        | string |        | Subsets only appear if `google` is set to true and `subsets` is set to 
+| google         | bool   |        | Flag to set Google fonts. |
+| color          | string |        | Flag to display the font color input. |
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
