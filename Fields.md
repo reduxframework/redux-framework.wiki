@@ -1321,6 +1321,36 @@ Control for setting spinner properties.
 ***
 ##Switch
 
+![Switch](https://f.cloud.github.com/assets/3412363/1587830/61c6e046-5242-11e3-88d3-8ad0d43c9404.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'switch' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | int/bool | 0/false | Default switch value. |
+| on          | string | On  | Default switch value. |
+| off         | string | Off | Default switch value. |
+
+###Example Declaration
+```php
+<?php
+    $fields = array(
+        'id'       => 'opt_switch',
+        'type'     => 'switch', 
+        'title'    => __('Switch On', 'redux-framework-demo'),
+        'subtitle' => __('Look, it\'s on!', 'redux-framework-demo'),
+        'default'  => true,
+    );
+?>
+```
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
