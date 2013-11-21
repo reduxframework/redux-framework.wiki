@@ -1394,6 +1394,48 @@ Control for setting spinner properties.
 ***
 ##Textarea
 
+![Textarea](https://f.cloud.github.com/assets/3412363/1588098/1f194854-5249-11e3-95be-f100bf779ce3.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'text' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Default text. |
+| validate    | string |           | Controls the entered validation. |
+| placeholder | string |           | Message to display when no text is present. |
+| rows        | int | 6          | Numbers of text rows to display. |
+| allowed_html| array |           | array of allowed HTML tags.  See http://codex.wordpress.org/Function_Reference/wp_kses for more information. |
+
+###Example Declaration
+```php
+<?php
+    $fields = array(
+        'id'=>'7',
+        'type' => 'textarea',
+        'title' => __('Textarea Option - HTML Validated Custom', 'redux-framework-demo'), 
+        'subtitle' => __('Custom HTML Allowed (wp_kses)', 'redux-framework-demo'),
+        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'validate' => 'html_custom',
+        'default' => '<p>Some HTML is allowed in here.</p>',
+        'allowed_html' => array(
+            'a' => array(
+                'href' => array(),
+                'title' => array()
+            ),
+            'br' => array(),
+            'em' => array(),
+            'strong' => array()
+        )
+    );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
