@@ -1356,6 +1356,39 @@ Control for setting spinner properties.
 ***
 ##Text
 
+![Text](https://f.cloud.github.com/assets/3412363/1587883/b6bba20c-5243-11e3-8b0e-1df456347427.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'text' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | string |          | Default text. |
+| validate    | string |           | Controls the entered validation. |
+| msg         | string |           | Message to display upon validation error. |
+| placeholder | string |           | Message to display when no text is present. |
+
+###Example Declaration
+```php
+<?php
+    $fields = array(
+        'id'       => 'opt_text',
+        'type'     => 'text',
+        'title'    => __('Text Option - Email Validated', 'redux-framework-demo'),
+        'subtitle' => __('This is a little space under the Field Title in the Options table, additional info is good in here.', 'redux-framework-demo'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'validate' => 'email',
+        'msg'      => 'custom error message',
+        'default'  => 'test@test.com'
+    );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
 ***
