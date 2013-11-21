@@ -1440,6 +1440,37 @@ Control for setting spinner properties.
 
 ***
 ##Typography
+![Typography](https://f.cloud.github.com/assets/3412363/1588207/b8e794de-524b-11e3-8194-7d653d0f5cfa.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'text' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| desc        | string |          | Description of item to be displayed.        |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| class       | string |          | Append any number of classes to the field.  |
+| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| default     | array |           | Array of pair keys. See options below. |
+| units       | string | px       | Defines the unit value. |
+| output     | array |           | Array of CSS selectors to apply this font style dynamically. |
+| google     | bool  | true       | Flag to set Google fonts. |
+| font-backup | bool | false       | Flag to select a backup non-Google font in addition to a Google font.|
+| font-style | bool | true       | Flag to display the font style input. |
+| font-weight | bool | true       | Flag to display the font weight input. |
+| font-size  | bool | true       | Flag to display the font size input. |
+| font-family | bool | true       | Flag to display the font family input. |
+| subsets    | string | true     | Subsets only appear if `google` is set to true and `subsets` is set to true. |
+| line-height| bool | true       | Flag to display the font line height input. |
+| word-spacing | bool | false    | Flag to display the word spacing input. |
+| letter-spacing | bool | false    | Flag to display the letter spacing input. |
+| color       | bool | true       | Flag to display the font color input. |
+| preview    | bool | true       | Flag to display the font preview output. |
+| update-weekly | bool | false    | Flag to update the Google fonts on a weekly basis. |
+
+
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
