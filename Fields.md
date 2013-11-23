@@ -392,7 +392,7 @@ Control for setting the dimensions properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |           | Sets the default value.  See options below.  |
-| units       | string/array | px | Specifies the unit value. Accepts: `px`, `em`, `%` |
+| units       | string/array/bool | px | Specifies the unit value. Accepts: `px`, `em`, `%`.  Specify `false` to hide the units field. |
 | units_extended | bool | false   | Flag to allow users to select any type of unit. |
 | height       | bool | true      | Flag to display the height input. |
 | width       | bool | true       | Flag to display the width input. |
@@ -403,6 +403,7 @@ Control for setting the dimensions properties.
 |-------|--------|---------|--------------------------------|
 | width | string |         | The default number to display. |
 | height| string |         | The default number to display. |
+| unit  | string | px      | The default unit to select in the unit field. |
 Note:  The `name` argument also serves as the input placeholder when no value is present.  It is acceptable to capitalize them, if desired.
 
 ###Example Declaration
