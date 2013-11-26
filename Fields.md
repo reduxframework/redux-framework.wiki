@@ -484,6 +484,8 @@ Control for setting the WYSIWYG Editor properties.
 | tinymce      | array | true | Flag to load TinyMCE.  Can be used to pass settings directly to <a href=http://codex.wordpress.org/TinyMCE>TinyMCE</a> using an array. |
 | quicktags     | array| true | Flag to load Quicktags.  Can be used to pass settings directly to <a href=http://codex.wordpress.org/Quicktags_API>Quicktags</a> using an array.  Set to false to remove the editor's Visual and Text tabs.  |
 
+Notes: While the `textarea_name` value is available for the WP Editor options, Redux automatically sets this value for you.  There is no real need to set it manually.  The `editor_class` value, also part of the WP Editor settings does not need to be set via the `editor_options` array.  It can be set via the `class` type.
+
 ###Example Declaration
 ```php
 <?php
