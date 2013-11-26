@@ -468,7 +468,21 @@ Control for setting the WYSIWYG Editor properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
-| default     | string |          | Sets the default value.                     |
+| default     | string |          | Sets the default content value.              |
+| editor_options | array |          | Sets the default WP editor options.  See Options below |
+
+###WP Editor Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| wpautop     | bool   | true     | Flag to set <a href=http://codex.wordpress.org/Function_Reference/wpautop>wpautop</a> for adding paragraphs. |
+| media_buttons| bool| true  | Flag to set the display of media upload/inset options. |
+| textarea_rows| int | 10  | Number of rows to display for the textarea. |
+| tabindex     | int |     | The tabindex value used for the form field. |
+| editor_css| string|     | Additional CSS styling applied for both visual and HTML editor buttons. `<style>` tags need to be included. |
+| teeny        | bool | true | Flag to set the editor with minimal configuration. |
+| dfw          | bool | false  | Flag to replace the default fullscreen editor with DFW.  <strong>Needs specific DOM elements and CSS</strong>.  This is an advanced setting for use by advanced users. |
+| tinymce      | array | true | Flag to load TinyMCE.  Can be used to pass settings directly to <a href=http://codex.wordpress.org/TinyMCE>TinyMCE</a> using an array. |
+| quicktags     | array| true | Flag to load Quicktags.  Can be used to pass settings directly to <a href=http://codex.wordpress.org/Quicktags_API>Quicktags</a> using an array.  Set to false to remove the editor's Visual and Text tabs.  |
 
 ###Example Declaration
 ```php
