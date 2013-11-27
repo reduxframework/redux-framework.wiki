@@ -847,7 +847,7 @@ Control for setting media properties.
 | height      | string |          | Sets the image height.                       |
 | url         | bool   | false    | Flag to display the image URL.               |
 | preview     | bool   | true     | Flag to display a preview of the image.      |
-| placeholder | string | 'No media selected' | Set's the placeholder text.  Set to '' for no placeholder text.      |
+| placeholder | string | 'No media selected' | Sets the placeholder text.  Set to '' for no placeholder text.      |
 
 ###Example Declaration
 ```php
