@@ -16,4 +16,4 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 
 #### Converters
 To make things easier we're building converters from other frameworks. If you want a converter made for your framework to Redux, let us know. A donation will help speed things along too. Here's what we currently have:
-- [SMOF (Slightly Modified Options Framework) to Redux](SMOF2Redux)
+- [SMOF (Slightly Modified Options Framework) to Redux](wiki/SMOF2Redux)
