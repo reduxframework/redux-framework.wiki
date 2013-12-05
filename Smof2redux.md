@@ -1,9 +1,30 @@
-The following is a class that you can embed within your theme. It allows you to easily migrate from SMOF to Redux.
+The following is a class that you can embed within your theme. It allows you to easily migrate from SMOF to Redux. You will need to run this in a theme/plugin where SMOF is already being used.
 
 ## What does this do?
-This class is both a Redux Framework preview and an exporter. Let's show you each of the features.
+It gives you a preview of Redux with your SMOF options as well as provides PHP source code to both run your panel via Redux and migrate your database data from SMOF to Redux. You might say it's an all-in-one package. Let's go over the features.
 
+![Example](http://f.cl.ly/items/2X3U2w0l2Q3o3F122n1p/Screen%20Shot%202013-12-05%20at%2011.51.34.png)
 
+First you'll notice the typical SMOF panel. However, to the left are two new options. Let's explain them.
+
+#### SMOF2Redux Panel
+This is a demo of your exact SMOF configuration. No data will be saved at all if you save. It's simply a window for you to see what you can do. Play as you will. On each page reload the values will be reset to what you have in SMOF.
+
+#### SMOF2Redux Export
+##### Panel Source
+The real meat of the class. Two textareas are presented with PHP source. The first gives you your full panel source code. The only thing you'll want to change is the `opt_name` argument, as this is where your data is stored in the database.
+
+##### Data Conversion Source
+The second textarea is the data migration code that runs ONLY on theme init (or upgrade). For this to work, you will need to change two lines:
+```php
+<?
+$database_newName = "redux_panel"; // Where your data will now be saved. Must match your opt_name in the ReduxFramework $args array.
+	$data = get_option(""); // Please provide the option name where your SMOF values are stored.
+```
+
+First, you need to tell us where to move your options to. You can keep the same name, but it's suggested you move the data until everything is fully tested. You do this by giving a value to `$database_newName`.
+
+The second option is how you get the Data. Certain values of SMOF used `get_option`, others used `get_theme_mod()`. You'll need to specify which is applicable to your installation.
 
 ## Known Issues
 Typography fields won't migrate perfectly.
