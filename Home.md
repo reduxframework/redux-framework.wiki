@@ -14,6 +14,6 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Custom Panel CSS]]
 * [[Adding Another Icon Web Font to the Panel]]
 
-#### Converters
+### Framework Converters
 To make things easier we're building converters from other frameworks. If you want a converter made that we don't currently have, open a ticket. A donation will help speed things along too. Current Converter(s):
 - [SMOF (Slightly Modified Options Framework) to Redux](wiki/SMOF2Redux)
