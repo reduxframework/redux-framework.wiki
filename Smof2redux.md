@@ -27,7 +27,7 @@ First, you need to tell us where to move your options to. You can keep the same 
 The second option is how you get the Data. Certain values of SMOF used `get_option`, others used `get_theme_mod()`. You'll need to specify which is applicable to your installation.
 
 ## Known Issues
-Typography fields won't migrate perfectly.
+** Typography fields won't migrate perfectly.** This can be fixed, it just hasn't yet. Everything else works without flaw.
 
 ### Getting started
 First install the Redux Framework plugin or embed redux within your theme/plugin. Then save the source below to a file called `SMOF2Redux.php`. Then include this file anywhere in your theme/plugin.
