@@ -1,16 +1,22 @@
 The following is a class that you can embed within your theme. It allows you to easily migrate from SMOF to Redux.
 
+## What does this do?
+This class is both a Redux Framework preview and an exporter. Let's show you each of the features.
+
+
+
 ## Known Issues
 Typography fields won't migrate perfectly.
 
 ### Getting started
-Save the source below to a file called `SMOF2Redux.php`. Then include this file anywhere in your theme/plugin.
+First install the Redux Framework plugin or embed redux within your theme/plugin. Then save the source below to a file called `SMOF2Redux.php`. Then include this file anywhere in your theme/plugin.
 
-Embed via something similar to this:
+Require it via something similar to this:
 ```php
 require(dirname(__FILE__).'/SMOF2Redux.php');
 ```
 
+Now go to your admin panel and you'll have a new toolkit.
 
 #### SMOF2Redux.php Source - [Download Here](https://gist.github.com/dovy/7578115/raw/6e7c87ecf582856ae31f4fd79aca5f4d3d317d22/SMOF2Redux.php)
 ```php
