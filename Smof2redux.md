@@ -12,7 +12,7 @@ require(dirname(__FILE__).'/SMOF2Redux.php');
 ```
 
 
-#### SMOF2Redux.php Source
+#### SMOF2Redux.php Source - [Download Here](https://gist.github.com/dovy/7578115/raw/6e7c87ecf582856ae31f4fd79aca5f4d3d317d22/SMOF2Redux.php)
 ```php
 <?php
 
