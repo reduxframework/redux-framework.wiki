@@ -28,7 +28,7 @@ function testCompiler($options, $css) {
 	print_r($options); //Option values
 	print_r($css); //So you can compile the CSS within your own file to cache
 }
-add_action('redux-compiler-redux_demo-sample-file', 'testCompiler');
+//add_filter('redux/options/redux_demo/compiler', 'testCompiler', 10, 2);
 // This hook assumes your opt_name is redux_demo. Replace with your own.
 ```
 
