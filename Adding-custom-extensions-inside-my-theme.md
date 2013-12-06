@@ -5,9 +5,9 @@ So let's get started.
 * Grab the code below, name it `loader.php`, `extension-loader.php`, or something like that.
 * Rename `register_custom_extension_loader` to something else for your theme. Don't forget to update the if statement, function name, and hook reference to this function.
 * Inside your hook reference update `redux_demo` to match your opt_name.
-* Place this class inside a directory of your choosing
-* Create an extensions folder and add your extensions just like inside ReduxCore/extensions
-* Require your new function.
+* Place your new php file inside a directory of your choosing.
+* Create an` extensions` folder next to your php file and add your extensions just like inside ReduxCore/extensions
+* Require your new php file in your `function.php` or equivalent file.
 
 ```php
 <?php
@@ -42,3 +42,7 @@ if (!function_exists('register_custom_extension_loader')) :
 	// Replace redux_demo with your opt_name
 endif;
 ```
+
+----
+
+There you go! Go crazy.
