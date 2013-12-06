@@ -1,6 +1,4 @@
-Extensions are one of the most powerful features of Redux. You can litterally overload them to do _ANYTHING_.
-
-So, this example will show you how you can add your own custom extension outside of the ReduxCore folder.
+Extensions are one of the most powerful features of Redux. You can litterally overload any part of Redux and do _ANYTHING_ with them. So, this example will show you how you can add your own custom extension outside of the ReduxCore folder.
 
 So let's get started.
 
