@@ -18,7 +18,7 @@ if (!function_exists('register_custom_extension_loader')) :
 		$path = dirname( __FILE__ ) . '/extensions/';
 		$folders = scandir( $path, 1 );		   
 		foreach($folders as $folder) {
-			if ($folder === '.' or $folder === '..' or !is_dir($path . '/' . $folder) ) {
+			if ($folder === '.' or $folder === '..' or !is_dir($path . $folder) ) {
 				continue;	
 			} 
 			$extension_class = 'ReduxFramework_Extension_' . $folder;
@@ -32,6 +32,7 @@ if (!function_exists('register_custom_extension_loader')) :
 			}
 		}
 	}
+	// Modify redux_demo to match your opt_name
 	add_action('redux/extensions/redux_demo/before', 'register_custom_extension_loader');
 endif;
 ```
