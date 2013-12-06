@@ -23,11 +23,15 @@ Notice the `‘compiler’=>true`? That’s what sets the flag. Now let’s hook
    This is a test function that will let you see when the compiler hook occurs. 
    It only runs if a field	set with compiler=>true is changed.
 **/
-function testCompiler() {
-	echo "Compiler hook!";
+function testCompiler($options, $css) {
+	echo "<h1>The compiler hook has run!";
+	print_r($options); //Option values
+	print_r($css); //So you can compile the CSS within your own file to cache
 }
 add_action('redux-compiler-redux_demo-sample-file', 'testCompiler');
 // This hook assumes your opt_name is redux_demo. Replace with your own.
 ```
 
-And that’s it! The hook only fires when a compiler field is changed. So go forward, integrate LESS,SAAS, or anything else you may want. The tools are all in your hands.
+Now what's nifty is you can also pass the auto-generated output CSS to your compiler function. If you do this, you can compile your stuff within your own CSS file. You can also set the 'output_tag' to false to disable redux from auto-echoing a tag in your header.
+
+The hook only fires when a field with compiler set to true is changed. Now you can integrate LESS, SAAS, or anything else you may want. The tools are all in your hands.
