@@ -26,11 +26,11 @@ if (!function_exists('register_custom_extension_loader')) :
 			} 
 			$extension_class = 'ReduxFramework_Extension_' . $folder;
 
-            if( !class_exists( $extension_class ) ) {
+			if( !class_exists( $extension_class ) ) {
 				$class_file = apply_filters( 'redux-extensionclass-load', $path . '/' . $folder . '/extension_' . $folder . '.php', $extension_class ); // REMOVE LATER
 				$class_file = apply_filters( 'redux/extension/'.$ReduxFramework->args['opt_name'].'/'.$folder, $path . $folder . '/extension_' . $folder . '.php', $class_file );
 
-                if( $class_file ) {
+				if( $class_file ) {
 					/** @noinspection PhpIncludeInspection */
 					require_once( $class_file );
 					/** @noinspection PhpUnusedLocalVariableInspection */
