@@ -29,7 +29,8 @@ function testCompiler($options, $css) {
 	print_r($css); //So you can compile the CSS within your own file to cache
 }
 //add_filter('redux/options/redux_demo/compiler', 'testCompiler', 10, 2);
-// This hook assumes your opt_name is redux_demo. Replace with your own.
+// This hook assumes your opt_name is redux_demo. Replace with your own. 
+// Also the ', 2' is needed in the declaration to get the $css array. Remove '10, 2' if this is not necessary for you.
 ```
 
 Now what's nifty is you can also pass the auto-generated output CSS to your compiler function. If you do this, you can compile your stuff within your own CSS file. You can also set the 'output_tag' to false to disable redux from auto-echoing a tag in your header.
