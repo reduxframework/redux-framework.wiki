@@ -2,7 +2,14 @@ Extensions are one of the most powerful features of Redux. You can litterally ov
 
 So, this example will show you how you can add your own custom extension outside of the ReduxCore folder.
 
-First, grab the chunk of code below. **Be sure to rename `register_custom_extension_loader` to something else for your theme**.
+So let's get started.
+
+* Grab the code below, name it `loader.php`, `extension-loader.php`, or something like that.
+* Rename `register_custom_extension_loader` to something else for your theme. Don't forget to update the if statement, function name, and hook reference to this function.
+* Inside your hook reference update `redux_demo` to match your opt_name.
+* Place this class inside a directory of your choosing
+* Create an extensions folder and add your extensions just like inside ReduxCore/extensions
+* Require your new function.
 
 ```php
 <?php
@@ -34,6 +41,6 @@ if (!function_exists('register_custom_extension_loader')) :
 	    }    
 	}
 	add_action('redux/extensions/redux_demo/before', 'register_custom_extension_loader');
-
+	// Replace redux_demo with your opt_name
 endif;
 ```
