@@ -1,5 +1,10 @@
+Extensions are one of the most powerful features of Redux. You can litterally overload them to do _ANYTHING_.
+
+So, this example will show you how you can add your own custom extension outside of the ReduxCore folder.
+
+First, grab the chunk of code below. **Be sure to rename `register_custom_extension_loader` to something else for your theme**.
+
 ```php
-<?php
 <?php
 if (!function_exists('register_custom_extension_loader')) :
 	
