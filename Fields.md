@@ -1532,6 +1532,7 @@ Control for setting spinner properties.
 ```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
 
+<!--
 ***
 ##Field Arguments Matrix
 The below matrix displays the accepted arguments for each field type. It is simply for quick reference as a more detailed explanation exists within the specific page for each field.
