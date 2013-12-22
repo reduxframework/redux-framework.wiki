@@ -1536,7 +1536,7 @@ Control for setting spinner properties.
 ##Field Arguments Matrix
 The below matrix displays the accepted arguments for each field type. It is simply for quick reference as a more detailed explanation exists within the specific page for each field.
 
-<!-- there's no making this look pretty on the code side, so... - kprovance-->
+<!-- there's no making this look pretty on the code side, so... - kprovance
 |type|id|title|subtitle|desc|compiler|class|required|options|default|data|width|height|placeholder|tiles|presents|style|raw_html|icon|url|preview|username|multi|min|max|step|units|top|right|bottom|left|On|Off|rows|google|family|size|script|color|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 [button_set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#button-set)|X|X|X|X|X|X|X|X|X|| ||||||||||||||||||||||||||||||
@@ -1561,4 +1561,4 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X||||X||||||||||||||||||||X|||||||
 [typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X|||X||||||||X||||||X||||||||X|X|X|X|X||
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents) -->
