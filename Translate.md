@@ -2,4 +2,4 @@ To keep things easy, we use the fabulous service of Transifex for our translatio
 
 Please, if you read and write another language, help us translate Redux!
 
-Visit our project at: https://www.transifex.com/projects/p/reduxframework/
+##Visit our project at: https://www.transifex.com/projects/p/reduxframework/
