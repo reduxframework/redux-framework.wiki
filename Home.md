@@ -6,6 +6,9 @@ Don't want to run Redux as a plugin, but rather embed? Read our [embed guide](wi
 
 Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Your-Own-Compiler).
 
+## Translators, Please Help
+Help us [[translate]] Redux! Read out [[translate]] docs, or hop over to our [translation interface)](https://www.transifex.com/projects/p/reduxframework/) to get started.
+
 ###TOC
 * [[Getting Started]]
 * [[Fields]]
