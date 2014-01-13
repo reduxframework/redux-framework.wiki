@@ -40,70 +40,71 @@ The global variable!
 ## display_name
 placeholder
 
-## display_name
+## display_version
 placeholder
 
-## display_name
+## menu_type
 placeholder
 
-## display_name
+## allow_sub_menu
 placeholder
 
-## display_name
+## menu_title
 placeholder
 
-## display_name
+## page
 placeholder
 
-## display_name
+## google_api_key
 placeholder
 
-## display_name
+## dev_mode
 placeholder
 
-## display_name
+## customizer
 placeholder
 
-## display_name
+
+## page_priority
 placeholder
 
-## display_name
+## page_parent
 placeholder
 
-## display_name
+## page_permissions
 placeholder
 
-## display_name
+## menu_icon
 placeholder
 
-## display_name
+## last_tab
 placeholder
 
-## display_name
+## page_icon
 placeholder
 
-## display_name
+## page_slug
 placeholder
 
-## display_name
+## save_defaults
 placeholder
 
-## display_name
+## default_show
 placeholder
 
-## display_name
+## default_mark
 placeholder
 
-## display_name
+## transient_time
 placeholder
 
-## display_name
+## output
 placeholder
 
-## display_name
+## output_tab
 placeholder
 
-## display_name
+## domain
 placeholder
 
 ## intro_text
