@@ -22,7 +22,6 @@ Redux comes with a variety of options. Here you will find the details for each c
 * [[save_defaults|Arguments#save_defaults]]
 * [[default_show|Arguments#default_show]]
 * [[default_mark|Arguments#default_mark]]
-
 * [[transient_time|Arguments#transient_time]]
 * [[output|Arguments#output]]
 * [[output_tab|Arguments#output_tab]]
@@ -32,47 +31,79 @@ Redux comes with a variety of options. Here you will find the details for each c
 * [[intro_text|Arguments#intro_text]]
 
 ## opt_name
-The opt name
+Default: `redux_demo`
+
+The variable where data is stored in the database.  Also the global variable name.
 
 ## global_variable
-The global variable!
+Default: empty
+
+Sets a different name for the global variable, in place of the `opt_name` variable.
 
 ## display_name
-placeholder
+Default: `$theme->get('Name')`
+
+Name that appears at the top of the options panel.
 
 ## display_version
-placeholder
+Default: `$theme->get('Version')`
+
+Version number that appears at the top of the options panel.
 
 ## menu_type
-placeholder
+Default: `menu`
+
+Options: `menu` or `submenu`
+
+Specifies whether or not the admin menu is displayed.
 
 ## allow_sub_menu
-placeholder
+Default: `true`
+
+Specified whether or not the sections below the admin menu are displayed.
 
 ## menu_title
-placeholder
+Default: `Sample Options`
+
+Label displayed when the admin menu is available.
 
 ## page
-placeholder
+Default: `Sample Options`
+
+Title used on the panel page.
 
 ## google_api_key
-placeholder
+Default: empty 
+
+[Get a Google Developer API Key](https://developers.google.com/fonts/docs/developer_api) 
+
+Key used to request Google Webfonts. Google fonts are omitted without this.
 
 ## dev_mode
-placeholder
+Default: `false`
+
+Enables or disables the developer mode.
 
 ## customizer
-placeholder
+Default: `true`
+
+Enables or disables basic Wordpress customizer support.
 
 
 ## page_priority
-placeholder
+Default: `null`
+
+Sets where the menu appears in the admin area.
 
 ## page_parent
-placeholder
+Default: `themes.php`
+
+For a full list of options, visit: http://codex.wordpress.org/Function_Reference/add_submenu_page#Parameters
 
 ## page_permissions
-placeholder
+Default: `manage_options`
+
+Sets the permission required to access the options panel.
 
 ## menu_icon
 placeholder
