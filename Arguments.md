@@ -2,10 +2,10 @@ Redux comes with a variety of options. Here you will find the details for each c
 
 # TOC
 * [[opt_name|Arguments#opt_name]]
-* [[global_variable#global_variable]]
-* [[display_name#display_name]]
-* [[display_version#display_version]]
-* [[menu_type#menu_type]]
+* [[global_variable|Arguments#global_variable]]
+* [[display_name|Arguments#display_name]]
+* [[display_version|Arguments#display_version]]
+* [[menu_type|Arguments#menu_type]]
 * [[allow_sub_menu#allow_sub_menu]]
 * [[menu_title#menu_title]]
 * [[page#page]]
