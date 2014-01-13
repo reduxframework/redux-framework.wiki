@@ -26,9 +26,8 @@ Redux comes with a variety of options. Here you will find the details for each c
 * [[output|Arguments#output]]
 * [[output_tab|Arguments#output_tab]]
 * [[domain|Arguments#domain]]
-* [[footer_credit|Arguments#footer_credit]]
-* [[footer_text|Arguments#footer_text]]
 * [[intro_text|Arguments#intro_text]]
+* [[footer_text|Arguments#footer_text]]
 
 ## opt_name
 Default: `redux_demo`
@@ -106,43 +105,62 @@ Default: `manage_options`
 Sets the permission required to access the options panel.
 
 ## menu_icon
-placeholder
+Default: empty
+
+Specify a custom URL to an icon.
 
 ## last_tab
-placeholder
+Default: empty
+
+Forces the the panel to open at the specified tab.
 
 ## page_icon
-placeholder
+Default: `icon-themes`
+
+Icon displayed in the admin panel next to the menu title.
 
 ## page_slug
-placeholder
+Default: `_options`
+
+Page slug used to denote the options panel.
 
 ## save_defaults
-placeholder
+Default: `true`
+
+Saves the default values on load to the database before save changes is clicked.
 
 ## default_show
-placeholder
+Default: `false`
+
+Enables or disables whether or not the field's default value is displayed.
 
 ## default_mark
-placeholder
+Default: empty
+
+The symbol to print by the field's title if the default value is shown.
 
 ## transient_time
-placeholder
+Default: `60 * MINUTE_IN_SECONDS`
+
+The amount of time to assign transient values.
 
 ## output
-placeholder
+Default: `true`
+
+Global shut-off for the framework's dynamic CSS output.  Google fonts output will also be disabled.
 
 ## output_tab
-placeholder
+Default: `true`
+
+Allows dynamic CSS to be generated for customizer and google fonts, but stops the dynamic CSS from printing to the page head.
 
 ## domain
-placeholder
+Default: `redux-framework`
+
+Translation domain key.  Change of this value requires retranslation of all Redux Framework strings.
 
 ## intro_text
-placeholder
+Text to be displayed above the options panel.  Optional.
 
 ## footer_text
-placeholder
-
-## footer_credit
-placeholder
+Text to be displayed below the options panel.  Optional.
