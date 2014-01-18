@@ -6,7 +6,7 @@ A walkthrough of Redux Framework and it's features. Warning, it's 16 mins long.
 
 <span class="video">[![An Intro to Redux](https://secure-b.vimeocdn.com/ts/461/355/461355693_960.jpg)](https://vimeo.com/84469698)</span>  
 <style>
-span.video img { margin: 0 auto; border: 2px solid #aaa; } 
+span.video { margin: 0 auto; border: 2px solid #aaa; } 
 </style>
 
 # Online Demo
