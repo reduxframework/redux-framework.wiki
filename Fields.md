@@ -831,6 +831,9 @@ Control for setting media properties.
 
 ![Media](https://f.cloud.github.com/assets/3412363/1569351/7a47f9c6-50c5-11e3-8b42-25937b50f5e2.png)
 
+### Video Tutorial
+<center>[![Media Tutorial](http://img.youtube.com/vi/kEZYIWSk1Tk/0.jpg)](http://youtu.be/kEZYIWSk1Tk)</center>
+
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
