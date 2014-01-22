@@ -4,7 +4,7 @@ Starting from ground zero with a framework is never fun, but let’s see if we c
 A walkthrough of Redux Framework and it's features. Warning, it's 16 mins long.
 
 
-->[![An Intro to Redux](http://img.youtube.com/vi/b6RjlIrCHwo/0.jpg)](http://youtu.be/b6RjlIrCHwo)<-
+<center>[![An Intro to Redux](http://img.youtube.com/vi/b6RjlIrCHwo/0.jpg)](http://youtu.be/b6RjlIrCHwo)</center>
 
 # Online Demo
 Don’t have the stomach to dive right into code? Want us to prove it’s worth your time? Check out the [online demo of Redux](http://demo.reduxframework.com/wp-admin)… We promise, it will not disappoint!
