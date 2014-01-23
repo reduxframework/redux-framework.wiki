@@ -2,9 +2,11 @@
 
 ## Try the SMOF to Redux Converter
 <center>[![Redux Framework](http://f.cl.ly/items/2X3Q143R1g2V1z3b1v0X/logo.jpg)](http://reduxframework.com)</center>
-For those interesting in the SMOF & NHP fork known as [Redux Framework 3.0](http://reduxframework.com) we suggest you try the [Redux Converter](http://wordpress.org/plugins/redux-converter/). This plugin is a simple solution which gives you the chance to see what Redux has to offer without the need to rewrite your entire config file! Simply install the plugin on a site using an instance of SMOF, and install the [ReduxFramework plugin](http://wordpress.org/plugins/redux-framework/), and you will see a new menu item for `SMOF 2 Redux`. This new panel will take your SMOF config and any stored data and convert it to a Redux-compatible format for you to try out.
+For those interested in the SMOF & NHP fork known as [Redux Framework 3.0](http://reduxframework.com) we suggest trying the [Redux Converter](http://wordpress.org/plugins/redux-converter/).  This plugin is a simple solution that provides  the opportunity to experience what Redux has to offer, without the hassle of rewriting your current config file.  Simply install the plugin on a site using SMOF and install the [ReduxFramework plugin](http://wordpress.org/plugins/redux-framework/).  A new menu item titled `SMOF 2 Redux` will appear.  This newly installed panel will take the current SMOF config - along with any stored data - and convert it to a Redux-compatible format for examination and experimentation.
 
-Already tested it and want to switch? Simply visit the `Convert to Redux` section and you will be provided with a class to both instantiate your new Redux-powered panel and migrate your existing data over on theme activation/upgrade! We look forward to having you join our community!
+If you've already tested Redux it and want to switch, open the `Convert to Redux` section.  You'll be provided with a class that not only instantiates the new Redux-powered panel, but will also migrate any existing data with a theme activation/upgrade.  
+
+We look forward to you joining our community!
 
 <center>http://reduxframework.com<br />
 http://wordpress.org/plugins/redux-framework/<br />
