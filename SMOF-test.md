@@ -1,5 +1,4 @@
-
-
+<br /><br /><br /><br /><br />
 
 ## Try the SMOF to Redux Converter
 <center>[![Redux Framework](http://f.cl.ly/items/2X3Q143R1g2V1z3b1v0X/logo.jpg)](http://reduxframework.com)</center>
