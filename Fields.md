@@ -13,7 +13,7 @@ Documentation is currently being ported from <http://reduxframework.com/docs/use
 |[Date](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#date)|[Multi Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#multi-text)|[Switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#switch)|
 |[Dimensions](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#dimensions)|[Password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#password)|[Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#text)|
 |[Divide](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#divide)|[Radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#radio)|[Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|
-|[Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|[Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|[Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|[background](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#background)
+|[Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#editor)|[Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#select)|[Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|
 
 <!--
 ##Table of Contents
