@@ -2,7 +2,6 @@ Documentation is currently being ported from <http://reduxframework.com/docs/use
 
 
 ##Table of Contents
-||||
 |---|---|---|
 |[Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#ace-editor)|[Gallery](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#gallery)|[Slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slider)|
 |[Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#border)|[Group](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#group)|[Slides](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#slides)|
