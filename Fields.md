@@ -62,7 +62,7 @@ Control for setting the Ace Editor properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default value.                              |
 | mode        | string |'javascript' | Sets the language mode of the editor.  See options below |
@@ -116,6 +116,7 @@ Control for setting border properties.
 | color       | bool   | true     | Enable color picker field                   |
 | default     | array  |          | Array of default values. See options below. |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 
 ###Default options
 | Name         | Type          | Default | Description.                                               |
@@ -167,7 +168,7 @@ Control for setting button set properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | required        | string/array |          | Provide the parent and value which affects this field's visibility. |
 | default     | array  |          | Array of default values. |
 | options     | array  |          | Array of optional values. |
@@ -206,7 +207,7 @@ Control for setting checkbox properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of optional values. |
@@ -273,11 +274,13 @@ Control for setting color properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required       | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+
 
 ###Example Declaration
 ```php
@@ -311,7 +314,7 @@ Control for setting color gradient properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
@@ -354,7 +357,7 @@ Control for setting date field properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
@@ -388,7 +391,6 @@ Control for setting the dimensions properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |           | Sets the default value.  See options below.  |
@@ -396,6 +398,9 @@ Control for setting the dimensions properties.
 | units_extended | bool | false   | Flag to allow users to select any type of unit. |
 | height       | bool | true      | Flag to display the height input. |
 | width       | bool | true       | Flag to display the width input. |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+
 
 ###Default Options
 
@@ -465,7 +470,7 @@ Control for setting the WYSIWYG Editor properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default content value.              |
@@ -528,7 +533,7 @@ Control for setting gallery properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
@@ -560,7 +565,7 @@ Control for setting group properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | groupname   | string |          | Sets the name of the group.                 |
@@ -623,7 +628,7 @@ Control for setting image select properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of images representing options.       |
@@ -791,13 +796,14 @@ Control for setting link color properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |          | Sets the default value.  See options below   |
 | regular     | bool  | true     | Flag to display the regular color option.    |
 | hover       | bool  | true     | Flag to display the hover color option.      |
 | active      | bool  | true     | Flag to display the active color option.     |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -842,7 +848,7 @@ Control for setting media properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -884,7 +890,7 @@ Control for multi-text properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of options.       |
@@ -921,7 +927,7 @@ Control for password properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -964,7 +970,7 @@ Control for radio properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1014,7 +1020,7 @@ Control for select properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1093,7 +1099,7 @@ Control for setting slider properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1132,7 +1138,7 @@ Control for setting the slides properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
@@ -1164,7 +1170,7 @@ Control for setting sortable properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of paired data defining the input objects.  The first parameter is the objects ID.  The second is the display text. |
@@ -1205,7 +1211,7 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of options.  See options below. |
@@ -1258,7 +1264,6 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array  |          | Array of defaults.  See options *and* note below. |
@@ -1267,6 +1272,7 @@ Control for setting spinner properties.
 | units_extended | bool  | false  | Allow users to select any type of unit. |
 | display_units | bool  | true | Flag to hide units is units are specified. |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 
 ###Default options
 | Name         | Type      | Default | Description.                                               |
@@ -1316,7 +1322,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string  |          | Default spinner value. |
@@ -1356,7 +1362,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | int/bool | 0/false | Default switch value. |
@@ -1391,7 +1397,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default text. |
@@ -1429,7 +1435,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default text. |
@@ -1475,12 +1481,10 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |           | Array of pair keys. See options below. |
 | units       | string | px       | Defines the unit value. |
-| output     | array |           | Array of CSS selectors to apply this font style dynamically. |
 | google     | bool  | true       | Flag to set Google fonts.  Please make sure the Google API key is defined, or this feature will not work. |
 | font-backup | bool | false       | Flag to select a backup non-Google font in addition to a Google font.|
 | font-style | bool | true       | Flag to display the font style input. |
@@ -1494,6 +1498,9 @@ Control for setting spinner properties.
 | color       | bool | true       | Flag to display the font color input. |
 | preview    | bool | true       | Flag to display the font preview output. |
 | update-weekly | bool | false    | Flag to update the Google fonts on a weekly basis. |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+
 
 ###Default Options
 | Name           | Type   | Default | Description.                                |
