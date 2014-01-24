@@ -62,7 +62,7 @@ Control for setting the Ace Editor properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default value.                              |
 | mode        | string |'javascript' | Sets the language mode of the editor.  See options below |
@@ -167,7 +167,7 @@ Control for setting button set properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | required        | string/array |          | Provide the parent and value which affects this field's visibility. |
 | default     | array  |          | Array of default values. |
 | options     | array  |          | Array of optional values. |
@@ -206,7 +206,7 @@ Control for setting checkbox properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of optional values. |
@@ -273,7 +273,7 @@ Control for setting color properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required       | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
@@ -311,7 +311,7 @@ Control for setting color gradient properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
@@ -354,7 +354,7 @@ Control for setting date field properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default color.                     |
@@ -388,7 +388,7 @@ Control for setting the dimensions properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |           | Sets the default value.  See options below.  |
@@ -465,7 +465,7 @@ Control for setting the WYSIWYG Editor properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default content value.              |
@@ -528,7 +528,7 @@ Control for setting gallery properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
@@ -560,7 +560,7 @@ Control for setting group properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | groupname   | string |          | Sets the name of the group.                 |
@@ -584,7 +584,7 @@ Control for setting group properties.
                     'title'    => __('testing fold with Group', 'redux-framework-demo'),
                     'subtitle' => __('Look, it\'s on!', 'redux-framework-demo'),
                     'default'  => 1,
-                ),	
+                ),  
                 array(
                     'id'       => 'text-group',
                     'type'     => 'text',
@@ -604,7 +604,7 @@ Control for setting group properties.
                     'default'  => 'default.css',
                 ),
             ),
-        ),			
+        ),          
     );
 ?>
 ```
@@ -623,7 +623,7 @@ Control for setting image select properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of images representing options.       |
@@ -687,7 +687,7 @@ Image Select Preset
         'title'    => __('Preset', 'redux-framework-demo'),
         'subtitle' => __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
         'default'  => 0,
-	'desc'     => __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
+    'desc'     => __('This allows you to set a json string or array to override multiple preferences in your theme.', 'redux-framework-demo'),
         'options'  => array(
             // Array of preset options
             '1'      => array(
@@ -706,7 +706,7 @@ Image Select Preset
                 'presets' => '{"slider1":"1", "slider2":"0", "switch-on":"0"}'
             ),
         ),
-    );				
+    );              
 ?>
 ```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
@@ -791,7 +791,7 @@ Control for setting link color properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |          | Sets the default value.  See options below   |
@@ -842,7 +842,7 @@ Control for setting media properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -884,7 +884,7 @@ Control for multi-text properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of options.       |
@@ -921,7 +921,7 @@ Control for password properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -964,7 +964,7 @@ Control for radio properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1014,7 +1014,7 @@ Control for select properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1093,7 +1093,7 @@ Control for setting slider properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default value.                     |
@@ -1132,7 +1132,7 @@ Control for setting the slides properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 
@@ -1164,7 +1164,7 @@ Control for setting sortable properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of paired data defining the input objects.  The first parameter is the objects ID.  The second is the display text. |
@@ -1180,10 +1180,10 @@ Control for setting sortable properties.
         'subtitle' => __('Define and reorder these however you want.', 'redux-framework-demo'),
         'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'options' => array(
-	    'si1' => 'Item 1',
+        'si1' => 'Item 1',
             'si2' => 'Item 2',
             'si3' => 'Item 3',
-    	)
+        )
     );
 ?>
 ```
@@ -1205,7 +1205,7 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | options     | array  |          | Array of options.  See options below. |
@@ -1258,7 +1258,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array  |          | Array of defaults.  See options *and* note below. |
@@ -1316,7 +1316,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string  |          | Default spinner value. |
@@ -1356,7 +1356,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | int/bool | 0/false | Default switch value. |
@@ -1391,7 +1391,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default text. |
@@ -1429,7 +1429,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Default text. |
@@ -1475,7 +1475,7 @@ Control for setting spinner properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | array |           | Array of pair keys. See options below. |
