@@ -23,6 +23,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 
 ### Redux Converter
 To make things easier we made a converting utility to allow you to play and convert from other frameworks. You can find it here:
+<center>http://wordpress.org/plugins/redux-converter/</center>
 
 The currently supported frameworks are:
 * [Slightly Modified Options Framework (SMOF)](https://github.com/syamilmj/Options-Framework)
