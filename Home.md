@@ -21,6 +21,9 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Adding Custom Extensions Inside My Theme]]
 * [[Customizer Integration]]
 
-### Framework Converters
-To make things easier we're building converters from other frameworks. If you want a converter made that we don't currently have, open a ticket. A donation will help speed things along too. Current Converter(s):
-- [SMOF (Slightly Modified Options Framework) to Redux](wiki/SMOF2Redux)
+### Redux Converter
+To make things easier we made a converting utility to allow you to play and convert from other frameworks. You can find it here:
+
+The currently supported frameworks are:
+* [Slightly Modified Options Framework (SMOF)](https://github.com/syamilmj/Options-Framework)
+* [Option Tree](http://wordpress.org/plugins/option-tree/)
