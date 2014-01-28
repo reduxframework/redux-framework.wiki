@@ -91,7 +91,7 @@ The `theme` argument accepts:
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Border
