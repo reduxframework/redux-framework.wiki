@@ -151,7 +151,7 @@ Note: It is only necessary to set the `border-width` default when `all` is set t
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Button Set
@@ -193,7 +193,7 @@ Control for setting button set properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Checkbox
@@ -258,7 +258,7 @@ Multi Checkbox
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Color
@@ -298,7 +298,7 @@ Control for setting color properties.
 ###Notes
 - The only validation parameter accepted for the `color` type is: `color`.
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Color Gradient
@@ -341,7 +341,7 @@ Control for setting color gradient properties.
 - The only validation parameter accepted for the `color` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Date
@@ -376,7 +376,7 @@ Control for setting date field properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Dimensions
@@ -428,7 +428,7 @@ Note:  The `name` argument also serves as the input placeholder when no value is
     ),
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Divide
@@ -454,7 +454,7 @@ Control for setting content divider properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Editor
@@ -517,7 +517,7 @@ Control for setting the WYSIWYG Editor properties.
 - [site-tagline] 
 - [current-year]
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Gallery
@@ -549,7 +549,7 @@ Control for setting gallery properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Group
@@ -614,7 +614,7 @@ Control for setting group properties.
 ?>
 ```
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Image Select
@@ -714,7 +714,7 @@ Image Select Preset
     );              
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Info
@@ -781,7 +781,7 @@ Success Style
 ###Notes
 The `style` argument accepts one of the following: `normal`,`info`,`warning`,`success`, or `critical`
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ##Link Color
 Control for setting link color properties.
@@ -829,7 +829,7 @@ Control for setting link color properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Media
@@ -874,7 +874,7 @@ Control for setting media properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Multi Text
@@ -911,7 +911,7 @@ Control for multi-text properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Password
@@ -954,7 +954,7 @@ Control for password properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Radio
@@ -1006,7 +1006,7 @@ Control for radio properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Select
@@ -1084,7 +1084,7 @@ Multi Select
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Slider
@@ -1122,7 +1122,7 @@ Control for setting slider properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Slides
@@ -1154,7 +1154,7 @@ Control for setting the slides properties.
     ),
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Sortable
@@ -1193,7 +1193,7 @@ Control for setting sortable properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Sorter
@@ -1248,7 +1248,7 @@ $fields = array(
 ?>
 ```
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Spacing
@@ -1306,7 +1306,7 @@ Note: The asterisk at the beginning of these values is a wildcard value to be re
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Spinner
@@ -1330,7 +1330,7 @@ Control for setting spinner properties.
 | max         | string  | 1        | The maximum spinner value. |
 | step        | string  | 1        | The spinner step value. |
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ###Example Declaration
 ```php
@@ -1382,7 +1382,7 @@ Control for setting spinner properties.
 ?>
 ```
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Text
@@ -1420,7 +1420,7 @@ Control for setting spinner properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Textarea
@@ -1467,7 +1467,7 @@ Control for setting spinner properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
 ##Typography
@@ -1540,7 +1540,7 @@ Control for setting spinner properties.
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 <!--
 ***
@@ -1572,4 +1572,4 @@ The below matrix displays the accepted arguments for each field type. It is simp
 [textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#textarea)|X|X|X|X|X|X|X||X||||X||||||||||||||||||||X|||||||
 [typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#typography)|X|X|X|X|X|X|X||X|||X||||||||X||||||X||||||||X|X|X|X|X||
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#table-of-contents) -->
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents) -->
