@@ -1,7 +1,7 @@
 Redux comes with a variety of options. Here you will find the details for each configurable argument.
 
 # TOC
-* [[opt_name|Arguments#opt_name]]
+* [[opt_name|Arguments#wiki-opt_name]]
 * [[global_variable|Arguments#global_variable]]
 * [[display_name|Arguments#display_name]]
 * [[display_version|Arguments#display_version]]
