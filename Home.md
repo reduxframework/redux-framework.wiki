@@ -14,6 +14,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Getting Started]]
 * [[Arguments]]
 * [[Fields]]
+* [[Required Argument]]
 
 ### Advanced
 * [[Custom Panel CSS]]
