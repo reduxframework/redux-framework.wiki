@@ -12,7 +12,7 @@ You can link/require/fold fields according to value. You do this by passing a re
 Below you will find a list of possible operations.
 
 | Keys        | Comparison Operation           |
-| ------------- |-------------|
+| :-------------: |:-------------:|
 | =      | $a = $b |
 | equals      | $a = $b |
 | !=      | $a != $b |
