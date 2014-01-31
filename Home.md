@@ -12,6 +12,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 
 ###TOC
 * [[Getting Started]]
+* [[Embed]] Redux in your theme
 * [[Arguments]]
 * [[Fields]]
 * [[Required Argument]]
