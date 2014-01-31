@@ -82,4 +82,4 @@ Start using Redux in your own theme or plugin today. We hope you love it.
 ## Want a deeper integration?
 Do you desire to embed Redux within your theme/plugin? Hop over to the advance configuration area and learn more.
 
-[Learn how to Embed Redux into your theme/plugin](embed)
+[Learn how to Embed Redux into your theme/plugin](Embedding Redux in Your Theme or Plugin)
