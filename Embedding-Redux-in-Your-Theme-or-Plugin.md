@@ -1,4 +1,3 @@
-# Embedding Redux in Your Theme or Plugin
 So you have this really cool Theme or Plugin. You love Redux because, let’s face it, who doesn’t? You know all about the plugin, but a theme or plugin installing another plugin just isn’t your bag. You don’t really like TGM or any variation? What are you to do?
  
 You have come to the right place. Embedding Redux in your own theme or plugin is simple as pie. But here’s something cool. What if your customer installs the Redux plugin? Will it conflict?! The answer is no. And what’s even cooler is the Plugin will always supercede your theme’s require of the Redux. That means the user could hypothetically get updates to Redux without you updating your theme. Pretty nifty eigh?
