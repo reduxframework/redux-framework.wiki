@@ -986,6 +986,10 @@ Control for radio properties.
 - post/posts
 - post_type/post_types
 - tag/tags
+- taxonomy/taxonomies
+- roles
+- sidebar/sidebars
+- capabilities
 
 ###Example Declaration
 ```php
@@ -1039,6 +1043,10 @@ Control for select properties.
 - post/posts
 - post_type/post_types
 - tag/tags
+- taxonomy/taxonomies
+- roles
+- sidebar/sidebars
+- capabilities
 
 ###Example Declaration
 Standard Select
