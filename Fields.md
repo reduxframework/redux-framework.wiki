@@ -857,6 +857,7 @@ Control for setting media properties.
 | url         | bool   | false    | Flag to display the image URL.               |
 | preview     | bool   | true     | Flag to display a preview of the image.      |
 | placeholder | string | 'No media selected' | Sets the placeholder text.  Set to '' for no placeholder text.      |
+| read-only | bool   | true     | Flag to set the readonly attribute of the media text field   |
 
 ###Example Declaration
 ```php
