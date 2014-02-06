@@ -12,34 +12,34 @@ Originally, we here at Redux attempted to fix this issue by loading the `pluggab
 
 Let's say we have a typical `functions.php` file where any given theme or plugin begins to execute:
 
-```
-1  <?php
-2  /*
-3  Plugin Name: My Cool Plugin
-4  Plugin URI: http://www.mycoolplugin.com
-5  Description: Does some cool stuff!
-6  Author: My Cool Plugins, Inc.
-7  Author URI: http://www.mycoolplugin.com
-8  Version: 1.0
-9  */
-10
-11 // Add some global locations
-12 define('MCP_VERSION', '1.0');
-13 define('MCP_NAME', 'My Cool Plugin');
-14 define('MCP_PLUGIN_PATH', plugin_dir_path(__FILE__));
-15 define('MCP_PLUGIN_URL', plugin_dir_url(__FILE__));
-16 
-17 // This would be the call to your Redux Framework config file
-18 require_once(dirname(__FILE__) . '/config/options.php');
-19 
-20 // This would be the call to execute some code for the plugin
-21 require_once "lib/mycoolfunctions.php";
-22 ?>
+```php
+<?php
+/*
+Plugin Name: My Cool Plugin
+Plugin URI: http://www.mycoolplugin.com
+Description: Does some cool stuff!
+Author: My Cool Plugins, Inc.
+Author URI: http://www.mycoolplugin.com
+Version: 1.0
+*/
+
+// Add some global locations
+define('MCP_VERSION', '1.0');
+define('MCP_NAME', 'My Cool Plugin');
+define('MCP_PLUGIN_PATH', plugin_dir_path(__FILE__));
+define('MCP_PLUGIN_URL', plugin_dir_url(__FILE__));
+
+// This would be the call to your Redux Framework config file
+require_once(dirname(__FILE__) . '/config/options.php');
+
+// This would be the call to execute some code for the plugin
+require_once "lib/mycoolfunctions.php";
+?>
 ```
 
 Okay?  All looks good so far.  Now let's take a look at mycoolfunctions.php, and demonstrate how to produce the "Call to undefined function wp_get_current_user()" error.
 
-```
+```php
 1 <?php
 2 
 3 // We want to run some code specifically for users who can manage options
@@ -47,5 +47,16 @@ Okay?  All looks good so far.  Now let's take a look at mycoolfunctions.php, and
 5    // Code goes here.
 6 }
 7 ?>
+```
 
+Line 4 will produce the error in question, because although `capabilities.php` has been loaded by Wordpress, `pluggable.php` has not.  To be able to run this code, it must be run via the hook discussed earlier.  This is how it's done:
+
+```php
+<?php
+
+// We want to run some code specifically for users who can manage options
+ if (current_user_can('manage_options')) {
+   // Code goes here.
+}
+?>
 ```
