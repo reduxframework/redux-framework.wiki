@@ -16,7 +16,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Arguments]]
 * [[Fields]]
 * [[Required Argument]]
-* [[How-to-fix-"Fatal-error:-Call-to-undefined-function-wp_get_current_user()-"]]
+* [[How to fix "Fatal error: Call to undefined function wp_get_current_user() "]]
 
 ### Advanced
 * [[Custom Panel CSS]]
