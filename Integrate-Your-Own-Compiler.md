@@ -36,4 +36,4 @@ function testCompiler($options, $css) {
 
 Now what's nifty is you can also pass the auto-generated output CSS to your compiler function. If you do this, you can compile your stuff within your own CSS file. You can also set the 'output_tag' to false to disable redux from auto-echoing a tag in your header.
 
-The hook only fires when a field with compiler set to true is changed. Now you can integrate LESS, SAAS, or anything else you may want. The tools are all in your hands.
+The hook only fires when a field with compiler set to true is changed. Now you can integrate LESS, SASS, or anything else you may want. The tools are all in your hands.
