@@ -10,11 +10,42 @@ Some users on the Wordpress site have suggested editing the `capabilities.php` a
 ### "The only good bug, is a DEAD bug!"
 Originally, we here at Redux attempted to fix this issue by loading the `pluggable.php` at the start of our code if it was determined `wp_get_current_user` wasn't loaded.  Truth be told, it's a band-aid solution that doesn't fix the problem.  It's also caused other plugins that do not adhere to Wordpress coding standards to rebel.  In other words, it's caused more problems than it's solved.  The solution is to use a hook into the Wordpress action `init`.  Consider the following:
 
-This is an example of a page of PHP code that will not work, producing the "Call to undefined function wp_get_current_user()" error.
+Let's say we have a typical `functions.php` file where any given theme or plugin begins to execute:
 
 ```
-<?php
+1  <?php
+2  /*
+3  Plugin Name: My Cool Plugin
+4  Plugin URI: http://www.mycoolplugin.com
+5  Description: Does some cool stuff!
+6  Author: My Cool Plugins, Inc.
+7  Author URI: http://www.mycoolplugin.com
+8  Version: 1.0
+9  */
+10
+11 // Add some global locations
+12 define('MCP_VERSION', '1.0');
+13 define('MCP_NAME', 'My Cool Plugin');
+14 define('MCP_PLUGIN_PATH', plugin_dir_path(__FILE__));
+15 define('MCP_PLUGIN_URL', plugin_dir_url(__FILE__));
+16 
+17 // This would be the call to your Redux Framework config file
+18 require_once(dirname(__FILE__) . '/config/options.php');
+19 
+20 // This would be the call to execute some code for the plugin
+21 require_once "lib/mycoolfunctions.php";
+22 ?>
+```
 
-?>
+Okay?  All looks good so far.  Now let's take a look at mycoolfunctions.php, and demonstrate how to produce the "Call to undefined function wp_get_current_user()" error.
+
+```
+1 <?php
+2 
+3 // We want to run some code specifically for users who can manage options
+4 if (current_user_can('manage_options')) {
+5    // Code goes here.
+6 }
+7 ?>
 
 ```
