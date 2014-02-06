@@ -54,9 +54,16 @@ Line 4 will produce the error in question, because although `capabilities.php` h
 ```php
 <?php
 
-// We want to run some code specifically for users who can manage options
- if (current_user_can('manage_options')) {
-   // Code goes here.
+add_action('init', 'do_cool_stuff');
+
+function do_cool_stuff() {
+    // We want to run some code specifically for users who can manage options
+    if (current_user_can('manage_options')) {
+       // Code goes here.
+    }
 }
+
 ?>
 ```
+
+The error no longer occurs.  We are now one step closer to a bug free world!
