@@ -279,7 +279,7 @@ Control for setting color properties.
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
-| mode        | string | 'color'  | CSS property for e.g color or background-color              |
+| mode        | string | 'color'  | CSS property for example color or background-color              |
 | compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 
 
