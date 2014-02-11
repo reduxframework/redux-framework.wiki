@@ -475,7 +475,7 @@ Control for setting the WYSIWYG Editor properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required        | string/array |    | Provide the parent and value which affects this field's visibility. |
 | default     | string |          | Sets the default content value.              |
-| editor_options | array |          | Sets the default WP editor options.  See Options below |
+| args | array |          | Sets the default WP editor arguments.  See Options below |
 
 ###WP Editor Options
 | Name        | Type   | Default  | Description.                                |
