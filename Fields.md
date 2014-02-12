@@ -647,7 +647,7 @@ Control for setting gallery properties.
 ##Group
 Control for setting group properties.
 
-****COMING SOON
+**COMING SOON**
 
 <!-- ![Group](https://f.cloud.github.com/assets/3412363/1575118/590074a8-5149-11e3-853c-8828ed1a242e.png)
 
