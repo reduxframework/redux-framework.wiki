@@ -23,6 +23,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Adding Another Icon Web Font to the Panel]]
 * [[Adding Custom Extensions Inside My Theme]]
 * [[Customizer Integration]]
+* [[Add a Custom Field]]
 
 ### Redux Converter
 To make things easier we made a converting utility to allow you to play and convert from other frameworks. You can find it here:
