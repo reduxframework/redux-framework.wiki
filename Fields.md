@@ -647,7 +647,9 @@ Control for setting gallery properties.
 ##Group
 Control for setting group properties.
 
-![Group](https://f.cloud.github.com/assets/3412363/1575118/590074a8-5149-11e3-853c-8828ed1a242e.png)
+****COMING SOON
+
+<!-- ![Group](https://f.cloud.github.com/assets/3412363/1575118/590074a8-5149-11e3-853c-8828ed1a242e.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
@@ -707,7 +709,7 @@ Control for setting group properties.
 ```
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
-
+-->
 ***
 ##Image Select
 Control for setting image select properties.
