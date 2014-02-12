@@ -90,6 +90,53 @@ The `theme` argument accepts:
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
+##Background
+Control for setting the page background properties.
+
+![Background](https://f.cloud.github.com/assets/3412363/2154907/c33d8050-943c-11e3-8671-0b8af8580a47.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
+    );
+?>
+```
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
 ##Border
 Control for setting border properties.
 
@@ -338,6 +385,54 @@ Control for setting color gradient properties.
 - The only validation parameter accepted for the `color` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
 
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
+
+##Color RGBA
+Control for setting the page background properties.
+
+![Color RGBA](https://f.cloud.github.com/assets/3412363/2154912/d3e1f4ea-943c-11e3-8b46-5d7ccdc7438e.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
+    );
+?>
+```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
@@ -616,6 +711,8 @@ Control for setting group properties.
 ***
 ##Image Select
 Control for setting image select properties.
+
+![image_select](https://f.cloud.github.com/assets/3412363/2154922/089044a8-943d-11e3-9c77-57ecb86a8bb6.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
@@ -1011,6 +1108,150 @@ Control for radio properties.
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
+
+##Raw
+Control for setting the page background properties.
+
+![Raw](https://f.cloud.github.com/assets/3412363/2154964/90e71854-943d-11e3-9923-79b8a4bf2472.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
+    );
+?>
+```
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
+
+##Raw Align
+Control for setting the page background properties.
+
+![Raw Align](https://f.cloud.github.com/assets/3412363/2154970/a3dab5b0-943d-11e3-94cc-7fb56ad5ea53.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
+    );
+?>
+```
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
+
+##Section
+Control for setting the page background properties.
+
+![Section](https://f.cloud.github.com/assets/3412363/2154976/aeae5a96-943d-11e3-8a65-2c1ba1f04f2a.png)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
+    );
+?>
+```
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
 ##Select
 Control for select properties.
 
@@ -1087,6 +1328,54 @@ Multi Select
             '2' => 'Opt 2',
             '3' => 'Opt 3'),
         'default'  => array('2','3')
+    );
+?>
+```
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
+
+***
+
+##Select Image
+Control for setting the page background properties.
+
+![Select Image](url)
+
+###Arguments
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Default Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| type        | string | 'border' | Controls the field type.                    |
+| id          | string |          | Must be unique to all other options.        |
+| title       | string |          | Title of item to be displayed.              |
+| subtitle    | string |          | Subtitle of item to be displayed.           |
+| description | string |          | Description of item to be displayed.        |
+
+###Example Declaration
+```php
+<?php
+    $fields[] = array( 
+        'id'       => '',
+        'type'     => '',
+        'title'    => __('', 'redux-framework-demo'),
+        'subtitle' => __('', 'redux-framework-demo'),
+        'output'   => array('.site-header'),
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'default' => array(
+            'border-color'  => '#1e73be', 
+            'border-style'  => 'solid', 
+            'border-top'    => '3px', 
+            'border-right'  => '3px', 
+            'border-bottom' => '3px', 
+            'border-left'   => '3px'
+        )
     );
 ?>
 ```
