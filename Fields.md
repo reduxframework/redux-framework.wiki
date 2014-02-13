@@ -1529,6 +1529,7 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 |----------|--------|------------|-------------------------|
 | disabled | array |            | key =&gt; value pairs for the disabled column |
 | enabled  | array |            | key =&gt; value pairs for the enabled column. |
+
 The first parameter of the value pair must be a string type representing a unique ID for the element.  The second parameter must be a string type representing the display name of the element.  See the code below for an example.
 
 ###Example Declaration
@@ -1575,12 +1576,17 @@ Control for setting spinner properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array  |          | Array of defaults.  See options *and* note below. |
-| mode        | string | padding  | Set to `absolute`, `padding`, or `margin`. |
+| mode        | string | 'padding'  | Set to `absolute`, `padding`, or `margin`. |
 | units       | array/string  |   | String or Array of units.  Options include `px`,`em`, and `%` |
 | units_extended | bool  | false  | Allow users to select any type of unit. |
 | display_units | bool  | true | Flag to hide units is units are specified. |
-| output      | array  |          | Array array of CSS selectors in which to apply this style. |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| top | bool  | true  | Flag to display the top input box. |
+| bottom | bool  | true  | Flag to display the bottom input box. |
+| left | bool  | true  | Flag to display the left input box |
+| right | bool  | true  | Flag to display the right input box |
+| all  | bool  | false | Flag to display all position input boxes |
+| output     | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler   | boolean/array | false   | Flag to run the compiler hook.              |
 
 ###Default options
 | Name         | Type      | Default | Description.                                               |
