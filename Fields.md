@@ -103,6 +103,19 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| background-color| bool | true   | Flag to display background color input.     |
+| background-repeat | bool | true | Flag to display background repeat input.        |
+| background-attachment | bool | true | Flag to display background attachment input.        |
+| background-position | bool | true | Flag to display background position input.        |
+| background-image | bool | true  | Flag to display background image field.        |
+| background-gradient| bool | false | Flag to display background gradient input.        |
+| background-clip| bool | false   | Flag to display background clip input.        |
+| background-origin| bool | false | Flag to display background origin input.        |
+| background-size| bool | true    | Flag to display background size input.        |
+| preview_media| bool | false     | Flag to display background media preview.        |
+| preview | bool | true           | Flag to display background preview.        |
+| preview-height | string | 200px | String to set background preview height.        |
+| transparent| bool | true        | Flag to display background color transparency selector.        |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
