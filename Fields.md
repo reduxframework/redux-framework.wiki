@@ -1267,6 +1267,7 @@ Control for select properties.
 | width       | string  | 40%      | Sets the width of the select field.       |
 | multi       | bool    | false    | Enabled the multi-select variation of the select field.       |
 | placeholder | string  |          | Sets the default text to be displayed.       |
+| sortable    | bool  | false      | Sets the flag to enable sorting.       |
 
 ###Wordpress Values
 - category/categories 
@@ -1280,6 +1281,10 @@ Control for select properties.
 - roles
 - sidebar/sidebars
 - capabilities
+
+or, for icons:
+
+- elusive-icons
 
 ###Example Declaration
 Standard Select
@@ -1342,34 +1347,25 @@ Control for selecting an image from a predefined set of image..
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
-###Default Options
-| Name        | Type   | Default  | Description.                                |
-|-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
+| placeholder | string | 'Select an item' | Placeholder text for the selector.
+| options | array |  | Any array of options in key pair format.  For example (`'img_name' => 'img_path'`).
+| default | string |  | Text of one of the options (the key) to set as default.
 
 ###Example Declaration
 ```php
 <?php
     $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
+        'id'       => 'opt-select-image',
+        'type'     => 'select_image',
+        'title'    => __('Select Image', 'redux-framework-demo'),
+        'subtitle' => __('A preview of the selected image will appear underneath the select box.', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
+        'options'  => Array(
+            'img_name' => 'img_path'
+        )
+        'default'  => 'border-color',
         )
     );
 ?>
