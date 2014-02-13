@@ -1478,7 +1478,8 @@ Control for setting sortable properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| options     | array  |          | Array of paired data defining the input objects.  The first parameter is the objects ID.  The second is the display text. |
+| options     | array  | array    | Array of paired data defining the input objects.  The first parameter is the object's ID.  The second is the display text.  See the example. |
+| default     | string | array   | Lists the default value to select.  See example.  |
 | mode        | string | 'text'   | Sets the mode of the input objects (`text` or `checkbox`).  |
 
 ###Example Declaration
@@ -1489,12 +1490,14 @@ Control for setting sortable properties.
         'type'     => 'sortable',
         'title'    => __('Sortable Text Option', 'redux-framework-demo'),
         'subtitle' => __('Define and reorder these however you want.', 'redux-framework-demo'),
-        'desc' => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'options' => array(
-        'si1' => 'Item 1',
-            'si2' => 'Item 2',
-            'si3' => 'Item 3',
+        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
+        'mode'     => 'checkbox',
+        'options'  => array(
+            'si1'     => 'Item 1',
+            'si2'     => 'Item 2',
+            'si3'     => 'Item 3',
         )
+        'default' => array('si2' => 'Item 2'),
     );
 ?>
 ```
