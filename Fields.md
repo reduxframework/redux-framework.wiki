@@ -59,7 +59,8 @@ Control for setting the Ace Editor properties.
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 | default     | string |          | Default value.                              |
 | mode        | string |'javascript' | Sets the language mode of the editor.  See options below |
 | theme       | string |'monokai' | Sets the theme of the editor.  See options below |
@@ -106,6 +107,8 @@ Control for setting the page background properties.
 | default     | array  |          | Array of default values. See options below. |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
 | compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 | background-color| bool | true   | Flag to display background color input.     |
 | background-repeat | bool | true | Flag to display background repeat input.        |
 | background-attachment | bool | true | Flag to display background attachment input.        |
@@ -172,6 +175,8 @@ Control for setting border properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 | all         | bool   | true     | Enable all borders as one value             |
 | left        | bool   | true     | Enable value field for left border          |
 | right       | bool   | true     | Enable value field for right border         |
@@ -234,7 +239,7 @@ Control for setting button set properties.
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
-| required        | string/array |          | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array  |          | Array of default values. |
 | options     | array  |          | Array of optional values. |
 
@@ -274,7 +279,7 @@ Control for setting checkbox properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of optional values. |
 | default     | array  |          | Array of default values. |
 | data        | string |          | Populates the options value with Wordpress values. Possible options include: category/categories, menu/menus, menu_location/menu_locations, page/pages, post/posts, post_type/post_types, tag/tags. |
@@ -340,7 +345,7 @@ Control for setting color properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| required       | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
@@ -382,7 +387,7 @@ Control for setting color gradient properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
 
@@ -424,6 +429,8 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -473,7 +480,7 @@ Control for setting date field properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | placeholder | string |          | Sets the default text to be displayed.      |
 
@@ -506,7 +513,8 @@ Control for setting the dimensions properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 | default     | array |           | Sets the default value.  See options below.  |
 | units       | string/array/bool | px | Specifies the unit value. Accepts: `px`, `em`, `%`.  Specify `false` to hide the units field. |
 | units_extended | bool | false   | Flag to allow users to select any type of unit. |
@@ -586,7 +594,7 @@ Control for setting the WYSIWYG Editor properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default content value.              |
 | args | array |          | Sets the default WP editor arguments.  See Options below |
 
@@ -649,7 +657,8 @@ Control for setting gallery properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+
 
 ###Example Declaration
 ```php
@@ -683,7 +692,7 @@ Control for setting group properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | groupname   | string |          | Sets the name of the group.                 |
 | subfields   | array |          | Provide arrays of data to include in the group. |
 
@@ -748,7 +757,7 @@ Control for setting image select properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of images representing options.       |
 | default     | string |          | Sets the default value.                     |
 | width       | string |          | Sets the images width.                     |
@@ -845,6 +854,7 @@ Control for setting info box properties.
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | desc        | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | class       | string |          | Append any number of classes to the field.  |
 | style       | string |          | Sets the mode of the info box.  See Notes below.             |
 | raw_html    | bool   |          | Sets the raw HTML flag so HTML may be used in the description field.  |
@@ -915,7 +925,7 @@ Control for setting link color properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array |          | Sets the default value.  See options below   |
 | regular     | bool  | true     | Flag to display the regular color option.    |
 | hover       | bool  | true     | Flag to display the hover color option.      |
@@ -968,7 +978,7 @@ Control for setting media properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default value.                     |
 | width       | string |          | Sets the image width.                       |
 | height      | string |          | Sets the image height.                       |
@@ -1011,7 +1021,7 @@ Control for multi-text properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of options.       |
 | default     | string |          | Sets the default value.                     |
 | validate    | string |          | Controls the entered validation.              |
@@ -1048,7 +1058,7 @@ Control for password properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default value.                     |
 | placeholder | array |          | Array of placeholder values.  See options below.    |
 | username    | bool | false     | Flag to include username field.                     |
@@ -1091,7 +1101,7 @@ Control for radio properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default value.                     |
 | options     | array  |          | Array of options.       |
 | data        | string |          | Populate the options value with WordPress values.  See options below.    |
@@ -1146,6 +1156,7 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -1194,6 +1205,7 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -1242,6 +1254,7 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -1289,7 +1302,7 @@ Control for select properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default value.                     |
 | options     | array  |          | Array of options.       |
 | data        | string |          | Populate the options value with WordPress values.  See options below.    |
@@ -1372,6 +1385,7 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
@@ -1420,7 +1434,7 @@ Control for setting slider properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required        | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default value.                     |
 | min         | string | 0         | Sets the minimum slider value.             |
 | max         | string | 1         | Sets the maximum slider value.             |
@@ -1459,7 +1473,7 @@ Control for setting the slides properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 
 ###Example Declaration
 ```php
@@ -1491,7 +1505,7 @@ Control for setting sortable properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of paired data defining the input objects.  The first parameter is the objects ID.  The second is the display text. |
 | mode        | string | 'text'   | Sets the mode of the input objects (`text` or `checkbox`).  |
 
@@ -1532,7 +1546,7 @@ The sorter enables the user to disable/enable blocks and organize them via drag 
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of options.  See options below. |
 
 ###Options Array
@@ -1584,7 +1598,7 @@ Control for setting spinner properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array  |          | Array of defaults.  See options *and* note below. |
 | mode        | string | padding  | Set to `absolute`, `padding`, or `margin`. |
 | units       | array/string  |   | String or Array of units.  Options include `px`,`em`, and `%` |
@@ -1643,7 +1657,7 @@ Control for setting spinner properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string  |          | Default spinner value. |
 | min         | string  | 0        | The minimum spinner value. |
 | max         | string  | 1        | The maximum spinner value. |
@@ -1683,7 +1697,7 @@ Control for setting spinner properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | int/bool | 0/false | Default switch value. |
 | on          | string | On  | Default switch value. |
 | off         | string | Off | Default switch value. |
@@ -1718,7 +1732,7 @@ Control for setting spinner properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Default text. |
 | validate    | string |           | Controls the entered validation. |
 | msg         | string |           | Message to display upon validation error. |
@@ -1756,7 +1770,7 @@ Control for setting spinner properties.
 | desc        | string |          | Description of item to be displayed.        |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Default text. |
 | validate    | string |           | Controls the entered validation. |
 | placeholder | string |           | Message to display when no text is present. |
@@ -1801,7 +1815,7 @@ Control for setting spinner properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
-| required    | string/array |    | Provide the parent and value which affects this field's visibility. |
+| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array |           | Array of pair keys. See options below. |
 | units       | string | px       | Defines the unit value. |
 | google     | bool  | true       | Flag to set Google fonts.  Please make sure the Google API key is defined, or this feature will not work. |
