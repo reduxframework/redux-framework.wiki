@@ -1124,10 +1124,10 @@ Control for radio properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Sets the default value.                     |
-| options     | array  |          | Array of options.       |
+| default     | string/int |          | Sets the default radio object.                     |
+| options     | array  |          | Array of options.  See below.       |
 | data        | string |          | Populate the options value with WordPress values.  See options below.    |
-| args    | string/array |      | WordPress arguments for the specific data being retrieved.                     |
+| args    | string/array |      | WordPress arguments specific to the specified data. |
 
 ###Wordpress Values
 - category/categories 
