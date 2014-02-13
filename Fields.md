@@ -103,6 +103,9 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| default     | array  |          | Array of default values. See options below. |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | background-color| bool | true   | Flag to display background color input.     |
 | background-repeat | bool | true | Flag to display background repeat input.        |
 | background-attachment | bool | true | Flag to display background attachment input.        |
@@ -120,29 +123,35 @@ Control for setting the page background properties.
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
+| background-color | string |   | Default background color.                    |
+| background-repeat| string |   | Default background repeat value.        |
+| background-attachment| string || Default background attachment value.              |
+| background-position| string | | Default background position value.           |
+| background-image| string |    | Default background image value.        |
+| background-clip| string |     | Default background clip value.        |
+| background-origin| string |   | Default background origin value.        |
+| background-size| string |     | Default background size value.        |
+| media| array |                | Array of default background media information. See below.       |
+
+###Default Media Array Options
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| id | string |   | Unique identifier.                    |
+| width | string |   | Sets the image width.                    |
+| height | string |   | Sets the image height .                    |
+| thumbnail | string |   | Sets the URL to the image thumbnail.                    |
 
 ###Example Declaration
 ```php
 <?php
     $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
+        'id'       => 'opt-background',
+        'type'     => 'background',
+        'title'    => __('Body Background', 'redux-framework-demo'),
+        'subtitle' => __('Body background with image, color, etc.', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
         'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
+            'background-color'  => '#1e73be', 
         )
     );
 ?>
