@@ -420,7 +420,7 @@ Control for setting color gradient properties.
 ***
 
 ##Color RGBA
-Control for setting the page background properties.
+Control for setting an RGBA color.
 
 ![Color RGBA](https://f.cloud.github.com/assets/3412363/2154912/d3e1f4ea-943c-11e3-8b46-5d7ccdc7438e.png)
 
@@ -1166,7 +1166,7 @@ Control for radio properties.
 ***
 
 ##Raw
-Control for setting the page background properties.
+Control for outputting raw text or HTML.
 
 Raw field **without** the align flag set.
 ![Raw](https://f.cloud.github.com/assets/3412363/2154964/90e71854-943d-11e3-9923-79b8a4bf2472.png)
@@ -1204,7 +1204,7 @@ Raw field **with** the align flag set.
 
 ***
 ##Section
-Control for setting the page background properties.
+Control for setting indents for other fields.
 
 ![Section](https://f.cloud.github.com/assets/3412363/2154976/aeae5a96-943d-11e3-8a65-2c1ba1f04f2a.png)
 
@@ -1215,39 +1215,34 @@ Control for setting the page background properties.
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
-###Default Options
-| Name        | Type   | Default  | Description.                                |
-|-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
+| indent    | bool | true      | Flag to set indentation for any following fields.           |
+| style    | string | 'normal' | Style of the section.           |
 
 ###Example Declaration
+NOTE: This is an example of an opening block. Set the title and description to describe the fields below it.  Set `indent` to `true` and all options below will indent until the next 'section' declaration is set to `false`.
 ```php
+
 <?php
-    $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
-        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
-        )
-    );
+    $fields[] = array(
+       'id' => 'section-start',
+       'type' => 'section',
+       'title' => __('Indented Options', 'redux-framework-demo'),
+       'subtitle' => __('With the "section" field you can create indent option sections.', 'redux-framework-demo'),
+       'indent' => true 
+   );
 ?>
+
+// Other field arays would go here.
+
+array(
+    'id'     => 'section-end',
+    'type'   => 'section',
+    'indent' => false,
+),
 ```
+**NOTE:**  When using `required` with the section field, you **must** include required statements in both the beginning and end section arrays.
+
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
@@ -1335,7 +1330,7 @@ Multi Select
 ***
 
 ##Select Image
-Control for setting the page background properties.
+Control for selecting an image from a predefined set of image..
 
 ![Select Image](url)
 
