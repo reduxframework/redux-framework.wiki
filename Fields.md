@@ -104,11 +104,11 @@ Control for setting the page background properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
 | default     | array  |          | Array of default values. See options below. |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
 | compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
 | background-color| bool | true   | Flag to display background color input.     |
 | background-repeat | bool | true | Flag to display background repeat input.        |
 | background-attachment | bool | true | Flag to display background attachment input.        |
@@ -175,8 +175,10 @@ Control for setting border properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
+| class       | string |          | Append any number of classes to the field.  |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
 | all         | bool   | true     | Enable all borders as one value             |
 | left        | bool   | true     | Enable value field for left border          |
 | right       | bool   | true     | Enable value field for right border         |
@@ -185,8 +187,6 @@ Control for setting border properties.
 | style       | bool   | true     | Enable style select field                   |
 | color       | bool   | true     | Enable color picker field                   |
 | default     | array  |          | Array of default values. See options below. |
-| output      | array  |          | Array array of CSS selectors in which to apply this style. |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 
 ###Default options
 | Name         | Type          | Default | Description.                                               |
@@ -240,7 +240,7 @@ Control for setting button set properties.
 | class       | string |          | Append any number of classes to the field.  |
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | array  |          | Array of default values. |
+| default     | string/int|          | Numeric value that specifies the default button to select. |
 | options     | array  |          | Array of optional values. |
 
 ###Example Declaration
@@ -345,12 +345,12 @@ Control for setting color properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
-| output      | array  |          | Array array of CSS selectors in which to apply this style. |
-| mode        | string | 'color'  | CSS property for example color or background-color              |
-| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| mode        | string | 'color'  | CSS property.  For example, color or background-color              |
 
 
 ###Example Declaration
@@ -388,8 +388,15 @@ Control for setting color gradient properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Sets the default color.                     |
+| default     | array |          | Array of default values.  See below          |
 | validate    | string | 'color'  | Controls the color validation.              |
+| transparent | true |            | Flag to set the transparency selector option.              |
+
+###Default Values
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| to   | string |   | Hex value for the left gradient color.                    |
+| from | string |   | Hex value for the right gradient color.                    |
 
 ###Example Declaration
 ```php
@@ -409,7 +416,7 @@ Control for setting color gradient properties.
 ?>
 ```
 ###Notes
-- The only validation parameter accepted for the `color` type is: `color`.
+- The only validation parameter accepted for the `validate` type is: `color`.
 - For transparency, replace either the `to` or `from` field with `transparent`.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
@@ -430,16 +437,19 @@ Control for setting the page background properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
+| mode        | string | 'color'  | CSS property.  For example, color or background-color              |
+| class       | string |          | Append any number of classes to the field.  |
+| output      | array  |          | Array array of CSS selectors in which to apply this style. |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| default     | array |          | Array of default values. See below.                     |
+| validate    | string | 'colorrgba'  | Controls the color validation.              |
+| transparent | bool | false  | Sets the flag to display the transparency selector.              |
 
 ###Default Options
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
+| color  | string |          | Hex value of the default color.                    |
+| alpha  | string |          | Decimal value of the alpha channel (0 to 1.0).     |
 
 ###Example Declaration
 ```php
@@ -461,6 +471,10 @@ Control for setting the page background properties.
         )
     );
 ?>
+
+###Notes
+- The only validation parameter accepted for the `validate` type is: `colorrgba`.
+- For transparency, replace the color value with `transparent`.
 ```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
