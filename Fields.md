@@ -1595,8 +1595,11 @@ Control for setting spinner properties.
 | *-right  | string        |         | Set the right spacer value.                                |
 | *-bottom | string        |         | Set the bottom spacer value.                               |
 | *-left   | string        |         | Set the left spacer value.                                 |
+| units   | string        |         | Sets the default unit value in the unit selector.                 |
 
-Note: The asterisk at the beginning of these values is a wildcard value to be replaced with the `mode` name.  For example, if the chosen `mode` is `margin`, the default names would be specified as `margin-top`, `margin-left`, etc.  If the chosen `mode` is `padding`, the default names would be specified as `padding-top`, `padding-left`, etc.
+Notes: The asterisk at the beginning of these values is a wildcard value to be replaced with the `mode` name.  For example, if the chosen `mode` is `margin`, the default names would be specified as `margin-top`, `margin-left`, etc.  If the chosen `mode` is `padding`, the default names would be specified as `padding-top`, `padding-left`, etc.
+
+When specifying your own units array, it will override the `units-extended` argument.
 
 ###Example Declaration
 ```php
@@ -1606,8 +1609,8 @@ Note: The asterisk at the beginning of these values is a wildcard value to be re
         'type'           => 'spacing',
         'output'         => array('.site-header'),
         'mode'           => 'margin',
-        'units'          => 'em',
-        'units_extended' => 'true',
+        'units'          => array('em', 'px'),
+        'units_extended' => 'false',
         'title'          => __('Padding/Margin Option', 'redux-framework-demo'),
         'subtitle'       => __('Allow your users to choose the spacing or margin they want.', 'redux-framework-demo'),
         'desc'           => __('You can enable or disable any piece of this field. Top, Right, Bottom, Left, or Units.', 'redux-framework-demo'),
@@ -1615,7 +1618,8 @@ Note: The asterisk at the beginning of these values is a wildcard value to be re
             'margin-top'     => '1px', 
             'margin-right'   => '2px', 
             'margin-bottom'  => '3px', 
-            'margin-left'    => '4px' 
+            'margin-left'    => '4px',
+            'units'          => 'em', 
         )
     );
 ?>
