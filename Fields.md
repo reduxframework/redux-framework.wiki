@@ -1154,90 +1154,26 @@ Control for setting the page background properties.
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | description | string |          | Description of item to be displayed.        |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
-###Default Options
-| Name        | Type   | Default  | Description.                                |
-|-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
+| align | bool |          | Flag to output the field to match the other fields (versus full width).     |
+| markdown | bool | | Flag to set the markdown of standard line-break and tab characters to HTML .        |
+| content| string |          | Content to be displayed.  String values or file output may be used.        |
 
 ###Example Declaration
 ```php
 <?php
     $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
-        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
-        )
+        'id'       => 'opt-raw',
+        'type'     => 'raw',
+        'title'    => __('Raw output', 'redux-framework-demo'),
+        'subtitle' => __('Subtitle text goes here.', 'redux-framework-demo'),
+        'desc'     => __('This is the description field for additional info.', 'redux-framework-demo'),
+        'content'  => file_get_contents(dirname(__FILE__) . '/myfile.txt')
     );
 ?>
 ```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
-
-##Raw Align
-Control for setting the page background properties.
-
-![Raw Align](https://f.cloud.github.com/assets/3412363/2154970/a3dab5b0-943d-11e3-94cc-7fb56ad5ea53.png)
-
-###Arguments
-| Name        | Type   | Default  | Description.                                |
-|-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
-| required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
-###Default Options
-| Name        | Type   | Default  | Description.                                |
-|-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
-| id          | string |          | Must be unique to all other options.        |
-| title       | string |          | Title of item to be displayed.              |
-| subtitle    | string |          | Subtitle of item to be displayed.           |
-| description | string |          | Description of item to be displayed.        |
-
-###Example Declaration
-```php
-<?php
-    $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
-        'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
-        )
-    );
-?>
-```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
-
-***
-
 ##Section
 Control for setting the page background properties.
 
