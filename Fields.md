@@ -1804,8 +1804,8 @@ Control for setting spinner properties.
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array |           | Array of pair keys. See options below. |
 | units       | string | px       | Defines the unit value. |
-| google     | bool  | true       | Flag to set Google fonts.  Please make sure the Google API key is defined, or this feature will not work. |
-| fonts| array |        | An array of fonts in key pair format, i.e. (`'verdana,san-serif,helvatica' => 'Verdana'`), which will replace the default Standard fonts. |
+| google     | bool  | true       | Flag to set Google fonts.  Please make sure the Google API key is defined, or this feature will not work.  For information on acquiring an API key, see https://developers.google.com/fonts/docs/developer_api#Auth |
+| fonts| array |        | An array of fonts in key pair format, i.e. (`'verdana,san-serif,helvatica' => 'Verdana'`).  Specifying a font array will override the default Standard fonts. |
 | font-backup | bool | false       | Flag to select a backup non-Google font in addition to a Google font.|
 | font-style | bool | true       | Flag to display the font style input. |
 | font-weight | bool | true       | Flag to display the font weight input. |
