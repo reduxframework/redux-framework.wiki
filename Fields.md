@@ -1388,7 +1388,7 @@ Control for setting slider properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Sets the default value.                     |
+| default     | string |          | Sets the default slider value.              |
 | min         | string | 0         | Sets the minimum slider value.             |
 | max         | string | 1         | Sets the maximum slider value.             |
 | step        | string | 1         | Sets the slider step value.                |
@@ -1427,16 +1427,35 @@ Control for setting the slides properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
+| placeholder | array |          | Array of placeholder values.  See below.  |
+
+###Placeholder Values
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| title | string |  | Placeholder for the title field.                    |
+| description| string |  | Placeholder for the description field.                    |
+| sort | string |  | Sort number for the slide order.                    |
+| url | string |  | Placeholder text for the URL field.                    |
+| image | string |  | Placeholder text for the image text box.                    |
+| thumb | string |  | Placeholder text for the image select field.                    |
+| attachment_id | string |  | Placeholder image in URL format.                    |
+| height | string |  | Placeholder height for the preview image.                    |
+| width| string |  | Placeholder width for the preview image.                    |
 
 ###Example Declaration
 ```php
 <?php
     $fields = array(
-        'id'       => 'opt_slides',
-        'type'     => 'slides',
-        'title'    => __('Slides Options', 'redux-framework-demo'),
-        'subtitle' => __('Unlimited slides with drag and drop sortings.', 'redux-framework-demo'),
-        'desc'     => __('This field will store all slides values into a multidimensional array to use into a foreach loop.', 'redux-framework-demo')
+        'id'          => 'opt_slides',
+        'type'        => 'slides',
+        'title'       => __('Slides Options', 'redux-framework-demo'),
+        'subtitle'    => __('Unlimited slides with drag and drop sortings.', 'redux-framework-demo'),
+        'desc'        => __('This field will store all slides values into a multidimensional array to use into a foreach loop.', 'redux-framework-demo')
+        'placeholder' => array(
+            'title'           => __('This is a title', 'redux-framework-demo'),
+            'description'     => __('Description Here', 'redux-framework-demo'),
+            'url'             => __('Give us a link!', 'redux-framework-demo'),
+        ),
     ),
 ?>
 ```
