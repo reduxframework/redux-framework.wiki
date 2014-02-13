@@ -983,13 +983,22 @@ Control for setting media properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Sets the default value.                     |
+| default     | array|          | Set an array of default values.  See below.|
 | width       | string |          | Sets the image width.                       |
 | height      | string |          | Sets the image height.                       |
 | url         | bool   | false    | Flag to display the image URL.               |
 | preview     | bool   | true     | Flag to display a preview of the image.      |
 | placeholder | string | 'No media selected' | Sets the placeholder text.  Set to '' for no placeholder text.      |
 | readonly | bool   | true     | Flag to set the readonly attribute of the media text field   |
+
+###Default Values
+| Name        | Type   | Default  | Description.                                |
+|-------------|--------|----------|---------------------------------------------|
+| id          | string |          | Unique ID of media type.                    |
+| url         | string |          | Full URL to the media        |
+| width       | string |          | Sets the media width.              |
+| height      | string |          | Sets the media height.           |
+| thumbnail   | string |          | Full URL to the media thumbnail, if any.        |
 
 ###Example Declaration
 ```php
