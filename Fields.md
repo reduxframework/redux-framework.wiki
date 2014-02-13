@@ -407,10 +407,6 @@ Control for setting color gradient properties.
         'title'    => __('Header Gradient Color Option', 'redux-framework-demo'),
         'subtitle' => __('Only color validation can be done on this field type', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default'  => array(
-            'from'   => '#1e73be', 
-            'to'     => '#00897e'
-        )
         'validate' => 'color',
     );
 ?>
@@ -455,20 +451,17 @@ Control for setting the page background properties.
 ```php
 <?php
     $fields[] = array( 
-        'id'       => '',
-        'type'     => '',
-        'title'    => __('', 'redux-framework-demo'),
-        'subtitle' => __('', 'redux-framework-demo'),
-        'output'   => array('.site-header'),
+        'id'       => 'opt-color-rgba',
+        'type'     => 'color_rgba',
+        'title'    => __('Color RGBA', 'redux-framework-demo'),
+        'subtitle' => __('Gives you the RGBA color.', 'redux-framework-demo'),
         'desc'     => __('This is the description field, again good for additional info.', 'redux-framework-demo'),
-        'default' => array(
-            'border-color'  => '#1e73be', 
-            'border-style'  => 'solid', 
-            'border-top'    => '3px', 
-            'border-right'  => '3px', 
-            'border-bottom' => '3px', 
-            'border-left'   => '3px'
-        )
+        'default'  => array(
+            'color' => '#dd9933', 
+            'alpha' => '1.0'
+        ),
+        'output'   => array('body'),
+        'mode'     => 'background',
     );
 ?>
 
@@ -496,7 +489,7 @@ Control for setting date field properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default color.                     |
-| placeholder | string |          | Sets the default text to be displayed.      |
+| placeholder | string |          | Sets the default text to be displayed when no value is present.      |
 
 ###Example Declaration
 ```php
@@ -528,8 +521,7 @@ Control for setting the dimensions properties.
 | desc        | string |          | Description of item to be displayed.        |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-
-| default     | array |           | Sets the default value.  See options below.  |
+| default     | array |           | Sets the default values.  See below.  |
 | units       | string/array/bool | px | Specifies the unit value. Accepts: `px`, `em`, `%`.  Specify `false` to hide the units field. |
 | units_extended | bool | false   | Flag to allow users to select any type of unit. |
 | height       | bool | true      | Flag to display the height input. |
@@ -545,6 +537,7 @@ Control for setting the dimensions properties.
 | width | string |         | The default number to display. |
 | height| string |         | The default number to display. |
 | units  | string | px      | The default unit to select in the unit field. |
+
 Note:  The `name` argument also serves as the input placeholder when no value is present.  It is acceptable to capitalize them, if desired.
 
 ###Example Declaration
@@ -634,8 +627,8 @@ Control for setting the WYSIWYG Editor properties.
         'id'               => 'editor-text',
         'type'             => 'editor',
         'title'            => __('Editor Text', 'redux-framework-demo'), 
-        'subtitle'         => __('You can use the shortcodes in the editor text!', 'redux-framework-demo'),
-        'default'          => 'Powered by [wp-url]. Built on the [theme-url].',
+        'subtitle'         => __('Subtitle text would go here.', 'redux-framework-demo'),
+        'default'          => 'Powered by Redux.',
         'editor_options'   => array(
             'teeny'            => true,
             'textarea_rows'    => 10
@@ -643,16 +636,6 @@ Control for setting the WYSIWYG Editor properties.
     );
 ?>
 ```
-###Available Shortcodes
-- [wp-url] 
-- [site-url] 
-- [theme-url] 
-- [login-url] 
-- [logout-url] 
-- [site-title] 
-- [site-tagline] 
-- [current-year]
-
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
 ***
