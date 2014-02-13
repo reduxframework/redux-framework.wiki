@@ -1683,9 +1683,9 @@ Control for setting spinner properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | int/bool | 0/false | Default switch value. |
-| on          | string | On  | Default switch value. |
-| off         | string | Off | Default switch value. |
+| default     | bool | false | Default switch value. |
+| on          | string | 'On'  | String to display for the `true` value. |
+| off         | string | 'Off' | String to display for the `false` value. |
 
 ###Example Declaration
 ```php
