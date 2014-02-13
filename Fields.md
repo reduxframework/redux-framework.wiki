@@ -1143,7 +1143,11 @@ Control for radio properties.
 ##Raw
 Control for setting the page background properties.
 
+Raw field **without** the align flag set.
 ![Raw](https://f.cloud.github.com/assets/3412363/2154964/90e71854-943d-11e3-9923-79b8a4bf2472.png)
+
+Raw field **with** the align flag set.
+![Raw Align](https://f.cloud.github.com/assets/3412363/2154970/a3dab5b0-943d-11e3-94cc-7fb56ad5ea53.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
