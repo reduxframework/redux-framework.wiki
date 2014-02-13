@@ -691,7 +691,7 @@ Control for setting group properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | groupname   | string |          | Sets the name of the group.                 |
-| subfields   | array |          | Provide arrays of data to include in the group. |
+| fields   | array |          | Provide arrays of data to include in the group. |
 
 ###Example Declaration
 ```php
@@ -752,7 +752,8 @@ Control for setting image select properties.
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
 | desc        | string |          | Description of item to be displayed.        |
-| compiler    | boolean | false   | Flag to run the compiler hook.              |
+| compiler    | boolean/array | false   | Flag to run the compiler hook.              |
+| mode       | string | 'background-image' | String value of the CSS element to use in output.  |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of images representing options.       |
@@ -924,8 +925,10 @@ Control for setting link color properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | array |          | Sets the default value.  See options below   |
+| validate     | string | 'color' | Sets the validation option for color validation.|
 | regular     | bool  | true     | Flag to display the regular color option.    |
 | hover       | bool  | true     | Flag to display the hover color option.      |
+| visited     | bool  | true     | Flag to display the visited color option.     |
 | active      | bool  | true     | Flag to display the active color option.     |
 | output      | array  |          | Array array of CSS selectors in which to apply this style. |
 | compiler    | boolean/array | false   | Flag to run the compiler hook.              |
@@ -936,6 +939,9 @@ Control for setting link color properties.
 | regular     | string |          | Sets the default regular color.             |
 | hover       | string |          | Sets the default hover color.               |
 | active      | string |          | Sets the default active color.              |
+| visited      | string |          | Sets the default visited color.              |
+
+**NOTE:**  The only validation type this field will accept is `color`.
 
 ###Example Declaration
 ```php
@@ -950,6 +956,7 @@ Control for setting link color properties.
             'regular'  => '#1e73be', // blue
             'hover'    => '#dd3333', // red
             'active'   => '#8224e3'  // purple
+            'visited'  => '#8224e3'  // purple
         )
     );
 ?>
