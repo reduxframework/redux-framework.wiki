@@ -1036,8 +1036,10 @@ Control for multi-text properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | options     | array  |          | Array of options.       |
-| default     | string |          | Sets the default value.                     |
+| default     | array |           | Array of default values to provide for the multiple text boxes. |
 | validate    | string |          | Controls the entered validation.              |
+| add_text    | string | 'Add More' | Text to display on the Add button.            |
+| show_empty  | bool | true | Permits an empty text box to display.              |
 
 ###Example Declaration
 ```php
@@ -1072,9 +1074,15 @@ Control for password properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Sets the default value.                     |
-| placeholder | array |          | Array of placeholder values.  See options below.    |
-| username    | bool | false     | Flag to include username field.                     |
+| default     | string |          | Sets the default values. See below.   |
+| username    | string/bool |          | Text for the username, or set to true to show both this and the password field.   |
+
+###Default Options
+| Name     | Type   | Default | Description                              |
+|----------|--------|---------|------------------------------------------|
+| username | string |         | Text for the username field. |
+| password | string |         | Text for the password field. |
+| placeholder| array |         | An array holding the placeholder text for both fields. |
 
 ###Placeholder Options
 | Name     | Type   | Default | Description                              |
@@ -1092,6 +1100,7 @@ Control for password properties.
         'title'       => 'SMTP Account',
         'placeholder' => array(
             'username'   => 'Enter your Username'
+            'password'   => 'Enter your Password'
         )
     );
 ?>
