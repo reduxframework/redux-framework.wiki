@@ -1718,9 +1718,8 @@ Control for setting spinner properties.
 | compiler    | boolean | false   | Flag to run the compiler hook.              |
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
-| default     | string |          | Default text. |
+| default     | string |          | Default text to display in the text box. |
 | validate    | string |           | Controls the entered validation. |
-| msg         | string |           | Message to display upon validation error. |
 | placeholder | string |           | Message to display when no text is present. |
 
 ###Example Declaration
@@ -1762,11 +1761,13 @@ Control for setting spinner properties.
 | rows        | int | 6          | Numbers of text rows to display. |
 | allowed_html| array |           | array of allowed HTML tags.  See http://codex.wordpress.org/Function_Reference/wp_kses for more information. |
 
+**Note:** For `allowed_html` array to apply, the 'validate' argument must be set to `html_custom`.
+
 ###Example Declaration
 ```php
 <?php
     $fields = array(
-        'id'=>'7',
+        'id'=>'opt-textarea',
         'type' => 'textarea',
         'title' => __('Textarea Option - HTML Validated Custom', 'redux-framework-demo'), 
         'subtitle' => __('Custom HTML Allowed (wp_kses)', 'redux-framework-demo'),
