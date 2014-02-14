@@ -16,7 +16,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Arguments]]
 * [[Fields]]
 * [[Required Argument]]
-* [[How to fix "Fatal error: Call to undefined function wp_get_current_user() "]]
+* [Elusive Icon Font List](http://shoestrap.org/downloads/elusive-icons-webfont/)
 
 ### Advanced
 * [[Custom Panel CSS]]
@@ -24,6 +24,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Adding Custom Extensions Inside My Theme]]
 * [[Customizer Integration]]
 * [[Add a Custom Field]]
+* [[How to fix "Fatal error: Call to undefined function wp_get_current_user() "]]
 * [[Enabling Typography Preview for Local Fonts]]
 
 ### Redux Converter
