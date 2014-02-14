@@ -1861,7 +1861,7 @@ Control for setting spinner properties.
 ?>
 ```
 
-Bonus:  The typography field includes an [undocumented argument titled `ext-font-css`](https://github.com/ReduxFramework/ReduxFramework/wiki/Enabling-Typography-Preview-for-Local-Fonts) for use in forcing local theme fonts to render in the preview area.
+Bonus:  The typography field includes an [undocumented argument titled `ext-font-css`](https://github.com/ReduxFramework/ReduxFramework/wiki/Enabling-Typography-Preview-for-Local-Fonts) that forces local theme fonts to render in the preview area.
 
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
 
