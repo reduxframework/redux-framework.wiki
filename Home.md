@@ -24,6 +24,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Adding Custom Extensions Inside My Theme]]
 * [[Customizer Integration]]
 * [[Add a Custom Field]]
+* [[Enabling Typography Preview for Local Fonts]]
 
 ### Redux Converter
 To make things easier we made a converting utility to allow you to play and convert from other frameworks. You can find it here:
