@@ -48,3 +48,11 @@ So how then can we coerce the typography field to render locally specified fonts
 
 ## The Solution
 This is where our undocumented typography argument comes into play.  It's called `ext-font-css`, 'eternal font CSS' for short.  This argument may be used to pass a font specific CSS file to the typography field for proper reference and font rendering.  Some additional steps are involved in successfully implementing this argument.
+
+1. First, it will be necessary to create a new CSS file, which we'll call `fonts.css`.  You can place this new CSS file wherever you like, as long as you remember where it's specified for a later step in this example.  For our purposes, we'll place it in the root folder of the theme.  Inside this file, you will specific any and all local fonts you wish to use with your theme, and that's all that goes into this file.  Font declarations, and nothing else, like the font-face example indicated above.
+
+2. In the Redux config file for the typography field, add the following line into your typography arguments array:  `'ext-font-css' => $theme_url . 'css/fonts.css'`.  In this example, `$theme_url` is a variable that holds the specific URL to your theme's folder.  Specify this information however you see fit, as long as the value for this argument is a valid path to your font.css file.  Redux will take the URL to the CSS file, register and enqueue it into the Redux options panel.
+
+Pretty simple, eh?
+
+If you choose to go this route, it's recommended to **not** repeat the font declarations in the theme's CSS file. Rather, register and enqueue the font.css with the theme CSS.  This gives the benefit of having any local fonts in the theme available on both the front end and back end of your theme.
