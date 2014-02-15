@@ -1,5 +1,5 @@
-Redux has light customizer support. What does that mean? We support all of the default fields that the Wordpress customizer supports.
+Redux contains light customizer support.  What does this mean?  Simply put, it means Redux supports all of the default fields the Wordpress customizer supports.
 
-You can click below to watch a view to see how this can work in your theme.
+Here is a video demonstrating how implementation of customizer support may be used in your theme.
 
 <center>[![Customizer Integration](http://img.youtube.com/vi/Kq-pMi34mvg/0.jpg)](http://youtu.be/Kq-pMi34mvg)</center>
