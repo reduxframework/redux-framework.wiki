@@ -1,5 +1,7 @@
 The Redux wiki is completely open to user participation, so please don't hesitate to contribute.  To upload a repository hosted image, take the following steps:  Open a new ticket, drag the image into the text field, and copy the generated URL.  When finished, **please** close the issue window **without** saving the ticket.  Thanks!
 
+***
+
 Redux Framework was designed to be simple to configure. All configuration options are in the `~/sample/sample-config.php` file, which is well commented on its own. However, comments only go so far, so we’ve got documentation to supplement them!
  
 To start using Redux, you may want to read the [Getting Started](wiki/Getting Started) page.
