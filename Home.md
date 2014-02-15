@@ -17,6 +17,7 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Fields]]
 * [[Required Argument]]
 * [Elusive Icon Font List](http://shoestrap.org/downloads/elusive-icons-webfont/)
+* [Obtaining a Google API Key to use Google Fonts](https://developers.google.com/fonts/docs/developer_api#Auth)
 
 ### Advanced
 * [[Custom Panel CSS]]
