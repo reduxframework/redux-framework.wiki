@@ -24,7 +24,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 ### Advanced
 * [[Custom Panel CSS]]
 * [[Adding Another Icon Web Font to the Panel]]
-* [[Adding Custom Extensions Inside My Theme]]
+* [[Adding Custom Extensions Inside Your Theme]]
 * [[Customizer Integration]]
 * [[Add a Custom Field]]
 * [Elusive Icon Font List](http://shoestrap.org/downloads/elusive-icons-webfont/)
