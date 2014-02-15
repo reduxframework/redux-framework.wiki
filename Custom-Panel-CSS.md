@@ -1,7 +1,7 @@
-Customization is important to any developer. We understand! That’s why we have provided you with a few useful hooks to enqueue or dequeue our default CSS files. Interested? Read on!
+We understand customization is important to any developer.  That’s why we've provided a few useful hooks to enqueue or dequeue our default CSS files.  Interested?  Read on!
 
 ## Appending CSS
-So you want to append some custom CSS to your panel? You can do so by doing this:
+Let's say you want to append some custom CSS to your panel.  Here is how this is accomplished:
 
 ```php
 <?php
@@ -20,7 +20,7 @@ add_action( 'redux/page/redux_demo/enqueue', 'addPanelCSS' );
 ```
 
 ## Replacing CSS
-Think you have a better overall design? You can remove our CSS file completely like so:
+If you believe you have a better overall design, it's easy to remove the Redux CSS file completely:
 ```php
 <?php
 function removePanelCSS() {
@@ -31,7 +31,7 @@ add_action( 'redux/page/redux_demo/enqueue', 'removePanelCSS' );
 ```
 
 ## The Complete Solution
-The above functions can also be rolled together into a single function like so:
+The above functions may also be rolled together into a single function by doing the following:
 
 ```php
 <?php
@@ -50,4 +50,4 @@ function addAndOverridePanelCSS() {
 add_action( 'redux/page/redux_demo/enqueue', 'addAndOverridePanelCSS' );
 ```
 
-There you have it. Full CSS override. Have fun developers, the power is in your hands!
+The power of full CSS override is now in your hands!
