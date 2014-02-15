@@ -1747,7 +1747,7 @@ Control for setting spinner properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'text' | Controls the field type.                    |
+| type        | string | 'textarea' | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
