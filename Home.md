@@ -2,16 +2,16 @@ The Redux wiki is completely open to user participation, so please don't hesitat
 
 ***
 
-Redux Framework was designed to be simple to configure. All configuration options are in the `~/sample/sample-config.php` file, which is well commented on its own. However, comments only go so far, so we’ve got documentation to supplement them!
+Redux Framework is designed with simplicity in mind.  All configuration options are located in the `~/sample/sample-config.php` file, which is well commented it its own right.  However, comments only tell half the story.  We've added additional supplemental documentation here!
  
-To start using Redux, you may want to read the [Getting Started](wiki/Getting Started) page.
+To begin using Redux, you will want to read the [Getting Started](wiki/Getting Started) page.
 
-Don't want to run Redux as a plugin, but rather embed? Read our [embed guide](wiki/embed).
+Would you prefer to run Redux in an embedded environment, and not as a plug-in?  Read our [embed Redux guide](wiki/embed).
 
-Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Your-Own-Compiler).
+How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/Integrate-Your-Own-Compiler).
 
 ## Translators, Please Help
-#### Help us [[translate]] Redux! Read our [[translate]] docs, or hop over to our [translation interface](https://www.transifex.com/projects/p/reduxframework/) to get started.
+#### Help us [[translate]] Redux text into other languages!  Information is available in the [[translate]] documentations, or hop on over to the [Transifex translation interface](https://www.transifex.com/projects/p/reduxframework/) to get started.
 
 
 ###TOC
@@ -33,9 +33,9 @@ Want to Integrate your own compiler? Read our [Compiler Guide](wiki/Integrate-Yo
 * [[Enabling Typography Preview for Local Fonts]]
 
 ### Redux Converter
-To make things easier we made a converting utility to allow you to play and convert from other frameworks. You can find it here:
+To make conversion from a different options framework easier, we've created a conversion utility.  It allows you to play with Redux and convert data from other frameworks.  It's available here:
 #### <center>http://wordpress.org/plugins/redux-converter/</center>
 
-The currently supported frameworks are:
+Currently supported frameworks are as follows:
 * [Slightly Modified Options Framework (SMOF)](https://github.com/syamilmj/Options-Framework)
 * [Option Tree](http://wordpress.org/plugins/option-tree/)
