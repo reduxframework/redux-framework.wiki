@@ -1,9 +1,6 @@
-Redux already supports built-in as well as custom extensions,
-but sometimes it would be nice to add or replace a field type definition
+Redux already supports built-in extensions, as well as custom extensions.  But wouldn't it also be nice to add or replace a field type definition?
 
-let's say you've created your own field type 'subsection' and placed it at `/wp-content/template/admin/redux-extensions/subsection/` and it contains at least `field_subsection.php`
-
-We need to tell Redux to pick up that field definition, so we add a WordPress filter declaration.
+Let's say you've created a new field type titled 'subsection' and placed it in `/wp-content/template/admin/redux-extensions/subsection/`.  Let's also assume the file `field_subsection.php` exists in the same location.  Redux needs to be instructed to acknowledge the new field definition.  To this end, we'll add a WordPress filter declaration, as follows:
 
 In functions.php
 ```php
@@ -15,6 +12,6 @@ function modify_subsection_file_location( $field ) {
 
 add_filter( 'redux/' . $opt_name . '/field/class/subsection', 'modify_subsection_file_location' );
 ```
-what we are doing here is telling Redux to fire up a field definition class defined in a custom file
+What we've done here is tell Redux to fire up a field definition class, defined in a custom file.
 
-note: change $opt_name to reflect the name of the options variable that you're using.
+**Note:**  You'll need to change `$opt_name` to reflect the name of the options variable you're using.
