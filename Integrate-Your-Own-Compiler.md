@@ -1,6 +1,6 @@
-Sometimes dynamically generated CSS just isn’t enough. Why query the database each and every time and spit out ugly CSS, when you can generate a static, cacheable file on save? We introduce you to the compiler function baked right into ReduxFramework. Each and every field can have a `compiler` attribute defined. By doing so, a specific hook will fire whenever one of those fields changes. That means you can integrate any compiler you want or generate a static CSS file of your choice for the fields that matter!
+Sometimes dynamically generated CSS simply isn’t enough.  Why query the database each and every time to spit out ugly CSS when a static, cacheable file could be generated on save?  We'd like to introduce you to the compiler function, baked right into ReduxFramework.  Each and every Redux field has a `compiler` attribute defined.  By setting this attribute to `true`, a specific hook will fire whenever one of those fields changes.  This means it's possible to integrate any compiler you'd like, or generate a static CSS file of your choice for the fields that matter!
 
-Making this magic happen is really quite easy. Let’s start with a field:
+Creating this magic is really quite easy.  Let’s begin with a field:
 
 ```php
 <?php
@@ -15,7 +15,7 @@ array(
 	),
 ```
 
-Notice the `‘compiler’=>true`? That’s what sets the flag. Now let’s hook into the fired hook. Add this to your code somewhere.
+Notice the `‘compiler’ => true` statement?  This is what sets the compiler flag.  Now we need to hook into the fired hook.  Add this snippet to your code:
 
 ```php
 <?php
@@ -34,6 +34,6 @@ function testCompiler($options, $css) {
 // You can remove '10, 2' if this is not necessary for you.
 ```
 
-Now what's nifty is you can also pass the auto-generated output CSS to your compiler function. If you do this, you can compile your stuff within your own CSS file. You can also set the 'output_tag' to false to disable redux from auto-echoing a tag in your header.
+What's nifty about this is the ability to pass auto-generated CSS output to your compiler function.  If you do this, you're able to compile settings within your own CSS file.  Setting the 'output_tag' to false disabled Redux from auto-echoing a tag into the page header.
 
-The hook only fires when a field with compiler set to true is changed. Now you can integrate LESS, SASS, or anything else you may want. The tools are all in your hands.
+The hook only fires when a field with `compiler => true` is set.  Now it's simple to integrate LESS, SASS, or anything else you want.
