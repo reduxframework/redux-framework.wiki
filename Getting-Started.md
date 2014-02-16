@@ -79,6 +79,5 @@ print_r($redux_demo);
 You may now begin using Redux in your own theme or plugin.  We sincerely hope you love it as much as we enjoyed bringing it to you.
 
 ## Want a deeper integration?
-Should you have a need to embed Redux within your theme/plugin, visit the Advanced section on the [[Home]] page of the Wiki to learn more!
+Should you have a need to embed Redux within your theme/plugin, visit the Advanced section on the [[Home]] page of the Wiki or jump directly to the [Learn how to Embed Redux into your theme/plugin](Embedding Redux in Your Theme or Plugin) page to learn more!
 
-[Learn how to Embed Redux into your theme/plugin](Embedding Redux in Your Theme or Plugin)
