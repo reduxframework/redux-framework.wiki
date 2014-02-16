@@ -1,15 +1,15 @@
 # Required Attribute
 
-You can link/require/fold fields according to value. You do this by passing a required argument similar to this on a field:
+Fields may be linked/required/folded according to value.  This is accomplished by passing a `required` argument similar to the following on ant given field:
 ```
 'required' => array('layout','equals','1')
 ```
 
-* The first value is of course the field ID you want to link this field to.
-* The second value is the operation you want to perform.
-* The third value is the value you're comparing against.
+* The first value of the array is the field ID in which to link the field to.
+* The second value is the operation to perform.
+* The third value is the value to compare against.
 
-Below you will find a list of possible operations.
+Below is a list of possible operations.
 
 | Keys        | Comparison Operation           |
 | :-------------: |:-------------:|
@@ -35,8 +35,8 @@ Below you will find a list of possible operations.
 | is_empty_or      | if (empty($value1) || $value1 == $value2) |
 | not_empty_and      | if (!empty($value1) && $value1 != $value2) |
 
-## Some gotchyas for you.
+## Caveats.
+The following are outstanding issues with the `required` argument.  These will be addressed in a future Redux release.
 
-### At this time nested require arguments do not work properly.
-
-### At this time you can only have one required case per field.
+* Nested require arguments will not fold properly.
+* Only one required case per field is permitted.
