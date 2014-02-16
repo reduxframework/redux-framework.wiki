@@ -30,6 +30,8 @@ This clones the repo into a directory titled ReduxFramework.  Unless you have an
 ## Step 2: Include the framework and/or sample config file
 Simple, elegant, and easy:
 
+**PLEASE NOTE:** This example assumes you have installed Redux into a folder titled `ReduxFramework`.  If you have installed Redux into a folder with a different name (these are case sensitive), you **must** update the following code so the folder name matches with your folder name.  Cutting and pasting this code if your folder name differs **will** fail.
+
 ```php
 <?php
 if ( !class_exists( 'ReduxFramework' ) && file_exists( dirname( __FILE__ ) . '/ReduxFramework/ReduxCore/framework.php' ) ) {
