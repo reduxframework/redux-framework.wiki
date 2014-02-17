@@ -852,6 +852,7 @@ Control for setting info box properties.
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | class       | string |          | Append any number of classes to the field.  |
 | style       | string |          | Sets the mode of the info box.  See Notes below.             |
+| notice  | bool    | false   | Sets the styling to a WP 3.8 "notice" instead of "info box" |
 | raw_html    | bool   |          | Sets the raw HTML flag so HTML may be used in the description field.  |
 | icon        | string |          | Set the icon to use into the info box.  |
 
