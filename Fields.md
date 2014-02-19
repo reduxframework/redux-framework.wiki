@@ -1813,6 +1813,7 @@ Control for setting spinner properties.
 | line-height| bool | true       | Flag to display the font line height input. |
 | word-spacing | bool | false    | Flag to display the word spacing input. |
 | letter-spacing | bool | false    | Flag to display the letter spacing input. |
+| text-align | bool | true | Flag to display the text alignment input. |
 | color       | bool | true       | Flag to display the font color input. |
 | preview    | bool | true       | Flag to display the font preview output. |
 | update-weekly | bool | false    | Flag to update the Google fonts on a weekly basis. |
@@ -1830,6 +1831,7 @@ Control for setting spinner properties.
 | font-family    | string |        | Flag to display the font family input. |
 | line-height    | string |        | Flag to display the font line height input. |
 | word-spacing   | string |        | Flag to display the word spacing input. |
+| text-align   | string |        | Flag to set the text-align property.  Must be one of the following: 'inherit', 'left', 'right', 'center', 'justify', or 'initial' |
 | letter-spacing | string |        | Flag to display the letter spacing input. |
 | subsets        | bool   |        | Subsets only appear if `google` is set to true and `subsets` is set to 
 | google         | bool   |        | Flag to set Google fonts. |
