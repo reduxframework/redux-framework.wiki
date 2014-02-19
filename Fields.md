@@ -1831,7 +1831,7 @@ Control for setting spinner properties.
 | font-family    | string |        | Flag to display the font family input. |
 | line-height    | string |        | Flag to display the font line height input. |
 | word-spacing   | string |        | Flag to display the word spacing input. |
-| text-align   | string |        | Flag to set the text-align property.  Must be one of the following: 'inherit', 'left', 'right', 'center', 'justify', or 'initial' |
+| text-align   | string |        | Flag to set the text-align property.  Must be one of the following: `inherit`, `left`, `right`, `center`, `justify`, or `initial`. |
 | letter-spacing | string |        | Flag to display the letter spacing input. |
 | subsets        | bool   |        | Subsets only appear if `google` is set to true and `subsets` is set to 
 | google         | bool   |        | Flag to set Google fonts. |
