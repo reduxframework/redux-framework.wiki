@@ -16,9 +16,6 @@ To make a field required you will need to use the following setting:
 * Numeric: `'validate' => 'numeric'`
 * Comma Numeric: `'validate' => 'comma_numeric'`
 * Alpha Numeric: `'validate' => 'no_special_chars'`
-* CSS: `XXX`
-* CSS: `XXX`
-* CSS: `XXX`
 
 ## Advanced Validation Customization Options and Hooks
 
@@ -80,3 +77,16 @@ You can also create your own custom validation if Redux doesn't have what you ne
     
     endif;
 ```
+
+## Fields that Don't Accept Validation
+There are a few fields that do not accept validation currently. Those fields are listed below.
+* Checkboxes
+* Multi-Checkboxes
+* Radio Buttons
+* Select Fields
+* Muli-Select Fields
+* Image Select Fields
+* WordPress Select Fields (categories, pages, posts, users, tags, menus, post types, roles, capabilities)
+* Icon Font Select Fields
+* Date Fields
+* Button Sets
