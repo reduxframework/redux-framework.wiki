@@ -20,6 +20,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [[Arguments]]
 * [[Fields]]
 * [[Required Argument]]
+* [[Validation]] (includes requiring a field)
 
 ### Advanced
 * [[Custom Panel CSS]]
