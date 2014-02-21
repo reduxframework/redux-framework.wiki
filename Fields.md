@@ -424,7 +424,7 @@ Control for setting an RGBA color.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
+| type        | string | 'color_rgba' | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
