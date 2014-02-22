@@ -8,7 +8,7 @@ Redux comes with a variety of options. Here you will find the details for each c
 * [[menu_type|Arguments#wiki-menu_type]]
 * [[allow_sub_menu|Arguments#wiki-allow_sub_menu]]
 * [[menu_title|Arguments#wiki-menu_title]]
-* [[page|Arguments#wiki-page]]
+* [[page_title|Arguments#wiki-page_title]]
 * [[google_api_key|Arguments#wiki-google_api_key]]
 * [[dev_mode|Arguments#wiki-dev_mode]]
 * [[customizer|Arguments#wiki-customizer]]
@@ -66,7 +66,7 @@ Default: `Sample Options`
 
 Label displayed when the admin menu is available.
 
-## page
+## page_title
 Default: `Sample Options`
 
 Title used on the panel page.
