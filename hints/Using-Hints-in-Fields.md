@@ -59,7 +59,7 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 ###Tool-tip Styling Options
 | **Name**       | **Type**                 | **Default**        | **Description**            |
 |----------------|--------------------------|--------------------|----------------------------|
-| color           | string                  | 'light' | This argument accepts the following colors: `cream`(default), `light`, `dark`, `red`, `green`, `blue`
+| color           | string                  | 'light' | This argument accepts the following colors: `cream`(default), `light`, `dark`, `red`, `green`, `blue` <br/> ![hint_colors](https://f.cloud.github.com/assets/3412363/2285814/a24f2382-9fd9-11e3-9975-a7aa786393c7.png)
 | shadow         | bool                  | false | When set, this flag determines if a shadow will appear behind the tool-tip.
 | rounded           | bool                  | false | When set, this flag determines if the corners of the tool-tip will be rounded. 
 | style           | string                  |  | The argument accepts the following styles, which determines the style in which the tool-tip will be displayed:  `bootstrap`, `tipsy`, `youtube`, `jtools`, `cluetip`, and `tipped`
