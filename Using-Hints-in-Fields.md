@@ -1,8 +1,8 @@
 Hints may be used within fields, displaying a small question mark icon after (or before) the field title. 
 
-{{https://f.cloud.github.com/assets/3412363/2279395/d65c9d6a-9f6d-11e3-9459-94fe1acb3fb7.png|Hints}}
+![Hints](https://f.cloud.github.com/assets/3412363/2279395/d65c9d6a-9f6d-11e3-9459-94fe1acb3fb7.png)
 
-See the little question mark icon above?  When a user moves their mouse over the icon (or clicks in, optionally), a tooltip will display with additional information you provide.  How do it all work?  Please continue reading...
+See the little question mark icon above?  When a user moves their mouse over the icon (or clicks in, optionally), a tooltip will display with additional information you provide.  How do it all work?  Please continue reading.
 
 ###A little housework
 There are some settings you must specify in the `setArguments` section of the `sample-config.php` file (or whatever you have chosen to name your config file).  The `hints` array.  Should these not be specified, Redux will use the default settings (explain below).  The hints array contains several settings, and a few setting arrays so that the hints feature may be customized as desired.  Each will be explained as we go.
