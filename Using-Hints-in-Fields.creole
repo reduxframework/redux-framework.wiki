@@ -1,4 +1,5 @@
 Hints may be used within fields, displaying a small question mark icon after (or before) the field title. 
+
 {{https://f.cloud.github.com/assets/3412363/2279395/d65c9d6a-9f6d-11e3-9459-94fe1acb3fb7.png|Hints}}
 
 See the little question mark icon above?  When a user moves their mouse over the icon (or clicks in, optionally), a tooltip will display with additional information you provide.  How do it all work?  Please continue reading...
