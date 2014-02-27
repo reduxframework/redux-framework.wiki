@@ -40,3 +40,10 @@ Here is what the default settings would look like:
     ),
 );
 ```
+I know that code must seem a little intimidating, be really, it is not.  We'll start at the top.
+
+***
+##Arguments
+|                  |                  |                  |                                     |
+|------------------|------------------|------------------|-------------------------------------|
+|                  |                  |                  |                                     |
