@@ -1,4 +1,4 @@
-##Table of Contents
+<!-- ##Table of Contents
 |||||||
 |---|---|---|---|---|---|
 [Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace-editor)|[Background](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-background)|[Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-border)|[Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-button-set)|[Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-checkbox)|[Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-color)
@@ -6,7 +6,7 @@
 [Gallery](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-gallery)|[Group](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-group)|[Image Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-image-select)|[Info](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-info)|[Link Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-link-color)|[Media](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-media)
 [Multi Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-multi-text)|[Password](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-password)|[Radio](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-radio)|[Raw](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-raw)|[Select](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-select)|[Spinner](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-spinner)
 [Select Image](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-select-image)|[Slider](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-slider)|[Slides](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-slides)|[Sortable](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-sortable)|[Sorter](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-sorter)|[Spacing](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-spacing)
-[Switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-switch)|[Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-text)|[Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-textarea)|[Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-typography)||
+[Switch](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-switch)|[Text](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-text)|[Textarea](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-textarea)|[Typography](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-typography)|| -->
 
 <!--
 ##Table of Contents
