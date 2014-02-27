@@ -46,4 +46,5 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 ##Arguments
 | **Name**       | **Type**                 | **Default**        | **Description**            |
 |----------------|--------------------------|--------------------|----------------------------|
-| Icon           | String                   | icon-question-sign | The icon from the Elusive Icon pack that represents the object where the tooltip will appear,  This happens when the user mouses over (or clicks, if set) the icon. |
+| icon           | string                   | icon-question-sign | The icon from the Elusive Icon pack that represents the object where the tooltip will appear,  This happens when the user mouses over (or clicks, if set) the icon. |
+| icon_position  | string                   | right  | Choose between `right` or `left.`  The hint icon will appear either to the left of the field title, or to the far right.
