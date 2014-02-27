@@ -1,6 +1,6 @@
 Redux comes with a variety of options. Here you will find the details for each configurable argument.
 
-# TOC
+<!-- # TOC
 * [[opt_name|Arguments#wiki-opt_name]]
 * [[global_variable|Arguments#wiki-global_variable]]
 * [[display_name|Arguments#wiki-display_name]]
@@ -28,7 +28,7 @@ Redux comes with a variety of options. Here you will find the details for each c
 * [[domain|Arguments#wiki-domain]]
 * [[intro_text|Arguments#wiki-intro_text]]
 * [[footer_text|Arguments#wiki-footer_text]]
-
+-->
 ## opt_name
 Default: `redux_demo`
 
