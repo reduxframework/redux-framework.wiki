@@ -85,7 +85,7 @@ The `theme` argument accepts:
     );
 ?>
 ```
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace_editor)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace-editor)
 
 ***
 ##Background
@@ -1863,4 +1863,4 @@ Control for setting spinner properties.
 
 Bonus:  The typography field includes an [undocumented argument titled `ext-font-css`](https://github.com/ReduxFramework/ReduxFramework/wiki/Enabling-Typography-Preview-for-Local-Fonts) that forces local theme fonts to render in the preview area.
 
-[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace_editor)
+[Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace-editor)
