@@ -67,8 +67,12 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 ###Tool-tip Position Options
 | **Name**       | **Type**                 | **Default**        | **Description**            |
 |----------------|--------------------------|--------------------|----------------------------|
-| my             | string                   | 'top left' | The area on the tool-tip in which the tip arrow (that points to the hint icon) will appear.
-| at             | string                   | 'bottom right' | The area on the tool-tip target in which the tool-tip will appear. 
+| my             | string                   | 'top left' | The area on the tool-tip in which the tip arrow (that points to the hint icon) will appear.  See NOTES below.
+| at             | string                   | 'bottom right' | The area on the tool-tip target in which the tool-tip will appear.  See NOTES below.
+
+**NOTES:**  With the exception of the value `center`, the values must be passed with a horizontal value on the left (top, center, or bottom), and a vertical value on the right (left, center, right).  Any other incorrect or misspelled combination of values will force Redux to use the default value.  See the diagram below:
+
+![corners](https://f.cloud.github.com/assets/3412363/2279808/5a4c87f6-9f79-11e3-8745-cb1e3c0fa338.jpg)
 
 ###Tool-tip Effect Options
 | **Name**       | **Type**                 | **Default**        | **Description**            |
