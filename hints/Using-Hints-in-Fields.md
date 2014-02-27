@@ -86,3 +86,23 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 | effect         | string                   | slide | Choose between `''` (a blank string), `slide`, and `fade`
 | duration       | int                      | 500    | The number of microseconds (1 second = 1000) used for the effect to take place.
 | event          | string                   | show: mouseover, hide: unfocus mouseleave | A single or combination of events that defines the behavior in which the tool-tip will appear.  Generally, for the `show` event, one might use `mouseover` or `click`.  For the `hide` event, any combination of of `click`, `mouseleave` and/or `unfocus`.  The unfocus flag is used so the user may click anywhere on the screen to dismiss the tool-tip.
+***
+###Using Hints with Fields
+Once the Hint arguments are set, adding Hints to your fields is as easy as adding the following argument to your field array.
+```php
+'hint' => array(
+              'title'   => 'Hint Title',
+              'content' => 'This is the content of the tool-tip'
+          )
+```
+The argument *must* be an array, but adding a title is optional.  The content argument accepts HTML styling.  The inclusion of the hint argument instructs Redux to automatically generate the hint icon.  There is no need to set any other argument.
+
+###Using Hints with Text Boxes
+In addition to using Hints to add additional information to the field itself, Hints may also be used to popup a tool-tip when a user clicks on a text box.  Enabling this feature is also as easy as adding a single array based argument to the text field.
+```php
+'text_hint' => array(
+                  'title'   => 'Entry required!',
+                  'content' => 'This field may not be left blank.'
+          )
+```
+Adding this argument to the text field will display a tool-tip when the text field is selected.  As with the Hints feature, the title is optional and HTML is accepted in the content argument.
