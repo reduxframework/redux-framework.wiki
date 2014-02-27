@@ -1,8 +1,8 @@
-[[Home]] > **[[Fields]]**
+[[Home]] > **[[Using Hints in Fields]]**
 ***
 **Table of Contents**
-* [Ace Editor](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-ace-editor)
-* [Background](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-background)
+* [A little housework](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-a-little-housework)
+* [Arguments](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-background)
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-border)
 * [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-button-set)
 * [Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-checkbox)
