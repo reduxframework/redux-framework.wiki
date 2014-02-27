@@ -51,7 +51,7 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 | icon_position  | string                   | 'right'  | Choose between `right` or `left.`  The hint icon will appear either to the left of the field title, or to the far right.
 | icon_color     | hex string               | 'lightgray' | This argument sets the color of the hint icon.
 | icon_size      | string                   | 'normal' | Choose between `normal` (16px) or `large` (18px).  There are the only two sizes that work well with the feature.  Anything else is too small or too big.
-| tip_style           | Array                   |  | An array containing the color, shadow, rounded and style properties for the tool-tip.  [Tool-tip Style options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-Tool-tip-Styling-Options)See the Tool-tip Style options below.
+| tip_style           | Array                   |  | An array containing the color, shadow, rounded and style properties for the tool-tip.  See the [Tool-tip Style options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-styling-options) below.
 | tip_position        | Array                   |  | An array containing the `my` and `at` options, which determines in the placement of the tool-tip in relation to the hint icon.  See Tool-tip Positioning below.
 | tip_effect          | Array                   |  | An array containing the `show` and `hide` arrays.  Both arrays contain the tool-tip effect properties.  These include `effect`, `duration`, and `event` for both `` and `show`.  See the Tool-tip Effects options below.
 
