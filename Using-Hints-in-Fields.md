@@ -44,6 +44,6 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 
 ***
 ##Arguments
-|                  |                  |                  |                                     |
-|------------------|------------------|------------------|-------------------------------------|
-|                  |                  |                  |                                     |
+| **Name**       | **Type**                 | **Default**        | **Description**            |
+|----------------|--------------------------|--------------------|----------------------------|
+| Icon           | String                   | icon-question-sign | The icon from the Elusive Icon pack that represents the object where the tooltip will appear,  This happens when the user mouses over (or clicks, if set) the icon. |
