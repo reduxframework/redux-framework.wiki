@@ -2,7 +2,7 @@
 ***
 **Table of Contents**
 * [A little housework](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-a-little-housework)
-* [Arguments](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-background)
+* [Arguments](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-arguments)
 * [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-border)
 * [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-button-set)
 * [Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-checkbox)
