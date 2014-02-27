@@ -3,8 +3,8 @@
 **Table of Contents**
 * [A little housework](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-a-little-housework)
 * [Arguments](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-arguments)
-* [Border](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-border)
-* [Button Set](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-button-set)
+* [Tool-tip Styling](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-styling-options)
+* [Tool-tip Positioning](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-button-set)
 * [Checkbox](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-checkbox)
 * [Color](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-color)
 * [Color Gradient](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-color-gradient)
