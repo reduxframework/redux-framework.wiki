@@ -6,3 +6,4 @@
 * [Tool-tip Styling Options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-styling-options)
 * [Tool-Tip Position Options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-position-options)
 * [Tool-Tip Effects Options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-effect-options)
+* [Show & Hide Arguments](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-show-and-hide-arguments)
