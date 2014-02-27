@@ -32,7 +32,6 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [[Add a Custom Field]]
 * [Elusive Icon Font List](http://shoestrap.org/downloads/elusive-icons-webfont/)
 * [Obtaining a Google API Key to use Google Fonts](https://developers.google.com/fonts/docs/developer_api#Auth)
-* [[How to fix "Fatal error: Call to undefined function wp_get_current_user() "]]
 * [[Enabling Typography Preview for Local Fonts]]
 
 ### Redux Converter
