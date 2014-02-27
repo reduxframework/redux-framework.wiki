@@ -62,14 +62,23 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 | color           | string                  | 'light' | This argument accepts the following colors: `cream`(default), `light`, `dark`, `red`, `green`, `blue`
 | shadow         | bool                  | false | When set, this flag determines if a shadow will appear behind the tool-tip.
 | rounded           | bool                  | false | When set, this flag determines if the corners of the tool-tip will be rounded. 
-| style           | string                  | '' | The argument accepts the following styles, which determines the style in which the tool-tip will be displayed:  `bootstrap`, `tipsy`, `youtube`, `jtools`, `cluetip`, and `tipped`
+| style           | string                  |  | The argument accepts the following styles, which determines the style in which the tool-tip will be displayed:  `bootstrap`, `tipsy`, `youtube`, `jtools`, `cluetip`, and `tipped`
 
 ###Tool-tip Position Options
 | **Name**       | **Type**                 | **Default**        | **Description**            |
 |----------------|--------------------------|--------------------|----------------------------|
-| icon           | string                   | 'icon-question-sign' | The icon from the Elusive Icon
+| my             | string                   | 'top left' | The area on the tool-tip in which the tip arrow (that points to the hint icon) will appear.
+| at             | string                   | 'bottom right' | The area on the tool-tip target in which the tool-tip will appear. 
 
 ###Tool-tip Effect Options
 | **Name**       | **Type**                 | **Default**        | **Description**            |
 |----------------|--------------------------|--------------------|----------------------------|
-| icon           | string                   | 'icon-question-sign' | The icon from the Elusive Icon
+| show           | array                   |  | The array which holds the `effect`, `duration`, and `event` properties for displaying the tool-tip.  See below
+| hide           | array                   |  | The array which holds the `effect`, `duration`, and `event` properties for dismissing the tool-tip. See below.
+
+###Show and Hide arguments.
+| **Name**       | **Type**                 | **Default**        | **Description**            |
+|----------------|--------------------------|--------------------|----------------------------|
+| effect         | string                   | slide | Choose between `''` (a blank string), `slide`, and `fade`
+| duration       | int                      | 500    | The number of microseconds (1 second = 1000) used for the effect to take place.
+| event          | string                   | show: mouseover, hide: unfocus mouseleave | A single or combination of events that defines the behavior in which the tool-tip will appear.  Generally, for the `show` event, one might use `mouseover` or `click`.  For the `hide` event, any combination of of `click`, `mouseleave` and/or `unfocus`.  The unfocus flag is used so the user may click anywhere on the screen to dismiss the tool-tip.
