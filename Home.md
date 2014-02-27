@@ -1,3 +1,5 @@
+![Redux Framework](https://f.cloud.github.com/assets/3412363/2273509/54e2944e-9f11-11e3-88c5-ddd38011868e.png)
+
 The Redux wiki is completely open to user participation, so please don't hesitate to contribute.  To upload a repository hosted image, take the following steps:  Open a new ticket, drag the image into the text field, and copy the generated URL.  When finished, **please** close the issue window **without** saving the ticket.  Thanks!
 
 ***
