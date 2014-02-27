@@ -53,7 +53,7 @@ I know that code must seem a little intimidating, be really, it is not.  We'll s
 | icon_size      | string                   | 'normal' | Choose between `normal` (16px) or `large` (18px).  There are the only two sizes that work well with the feature.  Anything else is too small or too big.
 | tip_style           | Array                   |  | An array containing the color, shadow, rounded and style properties for the tool-tip.  See the [Tool-tip Style options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-styling-options) below.
 | tip_position        | Array                   |  | An array containing the `my` and `at` options, which determines in the placement of the tool-tip in relation to the hint icon.  See the [Tool-tip Positioning](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-position-options) section below.
-| tip_effect          | Array                   |  | An array containing the `show` and `hide` arrays.  Both arrays contain the tool-tip effect properties.  These include `effect`, `duration`, and `event` for both `` and `show`.  See the Tool-tip Effects options below.
+| tip_effect          | Array                   |  | An array containing the `show` and `hide` arrays.  Both arrays contain the tool-tip effect properties.  These include `effect`, `duration`, and `event` for both `` and `show`.  See the [Tool-tip Effects Options](https://github.com/ReduxFramework/ReduxFramework/wiki/Using-Hints-in-Fields#wiki-tool-tip-effect-options) below.
 
 ***
 ###Tool-tip Styling Options
