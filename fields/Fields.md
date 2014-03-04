@@ -1387,23 +1387,75 @@ Control for setting slider properties.
 | class       | string |          | Append any number of classes to the field.  |
 | required    | array |           | Provide the parent, comparison operator, and value which affects the field's visibility. |
 | default     | string |          | Sets the default slider value.              |
-| min         | string | 0         | Sets the minimum slider value.             |
-| max         | string | 1         | Sets the maximum slider value.             |
-| step        | string | 1         | Sets the slider step value.                |
+| min         | int/float | 0         | Sets the minimum slider value.             |
+| max         | int/float | 1         | Sets the maximum slider value.             |
+| step        | int/float | 1         | Sets the slider step value.                |
+| handles     | int       | 1         | Sets the number of slider handles, either `1` or `2`.  Any other value will default to `1`               |
+| display_value | string | 'text'      | Sets output mode for the slider value.  Accepted values include `none` for no output, `label` for a printed value, `text` for an editable text box, or `select` for a select box of values.  Any other or incorrect values will default to `text`. |
+| resolution | int/float | 1         | Sets the value's decimal significance.  Acceptable values are: `1`, `0.1`, `0.01`, `0.001`, `0.0001`, `0.00001`.  Any improper value will default to `1`. |
+| float_mark  | string | . (decimal)         | Sets the floating point marker to either `.` (decimal) or `,` (comma).  Any other value will default to the decimal value.                |
+
+**NOTE:**  When setting the `resolution` argument to a floating point value, it will also be necessary to set the `step` argument to a floating point for values after the decimal point to change value.  Not doing so will result in the value to the left of the decimal changing value upon slide.
 
 ###Example Declaration
 ```php
 <?php
     $fields = array(
-        'id'      => 'opt_slider',
-        'type'    => 'slider', 
-        'title'   => __('JQuery UI Slider Example 1', 'redux-framework-demo'),
-        'desc'    => __('JQuery UI slider description. Min: 1, max: 500, step: 3, default value: 45', 'redux-framework-demo'),
-        'default' => '45',
-        'min'     => '1',
-        'step'    => '3',
-        'max'     => '500',
-    );
+        'id'        => 'opt-slider-label',
+        'type'      => 'slider',
+        'title'     => __('Slider Example 1', 'redux-framework-demo'),
+        'subtitle'  => __('This slider displays the value as a label.', 'redux-framework-demo'),
+        'desc'      => __('Slider description. Min: 1, max: 500, step: 1, default value: 250', 'redux-framework-demo'),
+        "default"   => 250,
+        "min"       => 1,
+        "step"      => 1,
+        "max"       => 500,
+        'display_value' => 'label'
+    ),
+    array(
+        'id' => 'opt-slider-text',
+        'type' => 'slider',
+        'title' => __('Slider Example 2 with Steps (5)', 'redux-framework-demo'),
+        'subtitle' => __('This example displays the value in a text box', 'redux-framework-demo'),
+        'desc' => __('Slider description. Min: 0, max: 300, step: 5, default value: 75', 'redux-framework-demo'),
+        "default" => 75,
+        "min" => 0,
+        "step" => 5,
+        "max" => 300,
+        'display_value' => 'text'
+    ),
+
+    array(
+        'id' => 'opt-slider-select',
+        'type' => 'slider',
+        'title' => __('Slider Example 3 with two sliders', 'redux-framework-demo'),
+        'subtitle' => __('This example displays the values in select boxes', 'redux-framework-demo'),
+        'desc' => __('Slider description. Min: 0, max: 500, step: 5, slider 1 default value: 100, slider 2 default value: 300', 'redux-framework-demo'),
+        "default" => array(
+            1 => 100,
+            2 => 300,
+        ),
+        "min" => 0,
+        "step" => 5,
+        "max" => "500",
+        'display_value' => 'select',
+        'handles' => 2,
+
+    ),
+
+    array(
+        'id' => 'opt-slider-float',
+        'type' => 'slider',
+        'title' => __('Slider Example 4 with float values', 'redux-framework-demo'),
+        'subtitle' => __('This example displays float values', 'redux-framework-demo'),
+        'desc' => __('Slider description. Min: 0, max: 1, step: .1, default value: .5', 'redux-framework-demo'),
+        "default" => .5,
+        "min" => 0,
+        "step" => .1,
+        "max" => 1,
+        'resolution' => 0.1,
+        'display_value' => 'text'
+    )
 ?>
 ```
 [Back to Top](https://github.com/ReduxFramework/ReduxFramework/wiki/Fields#wiki-table-of-contents)
