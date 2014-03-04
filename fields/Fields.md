@@ -1373,7 +1373,7 @@ Control for selecting an image from a predefined set of image..
 ***
 ##Slider
 Control for setting slider properties.
-![Slider](https://f.cloud.github.com/assets/3412363/1569829/89251a12-50d6-11e3-9198-351873debbe5.png)
+![Slider](https://f.cloud.github.com/assets/3412363/2317917/e1b951da-a35a-11e3-8d6a-dc818f29968b.png)
 
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
