@@ -33,6 +33,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [Elusive Icon Font List](http://shoestrap.org/downloads/elusive-icons-webfont/)
 * [Obtaining a Google API Key to use Google Fonts](https://developers.google.com/fonts/docs/developer_api#Auth)
 * [[Enabling Typography Preview for Local Fonts]]
+* Setting Redux Values on Plugin Activation
 
 ### Redux Converter
 To make conversion from a different options framework easier, we've created a conversion utility.  It allows you to play with Redux and convert data from other frameworks.  It's available here:
