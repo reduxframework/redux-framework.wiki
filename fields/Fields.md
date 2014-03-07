@@ -348,6 +348,7 @@ Control for setting color properties.
 | default     | string |          | Sets the default color.                     |
 | validate    | string | 'color'  | Controls the color validation.              |
 | mode        | string | 'color'  | CSS property.  For example, color or background-color              |
+| transparent | true |            | Flag to set the transparency selector option.              |
 
 
 ###Example Declaration
