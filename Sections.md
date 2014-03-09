@@ -1,1 +1,1 @@
-placeholder
+Before any field may be created, representing the individual options on the options panel, a section must be created where the field arrays will actually be written.
