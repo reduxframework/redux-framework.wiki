@@ -41,12 +41,12 @@ All that left to do at this point is to include a `'compiler' => array()` key/pa
 ```php
 <?php
     array(
-        'id' => 'color-background',
-        'type' => 'color',
+        'id'       => 'color-background',
+        'type'     => 'color',
         'compiler' => array('body'),
-        'title' => __('Body Background Color', 'redux-framework-demo'),
+        'title'    => __('Body Background Color', 'redux-framework-demo'),
         'subtitle' => __('Pick a background color for the theme (default: #fff).', 'redux-framework-demo'),
-        'default' => '#FFFFFF',
+        'default'  => '#FFFFFF',
         'validate' => 'color',
     ),
 ?>
