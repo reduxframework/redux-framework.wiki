@@ -127,6 +127,7 @@ Allows dynamic CSS to be generated for customizer and google fonts, but stops th
 
 ## update_notice
 Default: `true`
+
 Set whether or not Redux will display an admin notice when a new build is ready for download.  This feature is only available when `dev_mode` is set to `true`.
 
 ## intro_text
