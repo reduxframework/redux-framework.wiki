@@ -1,5 +1,4 @@
 **Table of Contents**
-**Table of Contents**
 * [[admin_bar|Arguments#wiki-allow_admin_bar]]
 * [[allow_sub_menu|Arguments#wiki-allow_sub_menu]]
 * [[customizer|Arguments#wiki-customizer]]
