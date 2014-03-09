@@ -34,6 +34,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [Obtaining a Google API Key to use Google Fonts](https://developers.google.com/fonts/docs/developer_api#Auth)
 * [[Enabling Typography Preview for Local Fonts]]
 * [[Setting Redux Values on Plugin Activation]]
+* [[Update an option outside the options panel]]
 
 ### Redux Converter
 To make conversion from a different options framework easier, we've created a conversion utility.  It allows you to play with Redux and convert data from other frameworks.  It's available here:
