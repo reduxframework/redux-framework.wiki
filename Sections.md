@@ -1,1 +1,1 @@
-Before any field may be created, representing the individual options on the options panel, a section must be created where the field arrays will actually be written.
+Before any [Field](wiki/Getting Started) array is written, which will represent the individual options on the options panel, a section must be created.  The section array sets up a tab on the side of the Redux options panel, where the [Field](wiki/Getting Started) arrays will ultimately go.
