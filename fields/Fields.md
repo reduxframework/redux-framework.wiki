@@ -1867,6 +1867,7 @@ Control for setting spinner properties.
 | word-spacing | bool | false    | Flag to display the word spacing input. |
 | letter-spacing | bool | false    | Flag to display the letter spacing input. |
 | text-align | bool | true | Flag to display the text alignment input. |
+| text-transform | bool | false | Flag to display the text transform selector. |
 | color       | bool | true       | Flag to display the font color input. |
 | preview    | bool | true       | Flag to display the font preview output. |
 | update-weekly | bool | false    | Flag to update the Google fonts on a weekly basis. |
@@ -1879,16 +1880,18 @@ Control for setting spinner properties.
 |----------------|--------|---------|---------------------------------------------|
 | font-backup    | bool   |        | Flag to select a backup non-Google font in addition to a Google font.|
 | font-style     | string |        | Font style. |
-| font-weight    | string |        | Flag to display the font weight input. |
-| font-size      | string |        | Flag to display the font size input. |
-| font-family    | string |        | Flag to display the font family input. |
-| line-height    | string |        | Flag to display the font line height input. |
-| word-spacing   | string |        | Flag to display the word spacing input. |
-| text-align   | string |        | Flag to set the text-align property.  Must be one of the following: `inherit`, `left`, `right`, `center`, `justify`, or `initial`. |
-| letter-spacing | string |        | Flag to display the letter spacing input. |
+| font-weight    | string |        | String to set the font weight input. |
+| font-size      | string |        | String to set the font size input. |
+| font-family    | string |        | String to set the font family input. |
+| line-height    | string |        | String to set the font line height input. |
+| word-spacing   | string |        | String to set the word spacing input. |
+| text-align   | string |        | String to set the text-align property.  Must be one of the following: `inherit`, `left`, `right`, `center`, `justify`, or `initial`. |
+| text-transform | string |        | String to set the text-transform property.  Must be one of the following: `none`, `capitalize`, `uppercase`, `lowercase`, `initial`, or `inherit`. |
+
+| letter-spacing | string |        | String to set the letter spacing input. |
 | subsets        | bool   |        | Subsets only appear if `google` is set to true and `subsets` is set to 
 | google         | bool   |        | Flag to set Google fonts. |
-| color          | string |        | Flag to display the font color input. |
+| color          | string |        | Hex string to set the font color input. |
 
 ###Example Declaration
 ```php
