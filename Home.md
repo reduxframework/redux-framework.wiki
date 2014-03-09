@@ -26,6 +26,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 
 ### Advanced
 * [[Embedding Redux into Your Theme or Plugin]]
+* [[Updating a CSS File Dynamically]]
 * [[Custom Panel CSS]]
 * [[Adding Another Icon Web Font to the Panel]]
 * [[Adding Custom Extensions Inside Your Theme]]
