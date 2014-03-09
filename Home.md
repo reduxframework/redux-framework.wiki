@@ -20,6 +20,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [[Getting Started]]
 * [[Embedding Redux into Your Theme or Plugin]]
 * [[Arguments]]
+* [[Sections]]
 * [[Fields]]
 * [[Required Argument]]
 * [[Validation]] (includes requiring a field)
