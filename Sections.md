@@ -25,14 +25,14 @@ Here is an example of a typical sections array with a single text box option:
 ```php
 <?php
 $this->sections[] = array(
-    'title' => 'New Section',
-    'icon'  => 'el-icon-cogs',
+    'title'   => 'New Section',
+    'icon'    => 'el-icon-cogs',
     'heading' => 'Expanded New Section Title',
     'desc'    => '<p class="description">This is the section description.  HTML is permitted.</p>'
     'fields'  => array(
         array(
-            'id' => 'opt-text',
-            'type' => 'text',
+            'id'    => 'opt-text',
+            'type'  => 'text',
             'title' => 'A sample text box',
         ),
     ),
