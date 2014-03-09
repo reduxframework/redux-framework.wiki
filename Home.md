@@ -18,7 +18,6 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 
 ###TOC
 * [[Getting Started]]
-* [[Embedding Redux into Your Theme or Plugin]]
 * [[Arguments]]
 * [[Sections]]
 * [[Fields]]
@@ -26,6 +25,7 @@ How about integrating your own compiler?  Read the [Redux Compiler Guide](wiki/I
 * [[Validation]] (includes requiring a field)
 
 ### Advanced
+* [[Embedding Redux into Your Theme or Plugin]]
 * [[Custom Panel CSS]]
 * [[Adding Another Icon Web Font to the Panel]]
 * [[Adding Custom Extensions Inside Your Theme]]
