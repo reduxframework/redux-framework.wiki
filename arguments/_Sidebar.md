@@ -33,3 +33,4 @@
 * [[save_defaults|Arguments#wiki-save_defaults]]
 * [[share_icons|Arguments#wiki-share_icons]]
 * [[transient_time|Arguments#wiki-transient_time]]
+* [[update_notice|Arguments#wiki-update_notice]]
