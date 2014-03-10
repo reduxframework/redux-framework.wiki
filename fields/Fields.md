@@ -96,7 +96,7 @@ Control for setting the page background properties.
 ###Arguments
 | Name        | Type   | Default  | Description.                                |
 |-------------|--------|----------|---------------------------------------------|
-| type        | string | 'border' | Controls the field type.                    |
+| type        | string | 'background' | Controls the field type.                    |
 | id          | string |          | Must be unique to all other options.        |
 | title       | string |          | Title of item to be displayed.              |
 | subtitle    | string |          | Subtitle of item to be displayed.           |
