@@ -1,3 +1,5 @@
+### Moved to: http://docs.reduxframework.com/category/redux-framework/arguments/
+
 Redux comes with a variety of arguments, or options to set for your project.  The following list details each configurable argument.
 
 ## opt_name
