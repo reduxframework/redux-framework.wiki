@@ -1,3 +1,7 @@
+# Moved: http://docs.reduxframework.com/category/redux-framework/fields/
+### The remaining content is only here for historical reasons.
+
+
 <!-- ##Table of Contents
 |||||||
 |---|---|---|---|---|---|
