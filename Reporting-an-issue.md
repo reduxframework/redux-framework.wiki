@@ -4,4 +4,5 @@ When reporting an issue please post the following information:
 * dev_mode (true/false) : 
 * WP_DEBUG (true/false) : 
 * [Generate a support hash and paste it here](https://docs.reduxframework.com/core/generating-a-support-hash/)
+* The error, notice that shows up copy paste it or the problem that you have
 * The code that is giving error, notice etc..
