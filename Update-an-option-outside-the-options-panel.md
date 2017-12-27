@@ -30,12 +30,11 @@ $sampleReduxFramework->ReduxFramework->set('my_option', 'its_value');
 
 That's all there is to it.
 
-UPDATE:
-
+UPDATE OR:
 I have used this code below and it worked for me, you do not need to do all that is mentioned above, just use the code anywhere you want to update the value in code.
 
 <pre>
 Redux::setOption($opt_name,'field_id', 'The value to be set');
 </pre>
 
-"$opt_name" is the global theme options variable name like 'sample options' etc.
+"$opt_name" is the global theme options variable name like 'sample_options' etc.
