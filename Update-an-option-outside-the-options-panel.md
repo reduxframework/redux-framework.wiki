@@ -29,3 +29,9 @@ $sampleReduxFramework->ReduxFramework->set('my_option', 'its_value');
 ```
 
 That's all there is to it.
+
+UPDATE:
+
+Why dnt we just use this?
+
+Redux::setOption($opt_name,'field_id', 'The value to be set');
