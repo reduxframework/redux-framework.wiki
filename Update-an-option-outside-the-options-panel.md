@@ -33,5 +33,6 @@ That's all there is to it.
 UPDATE:
 
 Why dnt we just use this?
-
+<pre>
 Redux::setOption($opt_name,'field_id', 'The value to be set');
+</pre>
