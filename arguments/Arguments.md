@@ -1,1 +1,0 @@
-### Moved to: http://docs.reduxframework.com/category/redux-framework/arguments/
