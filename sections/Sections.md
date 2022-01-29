@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/sections/getting-started-with-sections/
