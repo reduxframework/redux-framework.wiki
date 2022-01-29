@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/advanced/integrating-a-compiler/
