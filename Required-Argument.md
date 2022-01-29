@@ -1,2 +1,0 @@
-# This page has been moved.
-#### [http://docs.reduxframework.com/redux-framework/the-basics/using-the-required-argument/](http://docs.reduxframework.com/redux-framework/the-basics/using-the-required-argument/)
