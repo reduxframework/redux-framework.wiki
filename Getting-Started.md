@@ -1,1 +1,0 @@
-### MOVED TO: [http://docs.reduxframework.com/redux-framework/getting-started/](http://docs.reduxframework.com/redux-framework/getting-started/)
