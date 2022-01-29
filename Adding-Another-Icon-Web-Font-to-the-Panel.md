@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/advanced/adding-another-icon-web-font-to-the-panel/
