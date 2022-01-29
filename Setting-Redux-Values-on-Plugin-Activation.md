@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/advanced/setting-redux-values-on-plugin-activation/
