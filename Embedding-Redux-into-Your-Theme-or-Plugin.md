@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/advanced/embedding-redux-into-your-theme-or-plugin/
