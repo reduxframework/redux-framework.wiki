@@ -1,1 +1,0 @@
-### Moved: http://docs.reduxframework.com/redux-framework/advanced/enabling-typography-preview-for-local-fonts/
